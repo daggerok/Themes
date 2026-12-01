@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Nov 30, 2026",
     "display": "$18.26M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 18255096
   },
   "aumValue": 18255096,
   "category": "Thematic",
-  "closePrice": "$24.43",
-  "closePriceValue": 24.43,
+  "closePrice": "$25.34",
+  "closePriceValue": 25.34,
   "dataFile": "./funds/WISE/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -28,17 +28,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/wise",
-  "generatedAt": "2026-11-28T13:01:38Z",
+  "generatedAt": "2026-12-01T04:57:59Z",
   "history": {
-    "asOf": "2026-11-27",
-    "asOfDate": "Nov 27, 2026",
+    "asOf": "2026-11-30",
+    "asOfDate": "Nov 30, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/WISE",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 745
+    "totalRows": 746
   },
   "holdings": {
     "asOf": "2026-11-30",
@@ -52,8 +52,8 @@
     "totalRows": 46
   },
   "metrics": {
-    "ytd": -34.98,
-    "tr1y": -36.03,
+    "ytd": -32.95,
+    "tr1y": -33.17,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -61,38 +61,38 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 6.62,
-    "dividendYieldText": "6.62%",
-    "distributionYield": 6.62,
-    "distributionYieldText": "6.62%",
-    "yield12M": 6.62,
-    "yield12MText": "6.62%",
+    "dividendYield": 6.35,
+    "dividendYieldText": "6.35%",
+    "distributionYield": 6.35,
+    "distributionYieldText": "6.35%",
+    "yield12M": 6.35,
+    "yield12MText": "6.35%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-11-27"
+    "performanceAsOf": "2026-11-30"
   },
   "name": "Generative Artificial Intelligence ETF",
   "nav": {
     "asOfDate": "Nov 30, 2026",
-    "display": "$24.33",
+    "display": "$25.35",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 24.33
+    "value": 25.35
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 24.33,
+  "navValue": 25.35,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Nov 27, 2026",
+      "asOfDate": "Nov 30, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -36.03,
+      "yr1": -33.17,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -34.98
+      "ytd": -32.95
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -117,11 +117,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/WISE",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-WISE.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Generative-Artificial-Intelligence-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",

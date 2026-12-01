@@ -9,6 +9,12 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "39.33",
+      "Close": "39.33",
+      "Date": "2026-11-30",
+      "Volume": "15400"
+    },
+    {
       "Adj Close": "36.15",
       "Close": "36.15",
       "Date": "2026-11-27",
@@ -3934,5 +3940,5 @@
     }
   ],
   "ticker": "BOTT",
-  "totalRows": 654
+  "totalRows": 655
 }
