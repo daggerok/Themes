@@ -14,61 +14,61 @@
     {
       "Asset Category": "Materials",
       "Identifier": "B1H5082",
-      "Market Value": "$446586.57",
+      "Market Value": "$451772.63",
       "Name": "Zhaojin Mining Industry Co Ltd",
       "Shares Held": "220,587",
       "Ticker": "1818 HK",
-      "Weight": "2.33%"
+      "Weight": "2.34%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BS5YX69",
-      "Market Value": "$292345.94",
+      "Market Value": "$290862.38",
       "Name": "Allied Gold Corp",
       "Shares Held": "14,137",
       "Ticker": "AAUC CN",
-      "Weight": "1.53%"
+      "Weight": "1.51%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "2009823",
-      "Market Value": "$945191.95",
+      "Market Value": "$931174.04",
       "Name": "Agnico Eagle Mines Ltd",
       "Shares Held": "5,477",
       "Ticker": "AEM CN",
-      "Weight": "4.93%"
+      "Weight": "4.83%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BZ3DNP6",
-      "Market Value": "$866726.93",
+      "Market Value": "$873213.85",
       "Name": "Alamos Gold Inc",
       "Shares Held": "31,047",
       "Ticker": "AGI CN",
-      "Weight": "4.52%"
+      "Weight": "4.53%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BQKRCQ2",
-      "Market Value": "$369721.69",
+      "Market Value": "$366344.07",
       "Name": "Aris Mining Corp",
       "Shares Held": "26,818",
       "Ticker": "ARIS CN",
-      "Weight": "1.93%"
+      "Weight": "1.90%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "G0378L100",
-      "Market Value": "$811505.88",
+      "Market Value": "$785385.72",
       "Name": "Anglogold Ashanti Plc",
       "Shares Held": "9,894",
       "Ticker": "AU",
-      "Weight": "4.23%"
+      "Weight": "4.08%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHAUD",
-      "Market Value": "$5049.45",
+      "Market Value": "$5022.11",
       "Name": "AUSTRALIAN DOLLAR",
       "Shares Held": "7,597.15",
       "Ticker": "AUD",
@@ -77,16 +77,16 @@
     {
       "Asset Category": "Materials",
       "Identifier": "B29VFC4",
-      "Market Value": "$830788.32",
+      "Market Value": "$810408.82",
       "Name": "B2Gold Corp",
       "Shares Held": "170,049",
       "Ticker": "BTO CN",
-      "Weight": "4.34%"
+      "Weight": "4.21%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHCAD",
-      "Market Value": "$1233.17",
+      "Market Value": "$1229.42",
       "Name": "CANADIAN DOLLAR",
       "Shares Held": "1,756.78",
       "Ticker": "CAD",
@@ -95,47 +95,47 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BDD98W2",
-      "Market Value": "$450968.14",
+      "Market Value": "$462150.07",
       "Name": "Capricorn Metals Ltd",
       "Shares Held": "52,843",
       "Ticker": "CMM AU",
-      "Weight": "2.35%"
+      "Weight": "2.40%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BPCR7W4",
-      "Market Value": "$775777.48",
+      "Market Value": "$770604.04",
       "Name": "DPM Metals Inc",
       "Shares Held": "23,635",
       "Ticker": "DPM CN",
-      "Weight": "4.05%"
+      "Weight": "4.00%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BN7KJJ5",
-      "Market Value": "$828945.11",
+      "Market Value": "$815326.16",
       "Name": "Endeavour Mining PLC",
       "Shares Held": "18,224",
       "Ticker": "EDV CN",
-      "Weight": "4.33%"
+      "Weight": "4.23%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "6107381",
-      "Market Value": "$301675.62",
+      "Market Value": "$315369.59",
       "Name": "Emerald Resources NL",
       "Shares Held": "70,261",
       "Ticker": "EMR AU",
-      "Weight": "1.57%"
+      "Weight": "1.64%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BKLNP13",
-      "Market Value": "$850601.52",
+      "Market Value": "$835301.03",
       "Name": "Equinox Gold Corp",
       "Shares Held": "86,493",
       "Ticker": "EQX CN",
-      "Weight": "4.44%"
+      "Weight": "4.33%"
     },
     {
       "Asset Category": "Money Market",
@@ -144,12 +144,12 @@
       "Name": "First American Treasury Obligations Fund 01/01/2040",
       "Shares Held": "68,215.54",
       "Ticker": "FXFXX",
-      "Weight": "0.36%"
+      "Weight": "0.35%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHGBP",
-      "Market Value": "$40.12",
+      "Market Value": "$39.94",
       "Name": "BRITISH POUNDS",
       "Shares Held": "30.63",
       "Ticker": "GBP",
@@ -158,34 +158,34 @@
     {
       "Asset Category": "Materials",
       "Identifier": "38059T106",
-      "Market Value": "$916697.60",
+      "Market Value": "$896550.40",
       "Name": "Gold Fields Ltd",
       "Shares Held": "25,184",
       "Ticker": "GFI",
-      "Weight": "4.78%"
+      "Weight": "4.65%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "B23G0X1",
-      "Market Value": "$624114.65",
+      "Market Value": "$709022.14",
       "Name": "Genesis Minerals Ltd",
       "Shares Held": "137,685",
       "Ticker": "GMD AU",
-      "Weight": "3.26%"
+      "Weight": "3.68%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BSWW128",
-      "Market Value": "$753844.62",
+      "Market Value": "$740969.08",
       "Name": "G Mining Ventures Corp",
       "Shares Held": "22,908",
       "Ticker": "GMIN CN",
-      "Weight": "3.93%"
+      "Weight": "3.84%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHHKD",
-      "Market Value": "$10.60",
+      "Market Value": "$10.59",
       "Name": "HONG KONG DOLLAR",
       "Shares Held": "82.97",
       "Ticker": "HKD",
@@ -194,52 +194,52 @@
     {
       "Asset Category": "Materials",
       "Identifier": "2446646",
-      "Market Value": "$944002.92",
+      "Market Value": "$938073.58",
       "Name": "IAMGOLD Corp",
       "Shares Held": "54,579",
       "Ticker": "IMG CN",
-      "Weight": "4.93%"
+      "Weight": "4.87%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "B03Z841",
-      "Market Value": "$720690.69",
+      "Market Value": "$704830.40",
       "Name": "Kinross Gold Corp",
       "Shares Held": "36,164",
       "Ticker": "K CN",
-      "Weight": "3.76%"
+      "Weight": "3.66%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BYZ2CB3",
-      "Market Value": "$557910.33",
+      "Market Value": "$554422.04",
       "Name": "K92 Mining Inc",
       "Shares Held": "31,971",
       "Ticker": "KNT CN",
-      "Weight": "2.91%"
+      "Weight": "2.88%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BTKSSY6",
-      "Market Value": "$876076.85",
+      "Market Value": "$874528.82",
       "Name": "Lundin Gold Inc",
       "Shares Held": "13,324",
       "Ticker": "LUG CN",
-      "Weight": "4.57%"
+      "Weight": "4.54%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "6717456",
-      "Market Value": "$1065531.51",
+      "Market Value": "$1099162.41",
       "Name": "Northern Star Resources Ltd",
       "Shares Held": "67,729",
       "Ticker": "NST AU",
-      "Weight": "5.56%"
+      "Weight": "5.70%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BQXQY26",
-      "Market Value": "$791023.69",
+      "Market Value": "$796001.68",
       "Name": "OceanaGold Corp",
       "Shares Held": "30,155",
       "Ticker": "OGC CN",
@@ -248,83 +248,83 @@
     {
       "Asset Category": "Materials",
       "Identifier": "0430049",
-      "Market Value": "$378105.44",
+      "Market Value": "$364851.21",
       "Name": "Pan African Resources PLC",
       "Shares Held": "281,624",
       "Ticker": "PAF LN",
-      "Weight": "1.97%"
+      "Weight": "1.89%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "B02FBC1",
-      "Market Value": "$730088.07",
+      "Market Value": "$764784.50",
       "Name": "Perseus Mining Ltd",
       "Shares Held": "177,170",
       "Ticker": "PRU AU",
-      "Weight": "3.81%"
+      "Weight": "3.97%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "6586872",
-      "Market Value": "$578875.12",
+      "Market Value": "$590461.73",
       "Name": "Ramelius Resources Ltd",
       "Shares Held": "247,428",
       "Ticker": "RMS AU",
-      "Weight": "3.02%"
+      "Weight": "3.06%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "6476542",
-      "Market Value": "$413175.45",
+      "Market Value": "$426207.64",
       "Name": "Regis Resources Ltd",
       "Shares Held": "100,427",
       "Ticker": "RRL AU",
-      "Weight": "2.16%"
+      "Weight": "2.21%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "C0N63X7",
-      "Market Value": "$617224.14",
+      "Market Value": "$599902.67",
       "Name": "TOREX GOLD RESOURCES INC",
       "Shares Held": "12,467",
       "Ticker": "TXG CN",
-      "Weight": "3.22%"
+      "Weight": "3.11%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BSML1B4",
-      "Market Value": "$517227.01",
+      "Market Value": "$581030.85",
       "Name": "Vault Minerals Ltd",
       "Shares Held": "136,155",
       "Ticker": "VAU AU",
-      "Weight": "2.70%"
+      "Weight": "3.01%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "B0Y90N5",
-      "Market Value": "$367760.18",
+      "Market Value": "$364569.23",
       "Name": "Wesdome Gold Mines Ltd",
       "Shares Held": "19,733",
       "Ticker": "WDO CN",
-      "Weight": "1.92%"
+      "Weight": "1.89%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BYVQ673",
-      "Market Value": "$454971.60",
+      "Market Value": "$472508.75",
       "Name": "Westgold Resources Ltd",
       "Shares Held": "126,064",
       "Ticker": "WGX AU",
-      "Weight": "2.37%"
+      "Weight": "2.45%"
     },
     {
       "Asset Category": "Money Market",
       "Identifier": "Cash&Other",
-      "Market Value": "$9500.62",
+      "Market Value": "$11422.64",
       "Name": "Cash & Other",
-      "Shares Held": "9,500.62",
+      "Shares Held": "11,422.64",
       "Ticker": "Cash&Other",
-      "Weight": "0.05%"
+      "Weight": "0.06%"
     }
   ],
   "ticker": "AUMI",

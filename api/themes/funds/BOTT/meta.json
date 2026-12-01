@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Nov 30, 2026",
+  "asOfDate": "Dec 1, 2026",
   "aum": {
-    "asOfDate": "Nov 30, 2026",
-    "display": "$59.49M",
-    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
-    "value": 59494380
+    "asOfDate": "Dec 1, 2026",
+    "display": "$64.83M",
+    "source": "official Themes ETFs daily holdings CSV",
+    "value": 64827840
   },
-  "aumValue": 59494380,
+  "aumValue": 64827840,
   "category": "Thematic",
   "closePrice": "$36.15",
   "closePriceValue": 36.15,
@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/bott",
-  "generatedAt": "2026-12-01T04:57:39Z",
+  "generatedAt": "2026-12-01T06:31:49Z",
   "history": {
     "asOf": "2026-11-30",
     "asOfDate": "Nov 30, 2026",
@@ -45,8 +45,8 @@
     "totalRows": 655
   },
   "holdings": {
-    "asOf": "2026-11-30",
-    "asOfDate": "Nov 30, 2026",
+    "asOf": "2026-12-01",
+    "asOfDate": "Dec 1, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -79,7 +79,7 @@
   },
   "name": "Humanoid Robotics ETF",
   "nav": {
-    "asOfDate": "Nov 30, 2026",
+    "asOfDate": "Dec 1, 2026",
     "display": "$36.06",
     "kind": "official Themes ETFs catalog NAV",
     "value": 36.06
@@ -110,7 +110,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Nov 30, 2026",
+    "asOfDate": "Dec 1, 2026",
     "display": "1,650,000",
     "value": 1650000
   },
@@ -121,19 +121,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/BOTT",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-BOTT.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
+    "holdingsSource": "official Themes ETFs daily holdings CSV",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Humanoid-Robotics-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
-    "retained": {
-      "holdings": true,
-      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
-    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "BOTT",
-  "totalNetAssets": 59494380
+  "totalNetAssets": 64827840
 }

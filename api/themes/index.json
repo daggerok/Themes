@@ -6,9 +6,9 @@
   },
   "funds": [
     {
-      "asOfDate": "Nov 30, 2026",
-      "aum": "$7.73M",
-      "aumValue": 7726810,
+      "asOfDate": "Dec 1, 2026",
+      "aum": "$7.71M",
+      "aumValue": 7712180,
       "category": "Commodities",
       "closePrice": "$55.38",
       "closePriceValue": 55.38,
@@ -135,9 +135,9 @@
       "ticker": "AGMI"
     },
     {
-      "asOfDate": "Nov 30, 2026",
-      "aum": "$19.16M",
-      "aumValue": 19162381,
+      "asOfDate": "Dec 1, 2026",
+      "aum": "$19.27M",
+      "aumValue": 19271907,
       "category": "Commodities",
       "closePrice": "$83.45",
       "closePriceValue": 83.45,
@@ -264,9 +264,9 @@
       "ticker": "AUMI"
     },
     {
-      "asOfDate": "Nov 30, 2026",
-      "aum": "$59.49M",
-      "aumValue": 59494380,
+      "asOfDate": "Dec 1, 2026",
+      "aum": "$64.83M",
+      "aumValue": 64827840,
       "category": "Thematic",
       "closePrice": "$36.15",
       "closePriceValue": 36.15,
@@ -393,9 +393,9 @@
       "ticker": "BOTT"
     },
     {
-      "asOfDate": "Nov 30, 2026",
-      "aum": "$1.88M",
-      "aumValue": 1883364,
+      "asOfDate": "Dec 1, 2026",
+      "aum": "$1.92M",
+      "aumValue": 1922538,
       "category": "Thematic",
       "closePrice": "$31.34",
       "closePriceValue": 31.34,
@@ -522,9 +522,9 @@
       "ticker": "CLOD"
     },
     {
-      "asOfDate": "Nov 30, 2026",
-      "aum": "$9.09M",
-      "aumValue": 9093480,
+      "asOfDate": "Dec 1, 2026",
+      "aum": "$9.20M",
+      "aumValue": 9195744,
       "category": "Commodities",
       "closePrice": "$37.80",
       "closePriceValue": 37.8,
@@ -651,9 +651,9 @@
       "ticker": "COPA"
     },
     {
-      "asOfDate": "Nov 30, 2026",
-      "aum": "$16.18M",
-      "aumValue": 16183361,
+      "asOfDate": "Dec 1, 2026",
+      "aum": "$16.62M",
+      "aumValue": 16621158,
       "category": "Thematic",
       "closePrice": "$26.45",
       "closePriceValue": 26.45,
@@ -780,9 +780,9 @@
       "ticker": "DRGN"
     },
     {
-      "asOfDate": "Nov 30, 2026",
-      "aum": "$30.93M",
-      "aumValue": 30925129,
+      "asOfDate": "Dec 1, 2026",
+      "aum": "$30.88M",
+      "aumValue": 30884425,
       "category": "Thematic",
       "closePrice": "$58.35",
       "closePriceValue": 58.35,
@@ -909,9 +909,9 @@
       "ticker": "GSIB"
     },
     {
-      "asOfDate": "Nov 30, 2026",
-      "aum": "$85.67M",
-      "aumValue": 85665725,
+      "asOfDate": "Dec 1, 2026",
+      "aum": "$86.10M",
+      "aumValue": 86104705,
       "category": "Thematic",
       "closePrice": "$36.38",
       "closePriceValue": 36.38,
@@ -1038,9 +1038,9 @@
       "ticker": "NATO"
     },
     {
-      "asOfDate": "Nov 30, 2026",
-      "aum": "$8.38M",
-      "aumValue": 8381448,
+      "asOfDate": "Dec 1, 2026",
+      "aum": "$8.62M",
+      "aumValue": 8618778,
       "category": "Thematic",
       "closePrice": "$46.56",
       "closePriceValue": 46.56,
@@ -1167,9 +1167,9 @@
       "ticker": "SPAM"
     },
     {
-      "asOfDate": "Nov 30, 2026",
-      "aum": "$19.84M",
-      "aumValue": 19841430,
+      "asOfDate": "Dec 1, 2026",
+      "aum": "$20.09M",
+      "aumValue": 20085100,
       "category": "Commodities",
       "closePrice": "$28.28",
       "closePriceValue": 28.28,
@@ -1296,9 +1296,9 @@
       "ticker": "URAN"
     },
     {
-      "asOfDate": "Nov 30, 2026",
-      "aum": "$18.26M",
-      "aumValue": 18255096,
+      "asOfDate": "Dec 1, 2026",
+      "aum": "$18.82M",
+      "aumValue": 18815832,
       "category": "Thematic",
       "closePrice": "$25.34",
       "closePriceValue": 25.34,
@@ -1425,7 +1425,7 @@
       "ticker": "WISE"
     }
   ],
-  "generatedAt": "2026-12-01T04:58:22Z",
+  "generatedAt": "2026-12-01T06:32:03Z",
   "source": {
     "catalog": "https://themesetfs.com/etfs",
     "catalogNote": "Server-rendered catalog exposing window.productsData.",
