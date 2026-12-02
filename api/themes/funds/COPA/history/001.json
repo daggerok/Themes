@@ -9,6 +9,12 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "39.04",
+      "Close": "39.04",
+      "Date": "2026-12-01",
+      "Volume": "2200"
+    },
+    {
       "Adj Close": "38.24",
       "Close": "38.24",
       "Date": "2026-11-30",
@@ -3298,5 +3304,5 @@
     }
   ],
   "ticker": "COPA",
-  "totalRows": 548
+  "totalRows": 549
 }
