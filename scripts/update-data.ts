@@ -78,7 +78,13 @@ export const THEMES_ETF_TRUST = 'Themes ETF Trust';
 export const edgarFilingsUrl = (cik = THEMES_ETF_TRUST_CIK): string =>
   `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${cik}&type=NPORT-P&dateb=&owner=include&count=40`;
 
-const API_ROOT = path.join('api', BRAND);
+// The feed folder of this repo, found from the script itself, so a run from any folder writes the same files
+const DEFAULT_API_ROOT = path.join(__dirname, '..', 'api', BRAND);
+let API_ROOT = DEFAULT_API_ROOT;
+/** Tests point the updater at a temp feed folder; no argument restores the repo's own. */
+export function setApiRoot(root: string = DEFAULT_API_ROOT): void {
+  API_ROOT = root;
+}
 /** Soft internal deadline: stop taking new funds, still write the index (the workflow limit is 30 minutes). */
 export const SOFT_DEADLINE_MS = 25 * 60_000;
 const HOLDINGS_HEADERS = ['Name', 'Ticker', 'Identifier', 'Weight', 'Market Value', 'Shares Held', 'Asset Category'] as const;

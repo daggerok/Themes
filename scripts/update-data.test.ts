@@ -10,7 +10,7 @@ import {
   nportHoldingsSheet, nportIsFresh, nportTickers, parseAumRange, parseCsv, parseNportFiling, parseRange, parseSecCompanyNames,
   parseSecFundTickers, parseThemesCatalog, parseThemesCatalogMarkdown, parseThemesHoldingsCsv,
   parseYahooChart, performanceFields, proxyEligible, readConfig, resetIssuerState, resetSecState, resolveControls, retainedLabel,
-  rotateFromCursor, runtimeControls, samePublishedContent, skeletonEntry, stableStringify, stripProxyPreamble,
+  rotateFromCursor, runtimeControls, samePublishedContent, setApiRoot, skeletonEntry, stableStringify, stripProxyPreamble,
   trailingDividendYield, withPerformanceFields, holdingsGuard, yahooChartUrl,
 } from './update-data.ts';
 
@@ -36,6 +36,7 @@ beforeEach(() => {
 });
 afterEach(() => {
   process.chdir(realCwd);
+  setApiRoot();
   globalThis.fetch = realFetch;
   globalThis.setTimeout = realSetTimeout;
   Date.now = realNow;
@@ -457,7 +458,7 @@ function repo(seed: (api: string) => void = () => {}) {
     console.warn = console.error = () => {};
     // proxy pacing waits 3.2 s between starts; skip the real wait unless the test runs its own fake clock
     if (Date.now === realNow) globalThis.setTimeout = ((callback: () => void, ms?: number) => realSetTimeout(callback, ms && ms >= 1000 ? 0 : ms)) as unknown as typeof setTimeout;
-    process.chdir(root);
+    setApiRoot(api);
     resetIssuerState();
     try {
       await main({ REQUEST_SLEEP: '0', SKIP_YAHOO: 'true', EDGAR_FALLBACK: 'false', MAX_RETRIES: '1', USE_SYSTEM_CA: 'false', ...env });
@@ -465,7 +466,7 @@ function repo(seed: (api: string) => void = () => {}) {
     } catch (error) {
       return error;
     } finally {
-      process.chdir(realCwd);
+      setApiRoot();
       Object.assign(console, realConsole);
       if (Date.now === realNow) globalThis.setTimeout = realSetTimeout;
     }
@@ -978,11 +979,11 @@ describe('network 2', () => {
         inFlight -= 1;
         return handler(url);
       };
-      process.chdir(box.root);
+      setApiRoot(box.api);
       globalThis.fetch = (async (input: RequestInfo | URL) => slow(String(input))) as typeof fetch;
       console.log = console.warn = console.error = () => {};
       try { resetIssuerState(); await main({ REQUEST_SLEEP: '0', EDGAR_FALLBACK: 'false', MAX_RETRIES: '1', SKIP_YAHOO: 'true', USE_SYSTEM_CA: 'false', CONCURRENCY: String(concurrency) }); }
-      finally { process.chdir(realCwd); Object.assign(console, realConsole); }
+      finally { setApiRoot(); Object.assign(console, realConsole); }
       return peak;
     };
     expect(await peakFor(1)).toBe(1);
