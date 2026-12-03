@@ -8,8 +8,8 @@
   },
   "aumValue": 8618778,
   "category": "Thematic",
-  "closePrice": "$47.72",
-  "closePriceValue": 47.72,
+  "closePrice": "$48.39",
+  "closePriceValue": 48.39,
   "dataFile": "./funds/SPAM/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-02T22:48:41Z",
+  "generatedAt": "2026-12-03T16:49:51Z",
   "history": {
-    "asOf": "2026-12-02",
-    "asOfDate": "Dec 2, 2026",
+    "asOf": "2026-12-03",
+    "asOfDate": "Dec 3, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPAM",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 748
+    "totalRows": 749
   },
   "holdings": {
     "asOf": "2026-12-01",
@@ -56,8 +56,8 @@
     "totalRows": 45
   },
   "metrics": {
-    "ytd": 57.88,
-    "tr1y": 50.09,
+    "ytd": 71.97,
+    "tr1y": 61.89,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -75,28 +75,28 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-02"
+    "performanceAsOf": "2026-12-03"
   },
   "name": "Cybersecurity ETF",
   "nav": {
     "asOfDate": "Dec 1, 2026",
-    "display": "$47.70",
+    "display": "$48.32",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 47.7
+    "value": 48.32
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 47.7,
+  "navValue": 48.32,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 2, 2026",
+      "asOfDate": "Dec 3, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 50.09,
+      "yr1": 61.89,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": 57.88
+      "ytd": 71.97
     },
     "quarterEnd": {
       "asOfDate": null,
