@@ -32,17 +32,17 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/copa",
-  "generatedAt": "2026-12-03T16:49:44Z",
+  "generatedAt": "2026-12-04T02:02:45Z",
   "history": {
-    "asOf": "2026-12-03",
-    "asOfDate": "Dec 3, 2026",
+    "asOf": "2026-12-02",
+    "asOfDate": "Dec 2, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/COPA",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 551
+    "totalRows": 550
   },
   "holdings": {
     "asOf": "2026-12-01",
@@ -56,8 +56,8 @@
     "totalRows": 59
   },
   "metrics": {
-    "ytd": -9.72,
-    "tr1y": -0.28,
+    "ytd": -9.12,
+    "tr1y": 0.67,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -75,7 +75,7 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-03"
+    "performanceAsOf": "2026-12-02"
   },
   "name": "Copper Miners ETF",
   "nav": {
@@ -89,14 +89,14 @@
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 3, 2026",
+      "asOfDate": "Dec 2, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -0.28,
+      "yr1": 0.67,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -9.72
+      "ytd": -9.12
     },
     "quarterEnd": {
       "asOfDate": null,

@@ -9,12 +9,6 @@
   "pageSize": 1000,
   "rows": [
     {
-      "Adj Close": "37.90",
-      "Close": "37.90",
-      "Date": "2026-12-03",
-      "Volume": "4836"
-    },
-    {
       "Adj Close": "37.39",
       "Close": "37.39",
       "Date": "2026-12-02",
@@ -3238,5 +3232,5 @@
     }
   ],
   "ticker": "NATO",
-  "totalRows": 538
+  "totalRows": 537
 }
