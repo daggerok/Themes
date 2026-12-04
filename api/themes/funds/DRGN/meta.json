@@ -8,8 +8,8 @@
   },
   "aumValue": 16621158,
   "category": "Thematic",
-  "closePrice": "$27.03",
-  "closePriceValue": 27.03,
+  "closePrice": "$26.76",
+  "closePriceValue": 26.76,
   "dataFile": "./funds/DRGN/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -28,17 +28,17 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/drgn",
-  "generatedAt": "2026-12-04T02:02:48Z",
+  "generatedAt": "2026-12-04T22:09:21Z",
   "history": {
-    "asOf": "2026-12-02",
-    "asOfDate": "Dec 2, 2026",
+    "asOf": "2026-12-04",
+    "asOfDate": "Dec 4, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/DRGN",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 350
+    "totalRows": 352
   },
   "holdings": {
     "asOf": "2026-12-01",
@@ -52,8 +52,8 @@
     "totalRows": 26
   },
   "metrics": {
-    "ytd": -17.09,
-    "tr1y": -16.88,
+    "ytd": -20.25,
+    "tr1y": -20.05,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -61,38 +61,38 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 1.48,
-    "dividendYieldText": "1.48%",
-    "distributionYield": 1.48,
-    "distributionYieldText": "1.48%",
-    "yield12M": 1.48,
-    "yield12MText": "1.48%",
+    "dividendYield": 1.49,
+    "dividendYieldText": "1.49%",
+    "distributionYield": 1.49,
+    "distributionYieldText": "1.49%",
+    "yield12M": 1.49,
+    "yield12MText": "1.49%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-02"
+    "performanceAsOf": "2026-12-04"
   },
   "name": "China Generative Artificial Intelligence ETF",
   "nav": {
     "asOfDate": "Dec 1, 2026",
-    "display": "$26.99",
+    "display": "$26.87",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 26.99
+    "value": 26.87
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 26.99,
+  "navValue": 26.87,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 2, 2026",
+      "asOfDate": "Dec 4, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -16.88,
+      "yr1": -20.05,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -17.09
+      "ytd": -20.25
     },
     "quarterEnd": {
       "asOfDate": null,

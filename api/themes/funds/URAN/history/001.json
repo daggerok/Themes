@@ -9,6 +9,18 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "29.04",
+      "Close": "29.04",
+      "Date": "2026-12-04",
+      "Volume": "2692"
+    },
+    {
+      "Adj Close": "29.94",
+      "Close": "29.94",
+      "Date": "2026-12-03",
+      "Volume": "3200"
+    },
+    {
       "Adj Close": "29.82",
       "Close": "29.82",
       "Date": "2026-12-02",
@@ -3310,5 +3322,5 @@
     }
   ],
   "ticker": "URAN",
-  "totalRows": 550
+  "totalRows": 552
 }

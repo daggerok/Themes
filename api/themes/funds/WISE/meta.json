@@ -8,8 +8,8 @@
   },
   "aumValue": 18815832,
   "category": "Thematic",
-  "closePrice": "$26.99",
-  "closePriceValue": 26.99,
+  "closePrice": "$26.74",
+  "closePriceValue": 26.74,
   "dataFile": "./funds/WISE/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -28,17 +28,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/wise",
-  "generatedAt": "2026-12-04T02:03:00Z",
+  "generatedAt": "2026-12-04T22:09:28Z",
   "history": {
-    "asOf": "2026-12-02",
-    "asOfDate": "Dec 2, 2026",
+    "asOf": "2026-12-04",
+    "asOfDate": "Dec 4, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/WISE",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 748
+    "totalRows": 750
   },
   "holdings": {
     "asOf": "2026-12-01",
@@ -52,8 +52,8 @@
     "totalRows": 46
   },
   "metrics": {
-    "ytd": -30.74,
-    "tr1y": -34.17,
+    "ytd": -34.23,
+    "tr1y": -37.49,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -61,38 +61,38 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 5.97,
-    "dividendYieldText": "5.97%",
-    "distributionYield": 5.97,
-    "distributionYieldText": "5.97%",
-    "yield12M": 5.97,
-    "yield12MText": "5.97%",
+    "dividendYield": 6.03,
+    "dividendYieldText": "6.03%",
+    "distributionYield": 6.03,
+    "distributionYieldText": "6.03%",
+    "yield12M": 6.03,
+    "yield12MText": "6.03%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-02"
+    "performanceAsOf": "2026-12-04"
   },
   "name": "Generative Artificial Intelligence ETF",
   "nav": {
     "asOfDate": "Dec 1, 2026",
-    "display": "$26.96",
+    "display": "$26.69",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 26.96
+    "value": 26.69
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 26.96,
+  "navValue": 26.69,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 2, 2026",
+      "asOfDate": "Dec 4, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -34.17,
+      "yr1": -37.49,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -30.74
+      "ytd": -34.23
     },
     "quarterEnd": {
       "asOfDate": null,

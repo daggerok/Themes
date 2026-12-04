@@ -8,8 +8,8 @@
   },
   "aumValue": 30884425,
   "category": "Thematic",
-  "closePrice": "$59.18",
-  "closePriceValue": 59.18,
+  "closePrice": "$58.39",
+  "closePriceValue": 58.39,
   "dataFile": "./funds/GSIB/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/gsib",
-  "generatedAt": "2026-12-04T02:02:50Z",
+  "generatedAt": "2026-12-04T22:09:23Z",
   "history": {
-    "asOf": "2026-12-02",
-    "asOfDate": "Dec 2, 2026",
+    "asOf": "2026-12-04",
+    "asOfDate": "Dec 4, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/GSIB",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 743
+    "totalRows": 745
   },
   "holdings": {
     "asOf": "2026-12-01",
@@ -56,8 +56,8 @@
     "totalRows": 32
   },
   "metrics": {
-    "ytd": 12.62,
-    "tr1y": 18.22,
+    "ytd": 10.58,
+    "tr1y": 16.08,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -65,38 +65,38 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 1.69,
-    "dividendYieldText": "1.69%",
-    "distributionYield": 1.69,
-    "distributionYieldText": "1.69%",
-    "yield12M": 1.69,
-    "yield12MText": "1.69%",
+    "dividendYield": 1.71,
+    "dividendYieldText": "1.71%",
+    "distributionYield": 1.71,
+    "distributionYieldText": "1.71%",
+    "yield12M": 1.71,
+    "yield12MText": "1.71%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-02"
+    "performanceAsOf": "2026-12-04"
   },
   "name": "Global Systemically Important Banks ETF",
   "nav": {
     "asOfDate": "Dec 1, 2026",
-    "display": "$59.17",
+    "display": "$58.45",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 59.17
+    "value": 58.45
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 59.17,
+  "navValue": 58.45,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 2, 2026",
+      "asOfDate": "Dec 4, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 18.22,
+      "yr1": 16.08,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": 12.62
+      "ytd": 10.58
     },
     "quarterEnd": {
       "asOfDate": null,

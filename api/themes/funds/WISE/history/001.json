@@ -9,6 +9,18 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "25.63",
+      "Close": "25.63",
+      "Date": "2026-12-04",
+      "Volume": "3274"
+    },
+    {
+      "Adj Close": "26.74",
+      "Close": "26.74",
+      "Date": "2026-12-03",
+      "Volume": "2200"
+    },
+    {
       "Adj Close": "26.99",
       "Close": "26.99",
       "Date": "2026-12-02",
@@ -4498,5 +4510,5 @@
     }
   ],
   "ticker": "WISE",
-  "totalRows": 748
+  "totalRows": 750
 }
