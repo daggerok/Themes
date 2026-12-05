@@ -28,7 +28,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/wise",
-  "generatedAt": "2026-12-04T22:09:28Z",
+  "generatedAt": "2026-12-05T09:10:35Z",
   "history": {
     "asOf": "2026-12-04",
     "asOfDate": "Dec 4, 2026",
@@ -53,7 +53,7 @@
   },
   "metrics": {
     "ytd": -34.23,
-    "tr1y": -37.49,
+    "tr1y": -37.35,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -88,7 +88,7 @@
       "asOfDate": "Dec 4, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -37.49,
+      "yr1": -37.35,
       "yr10": null,
       "yr3": null,
       "yr5": null,

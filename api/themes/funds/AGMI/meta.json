@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/agmi",
-  "generatedAt": "2026-12-04T22:09:11Z",
+  "generatedAt": "2026-12-05T09:10:18Z",
   "history": {
     "asOf": "2026-12-04",
     "asOfDate": "Dec 4, 2026",
@@ -57,7 +57,7 @@
   },
   "metrics": {
     "ytd": -11.5,
-    "tr1y": -0.3,
+    "tr1y": -0.56,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -92,7 +92,7 @@
       "asOfDate": "Dec 4, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -0.3,
+      "yr1": -0.56,
       "yr10": null,
       "yr3": null,
       "yr5": null,
