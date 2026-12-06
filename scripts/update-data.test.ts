@@ -11,7 +11,7 @@ import {
   parseSecFundTickers, parseThemesCatalog, parseThemesCatalogMarkdown, parseThemesHoldingsCsv,
   parseYahooChart, performanceFields, proxyEligible, readConfig, resetIssuerState, resetSecState, resolveControls, retainedLabel,
   rotateFromCursor, runtimeControls, samePublishedContent, setApiRoot, skeletonEntry, stableStringify, stripProxyPreamble,
-  trailingDividendYield, withPerformanceFields, holdingsGuard, yahooChartUrl,
+  trailingDividendYield, withPerformanceFields, holdingsGuard, yahooChartUrl, priceRangeStart,
 } from './update-data.ts';
 
 // ---------------------------------------------------------------------------
@@ -522,6 +522,17 @@ describe('pipeline', () => {
     // one request per fund feeds swing, dividends and benchmark; SPY and QQQ are read once more as the benchmarks
     expect(dividendRequests).toEqual(['FLT', 'OLD', 'QQQ', 'SPY', 'YNG']);
     expect([typeof by.OLD.metrics.athPrice, by.OLD.metrics.athBasis, typeof by.OLD.metrics.volatility1y]).toEqual(['number', expect.stringMatching(/^daily closes since \d{4}-\d{2}-\d{2}$/), 'number']);
+    // ranges.json: the mock gives OLD 4300 daily bars ending today, rising 0.01 a day (the clock moves the dates and the calendar months, so both are derived): every window is covered, the highest close of each is the last one; FLT (5 bars) covers nothing, NOHOLD has no data file and so no entry
+    const ranges = JSON.parse(box.read('ranges.json'));
+    expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['FLT', 'OLD', 'YNG']]);
+    const lastDay = new Date(Math.floor(Date.now() / 86_400_000) * 86_400_000).toISOString().slice(0, 10);
+    const daysBack = (window: string): number => Math.round((Date.parse(`${lastDay}T00:00:00Z`) - Date.parse(`${priceRangeStart(lastDay, window)}T00:00:00Z`)) / 86_400_000);
+    const lastClose = Math.round((20 + 4299 * 0.01) * 100) / 100;
+    expect(ranges.ranges.OLD).toEqual({
+      asOf: lastDay, close: lastClose, since: new Date(Date.parse(`${lastDay}T00:00:00Z`) - 4299 * 86_400_000).toISOString().slice(0, 10),
+      low: ['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'].map((window) => Math.round((lastClose - 0.01 * daysBack(window)) * 100) / 100),
+      high: Array(9).fill(lastClose),
+    });
     expect(box.logs.join('\n')).not.toContain('gmail.com');
   });
 
