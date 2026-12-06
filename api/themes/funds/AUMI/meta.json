@@ -8,8 +8,8 @@
   },
   "aumValue": 19271907,
   "category": "Commodities",
-  "closePrice": "$87.00",
-  "closePriceValue": 87,
+  "closePrice": "$88.68",
+  "closePriceValue": 88.68,
   "dataFile": "./funds/AUMI/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/aumi",
-  "generatedAt": "2026-12-05T09:10:23Z",
+  "generatedAt": "2026-12-06T04:11:45Z",
   "history": {
     "asOf": "2026-12-04",
     "asOfDate": "Dec 4, 2026",
@@ -65,12 +65,12 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 0.93,
-    "dividendYieldText": "0.93%",
-    "distributionYield": 0.93,
-    "distributionYieldText": "0.93%",
-    "yield12M": 0.93,
-    "yield12MText": "0.93%",
+    "dividendYield": 0.91,
+    "dividendYieldText": "0.91%",
+    "distributionYield": 0.91,
+    "distributionYieldText": "0.91%",
+    "yield12M": 0.91,
+    "yield12MText": "0.91%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
@@ -80,12 +80,12 @@
   "name": "Gold Miners ETF",
   "nav": {
     "asOfDate": "Dec 1, 2026",
-    "display": "$86.23",
+    "display": "$87.73",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 86.23
+    "value": 87.73
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 86.23,
+  "navValue": 87.73,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {

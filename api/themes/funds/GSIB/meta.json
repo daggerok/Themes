@@ -8,8 +8,8 @@
   },
   "aumValue": 30884425,
   "category": "Thematic",
-  "closePrice": "$58.39",
-  "closePriceValue": 58.39,
+  "closePrice": "$58.11",
+  "closePriceValue": 58.11,
   "dataFile": "./funds/GSIB/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/gsib",
-  "generatedAt": "2026-12-05T09:10:30Z",
+  "generatedAt": "2026-12-06T04:11:51Z",
   "history": {
     "asOf": "2026-12-04",
     "asOfDate": "Dec 4, 2026",
@@ -65,12 +65,12 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 1.71,
-    "dividendYieldText": "1.71%",
-    "distributionYield": 1.71,
-    "distributionYieldText": "1.71%",
-    "yield12M": 1.71,
-    "yield12MText": "1.71%",
+    "dividendYield": 1.72,
+    "dividendYieldText": "1.72%",
+    "distributionYield": 1.72,
+    "distributionYieldText": "1.72%",
+    "yield12M": 1.72,
+    "yield12MText": "1.72%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
@@ -80,12 +80,12 @@
   "name": "Global Systemically Important Banks ETF",
   "nav": {
     "asOfDate": "Dec 1, 2026",
-    "display": "$58.45",
+    "display": "$58.11",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 58.45
+    "value": 58.11
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 58.45,
+  "navValue": 58.11,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
