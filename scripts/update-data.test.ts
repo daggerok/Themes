@@ -11,7 +11,7 @@ import {
   parseSecFundTickers, parseThemesCatalog, parseThemesCatalogMarkdown, parseThemesHoldingsCsv,
   parseYahooChart, performanceFields, proxyEligible, readConfig, resetIssuerState, resetSecState, resolveControls, retainedLabel,
   rotateFromCursor, runtimeControls, samePublishedContent, setApiRoot, skeletonEntry, stableStringify, stripProxyPreamble,
-  trailingDividendYield, withPerformanceFields, holdingsGuard, yahooChartUrl, priceRangeStart,
+  trailingDividendYield, withPerformanceFields, holdingsGuard, yahooChartUrl, priceRangeStart, candlePeriodStart, candlePeriodShift,
 } from './update-data.ts';
 
 // ---------------------------------------------------------------------------
@@ -533,6 +533,22 @@ describe('pipeline', () => {
       low: ['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'].map((window) => Math.round((lastClose - 0.01 * daysBack(window)) * 100) / 100),
       high: Array(9).fill(lastClose),
     });
+    // candles.json from the same chart request: the same 4300 bars; every candle is counted from the last bar by the calendar (D the last three days, W starting on Mondays, M, Q, Y on first days) and the rising 0.01 a day gives low = the close of the first covered day, high = close = the close of the last covered day; ath = the highest close before the previous and before the current month = the close of the day before that month starts
+    const candles = JSON.parse(box.read('candles.json'));
+    expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 3 }, ['FLT', 'OLD', 'YNG']]);
+    const dayAt = (date: string, shift: number): string => new Date(Date.parse(`${date}T00:00:00Z`) + shift * 86_400_000).toISOString().slice(0, 10);
+    const closeOn = (date: string): number => Math.round((lastClose - 0.01 * Math.round((Date.parse(`${lastDay}T00:00:00Z`) - Date.parse(`${date}T00:00:00Z`)) / 86_400_000)) * 100) / 100;
+    const sinceDay = dayAt(lastDay, -4299);
+    const candleOf = (timeframe: string, start: string): unknown[] => {
+      const end = timeframe === 'D' ? start : dayAt(timeframe === 'W' ? start : candlePeriodShift(timeframe, start, 1), timeframe === 'W' ? 6 : -1);
+      const last = end > lastDay ? lastDay : end;
+      return [start, closeOn(start < sinceDay ? sinceDay : start), closeOn(last), closeOn(last)];
+    };
+    const periodsOf = (timeframe: string): unknown[] => [-2, -1, 0].map((back) => candleOf(timeframe, timeframe === 'D' ? dayAt(lastDay, back) : back === 0 ? candlePeriodStart(timeframe, lastDay) : timeframe === 'W' ? dayAt(candlePeriodStart('W', lastDay), 7 * back) : candlePeriodShift(timeframe, candlePeriodStart(timeframe, lastDay), back)));
+    const monthStart = candlePeriodStart('M', lastDay);
+    const athBefore = (start: string): unknown[] => [closeOn(dayAt(start, -1)), dayAt(start, -1)];
+    expect(candles.candles.OLD).toEqual({ asOf: lastDay, close: lastClose, since: sinceDay, D: periodsOf('D'), W: periodsOf('W'), M: periodsOf('M'), Q: periodsOf('Q'), Y: periodsOf('Y'), ath: [athBefore(candlePeriodShift('M', monthStart, -1)), athBefore(monthStart)] });
+    expect(candles.candles.OLD.W.map((candle: unknown[]) => new Date(`${candle[0]}T00:00:00Z`).getUTCDay())).toEqual([1, 1, 1]);
     expect(box.logs.join('\n')).not.toContain('gmail.com');
   });
 
