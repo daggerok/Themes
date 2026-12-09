@@ -42,7 +42,7 @@ bun ./scripts/update-data.ts
 
 Run `bun ./scripts/update-data.ts -h` (or `--help`) to print the update controls and isolated-run example.
 
-Every control has a default in `scripts/update-data.config.json`; the updater and the workflow resolve them through the same `resolveControls` function. Precedence: file defaults < `advanced` JSON < nonblank named workflow inputs < protected Actions variable (`SEC_UA`) or environment variable. A blank named input inherits the file value, and a scheduled run uses the file defaults as-is.
+Every control has a default in `scripts/update-data.config.json`; the updater and the workflow resolve them through the same `resolveControls` function. Precedence: file defaults < `advanced` JSON < nonblank named workflow inputs < environment variable (`SEC_UA` only from the environment: the repository secret in the workflow). A blank named input inherits the file value, and a scheduled run uses the file defaults as-is.
 
 The **Update Themes ETFs data** GitHub Actions workflow (`.github/workflows/update-data.yml`, scheduled weekly and manually dispatchable) exposes 24 individual inputs plus an `advanced` JSON object (for example `{"SEC_YIELD":"0:5","VERBOSE":true}`) that reaches every remaining control, and commits `api/themes/**` and nothing else - a data run never rewrites app code or CI configuration. All supplied filters use **AND** logic.
 
@@ -113,7 +113,7 @@ Keys of `scripts/update-data.config.json`; also accepted as environment variable
 | `HISTORY_RANGE` | `max` | `max` or `Ny` (for example `5y`): limits the Yahoo history request window (explicit `period1`/`period2`); a window keeps the older published history and distributions (rescaled by the overlapping days), and a window that does not join them keeps the published history and returns. |
 | `EDGAR_FALLBACK` | `true` | Try the fund's own SEC N-PORT-P holdings when an official CSV cannot be obtained; used only when strictly newer than the published holdings. |
 | `SKIP_YAHOO` / `SKIP_THEMES` | `false` | Retain prior history or catalog/holdings data while skipping the corresponding provider stage. |
-| `SEC_UA` | `daggerok ETF feed daggerok@gmail.com` | User-Agent declared to SEC requests; the repository Actions variable `SEC_UA` overrides it when set. |
+| `SEC_UA` | the line of `~/.config/daggerok/sec-ua` | SEC User-Agent with your contact (`<your name> <your email>`); SEC policy requires automated tools to declare one. Never in a repo file. Order: the environment variable `SEC_UA` (your shell; in the workflow the repository secret `SEC_UA`, masked, passed only to the updater step, never a workflow input), else the one line of `~/.config/daggerok/sec-ua` (outside every repo: the first run of `investments/scripts/update-data.sh` asks for it once and saves it there), else blank: no request reaches SEC EDGAR, the EDGAR fallback is skipped with one `[ notice   ]` line and the published data is kept. Redacted in logs |
 | `VERBOSE` | `false` | Print retry and fallback notices. |
 | `USE_SYSTEM_CA` | `auto` | TLS trust store: `auto` restarts the updater once with Bun's `--use-system-ca` when a request fails with an untrusted-certificate error; `true` always uses the system CA store; `false` never restarts. Not an individual workflow input: use `advanced`, the config file or the CLI environment. |
 
