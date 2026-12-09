@@ -25,7 +25,7 @@
   "EDGAR_FALLBACK": "true",
   "SKIP_YAHOO": "false",
   "SKIP_THEMES": "false",
-  "SEC_UA": "daggerok ETF feed daggerok@gmail.com",
+  "SEC_UA": "",
   "VERBOSE": "false",
   "USE_SYSTEM_CA": "auto"
 }

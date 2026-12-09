@@ -109,7 +109,7 @@ describe('controls', () => {
   });
 
   test('brand env aliases: THEMES_<NAME> for every control and HISTORICAL_PAGE_SIZE, plain name wins, same validation', () => {
-    const sample: Record<string, string> = { CONCURRENCY: '7', TICKERS: 'BOTT', MAX_RETRIES: '4', HISTORY_RANGE: '5y', SKIP_YAHOO: 'true', TER: '0:1', SEC_UA: 'me me@x.io' };
+    const sample: Record<string, string> = { CONCURRENCY: '7', TICKERS: 'BOTT', MAX_RETRIES: '4', HISTORY_RANGE: '5y', SKIP_YAHOO: 'true', TER: '0:1', SEC_UA: 'me test@invalid.test' };
     for (const key of CONTROL_NAMES) {
       const value = sample[key] ?? file[key];
       expect([key, resolveControls(file, {}, {}, { [`THEMES_${key}`]: value })[key]]).toEqual([key, value]);
@@ -198,7 +198,7 @@ describe('controls 2', () => {
 
   test('--help lists every control independent of the cwd and the SEC contact default is the daggerok one', async () => {
     const child = Bun.spawn([process.execPath, path.join(scriptsDir, 'update-data.ts'), '--help'], {
-      cwd: tmpdir(), stdout: 'pipe', stderr: 'pipe', env: { PATH: process.env.PATH ?? '', HOME: process.env.HOME ?? '' },
+      cwd: tmpdir(), stdout: 'pipe', stderr: 'pipe', env: { NODE_ENV: 'test', PATH: process.env.PATH ?? '', HOME: process.env.HOME ?? '' },
     });
     const help = await new Response(child.stdout).text();
     await child.exited;
@@ -206,7 +206,7 @@ describe('controls 2', () => {
     expect(help).toContain('HISTORY_RANGE: max or Ny');
     expect(help).toContain('THEMES_<NAME>');
     expect(help).toContain('HISTORICAL_PAGE_SIZE');
-    expect(file.SEC_UA).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(file.SEC_UA).toBe('');
     expect(readConfig({}).secUserAgent).toBe(file.SEC_UA);
     expect(resolveControls(file, { SEC_UA: 'adv' }, { SEC_UA: 'in' }, { SEC_UA: 'protected' }).SEC_UA).toBe('protected');
   });
@@ -966,7 +966,7 @@ describe('network', () => {
       return String(url).startsWith(PROXY_PREFIX) ? new Response('Markdown Content:\nok') : new Response('no', { status: 403 });
     }) as typeof fetch;
     resetIssuerState();
-    const config = { ...readConfig({}), maxRetries: 1, requestSleepMs: 0, secUserAgent: 'daggerok ETF feed daggerok@gmail.com' };
+    const config = { ...readConfig({}), maxRetries: 1, requestSleepMs: 0, secUserAgent: 'Test Agent test@invalid.test' };
     const result = await fetchOfficialText('https://themesetfs.com/etfs', config, async () => {}, async () => {}, () => true);
     expect(result.via).toBe('proxy');
     expect(seen.filter((call) => call.url.startsWith(PROXY_PREFIX))).toHaveLength(1);
