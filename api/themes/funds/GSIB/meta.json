@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 1, 2026",
+  "asOfDate": "Dec 9, 2026",
   "aum": {
-    "asOfDate": "Dec 1, 2026",
-    "display": "$30.88M",
-    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
-    "value": 30884425
+    "asOfDate": "Dec 9, 2026",
+    "display": "$30.59M",
+    "source": "official Themes ETFs daily holdings CSV",
+    "value": 30589374
   },
-  "aumValue": 30884425,
+  "aumValue": 30589374,
   "category": "Thematic",
   "closePrice": "$57.69",
   "closePriceValue": 57.69,
@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/gsib",
-  "generatedAt": "2026-12-09T00:02:22Z",
+  "generatedAt": "2026-12-09T06:54:23Z",
   "history": {
     "asOf": "2026-12-08",
     "asOfDate": "Dec 8, 2026",
@@ -45,8 +45,8 @@
     "totalRows": 747
   },
   "holdings": {
-    "asOf": "2026-12-01",
-    "asOfDate": "Dec 1, 2026",
+    "asOf": "2026-12-09",
+    "asOfDate": "Dec 9, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -79,7 +79,7 @@
   },
   "name": "Global Systemically Important Banks ETF",
   "nav": {
-    "asOfDate": "Dec 1, 2026",
+    "asOfDate": "Dec 9, 2026",
     "display": "$57.64",
     "kind": "official Themes ETFs catalog NAV",
     "value": 57.64
@@ -110,7 +110,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 1, 2026",
+    "asOfDate": "Dec 9, 2026",
     "display": "530,000",
     "value": 530000
   },
@@ -121,19 +121,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/GSIB",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-GSIB.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
+    "holdingsSource": "official Themes ETFs daily holdings CSV",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Global-Systemically-Important-Banks-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
-    "retained": {
-      "holdings": true,
-      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
-    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "GSIB",
-  "totalNetAssets": 30884425
+  "totalNetAssets": 30589374
 }

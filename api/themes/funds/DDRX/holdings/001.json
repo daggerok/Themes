@@ -1,0 +1,125 @@
+{
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category"
+  ],
+  "page": 1,
+  "pageSize": 250,
+  "rows": [
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "6450267",
+      "Market Value": "$57727.27",
+      "Name": "SK hynix Inc",
+      "Shares Held": "60",
+      "Ticker": "000660 KS",
+      "Weight": "24.25%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "6771720",
+      "Market Value": "$66866.67",
+      "Name": "Samsung Electronics Co Ltd",
+      "Shares Held": "472",
+      "Ticker": "005930 KS",
+      "Weight": "28.09%"
+    },
+    {
+      "Asset Category": "#N/A",
+      "Identifier": "573874104-TRS-01/03/28MAR",
+      "Market Value": "$12330.36",
+      "Name": "MARVELL TECHNOLOGY, INC.-SWAP-MREX-L",
+      "Shares Held": "84",
+      "Ticker": "573874104-TRS-01/03/28MAR",
+      "Weight": "5.18%"
+    },
+    {
+      "Asset Category": "#N/A",
+      "Identifier": "595112103-TRS-01/03/28MAR",
+      "Market Value": "$52546.85",
+      "Name": "MICRON TECHNOLOGY, INC.-SWAP-MREX-L",
+      "Shares Held": "79",
+      "Ticker": "595112103-TRS-01/03/28MAR",
+      "Weight": "22.08%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "04626A103",
+      "Market Value": "$2899.20",
+      "Name": "Astera Labs Inc",
+      "Shares Held": "16",
+      "Ticker": "ALAB",
+      "Weight": "1.22%"
+    },
+    {
+      "Asset Category": "Money Market",
+      "Identifier": "31846V328",
+      "Market Value": "$83808.00",
+      "Name": "First American Treasury Obligations Fund 01/01/2040",
+      "Shares Held": "83,808",
+      "Ticker": "FXFXX",
+      "Weight": "35.21%"
+    },
+    {
+      "Asset Category": "#N/A",
+      "Identifier": "G7997R103-TRS-01/03/28MAR",
+      "Market Value": "$12330.96",
+      "Name": "SEAGATE TECHNOLOGY HOLDINGS PLC-SWAP-MREX-L",
+      "Shares Held": "24",
+      "Ticker": "G7997R103-TRS-01/03/28MAR",
+      "Weight": "5.18%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "49726J108",
+      "Market Value": "$6914.16",
+      "Name": "Kioxia Holdings Corp",
+      "Shares Held": "1,164",
+      "Ticker": "KXIAY",
+      "Weight": "2.90%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "74624M102",
+      "Market Value": "$3597.76",
+      "Name": "Everpure Inc",
+      "Shares Held": "32",
+      "Ticker": "P",
+      "Weight": "1.51%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "80004C200",
+      "Market Value": "$10662.40",
+      "Name": "Sandisk Corp",
+      "Shares Held": "119",
+      "Ticker": "SNDK",
+      "Weight": "4.48%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "958102105",
+      "Market Value": "$11343.76",
+      "Name": "Western Digital Corp",
+      "Shares Held": "38",
+      "Ticker": "WDC",
+      "Weight": "4.77%"
+    },
+    {
+      "Asset Category": "Money Market",
+      "Identifier": "Cash&Other",
+      "Market Value": "$-82985.31",
+      "Name": "Cash & Other",
+      "Shares Held": "-82,985.31",
+      "Ticker": "Cash&Other",
+      "Weight": "-34.86%"
+    }
+  ],
+  "ticker": "DDRX",
+  "totalRows": 12
+}

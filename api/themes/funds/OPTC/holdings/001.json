@@ -1,0 +1,251 @@
+{
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category"
+  ],
+  "page": 1,
+  "pageSize": 250,
+  "rows": [
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "6278351",
+      "Market Value": "$2496.67",
+      "Name": "Taihan Fiberoptics Co Ltd",
+      "Shares Held": "214",
+      "Ticker": "010170 KS",
+      "Weight": "0.36%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "219350105-TRS-01/03/28MAR",
+      "Market Value": "$146918.75",
+      "Name": "CORNING INCORPORATED-SWAP-MREX-L",
+      "Shares Held": "1,375",
+      "Ticker": "219350105-TRS-01/03/28MAR",
+      "Weight": "21.18%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "BFFJRM7",
+      "Market Value": "$6249.63",
+      "Name": "Zhongji Innolight Co Ltd",
+      "Shares Held": "100",
+      "Ticker": "300308 C2",
+      "Weight": "0.90%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "B02SCD8",
+      "Market Value": "$1492.09",
+      "Name": "FOCI Fiber Optic Communications Inc",
+      "Shares Held": "180",
+      "Ticker": "3363 TT",
+      "Weight": "0.22%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "B5L5H29",
+      "Market Value": "$1804.42",
+      "Name": "LuxNet Corp",
+      "Shares Held": "189",
+      "Ticker": "4979 TT",
+      "Weight": "0.26%"
+    },
+    {
+      "Asset Category": "#N/A",
+      "Identifier": "55024U109-TRS-01/03/28MAR",
+      "Market Value": "$88597.98",
+      "Name": "LUMENTUM HOLDINGS INC.-SWAP-MREX-L",
+      "Shares Held": "159",
+      "Ticker": "55024U109-TRS-01/03/28MAR",
+      "Weight": "12.77%"
+    },
+    {
+      "Asset Category": "#N/A",
+      "Identifier": "573874104-TRS-01/03/28MAR",
+      "Market Value": "$124918.29",
+      "Name": "MARVELL TECHNOLOGY, INC.-SWAP-MREX-L",
+      "Shares Held": "851",
+      "Ticker": "573874104-TRS-01/03/28MAR",
+      "Weight": "18.01%"
+    },
+    {
+      "Asset Category": "Industrials",
+      "Identifier": "6357562",
+      "Market Value": "$15493.98",
+      "Name": "Furukawa Electric Co Ltd",
+      "Shares Held": "1,200",
+      "Ticker": "5801 JP",
+      "Weight": "2.23%"
+    },
+    {
+      "Asset Category": "Industrials",
+      "Identifier": "6356707",
+      "Market Value": "$45284.08",
+      "Name": "Fujikura Ltd",
+      "Shares Held": "3,000",
+      "Ticker": "5803 JP",
+      "Weight": "6.53%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "BKSZX52",
+      "Market Value": "$3810.69",
+      "Name": "EZconn Corp",
+      "Shares Held": "127",
+      "Ticker": "6442 TT",
+      "Weight": "0.55%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "6405870",
+      "Market Value": "$6895.85",
+      "Name": "Hamamatsu Photonics KK",
+      "Shares Held": "500",
+      "Ticker": "6965 JP",
+      "Weight": "0.99%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "03823U102",
+      "Market Value": "$4966.73",
+      "Name": "Applied Optoelectronics Inc",
+      "Shares Held": "141",
+      "Ticker": "AAOI",
+      "Weight": "0.72%"
+    },
+    {
+      "Asset Category": "#N/A",
+      "Identifier": "BF0XD15-TRS-01/03/28MAR",
+      "Market Value": "$465.10",
+      "Name": "YANGTZE OPTICAL FIBRE AND CABLE JOINT STOCK LIMITED COMPANY-SWAP-MREX-L",
+      "Shares Held": "12",
+      "Ticker": "BF0XD15-TRS-01/03/28MAR",
+      "Weight": "0.07%"
+    },
+    {
+      "Asset Category": "#N/A",
+      "Identifier": "BFFJRM7-TRS-01/03/28MAR",
+      "Market Value": "$2562.35",
+      "Name": "ZHONGJI INNOLIGHT CO., LTD.-SWAP-MREX-L",
+      "Shares Held": "41",
+      "Ticker": "BFFJRM7-TRS-01/03/28MAR",
+      "Weight": "0.37%"
+    },
+    {
+      "Asset Category": "#N/A",
+      "Identifier": "BL5P4J3-TRS-01/03/28MAR",
+      "Market Value": "$839.28",
+      "Name": "SUZHOU TFC OPTICAL COMMUNICATION CO., LTD.-SWAP-MREX-L",
+      "Shares Held": "40",
+      "Ticker": "BL5P4J3-TRS-01/03/28MAR",
+      "Weight": "0.12%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "171779309",
+      "Market Value": "$64880.04",
+      "Name": "Ciena Corp",
+      "Shares Held": "246",
+      "Ticker": "CIEN",
+      "Weight": "9.35%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "19247G107",
+      "Market Value": "$78831.00",
+      "Name": "Coherent Corp",
+      "Shares Held": "342",
+      "Ticker": "COHR",
+      "Weight": "11.36%"
+    },
+    {
+      "Asset Category": "—",
+      "Identifier": "CASHEUR",
+      "Market Value": "$529.28",
+      "Name": "EURO",
+      "Shares Held": "487.05",
+      "Ticker": "EUR",
+      "Weight": "0.08%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "G3323L100",
+      "Market Value": "$18690.00",
+      "Name": "Fabrinet",
+      "Shares Held": "60",
+      "Ticker": "FN",
+      "Weight": "2.69%"
+    },
+    {
+      "Asset Category": "Money Market",
+      "Identifier": "31846V328",
+      "Market Value": "$390738.18",
+      "Name": "First American Treasury Obligations Fund 01/01/2040",
+      "Shares Held": "390,738.18",
+      "Ticker": "FXFXX",
+      "Weight": "56.33%"
+    },
+    {
+      "Asset Category": "—",
+      "Identifier": "CASHJPY",
+      "Market Value": "$427.85",
+      "Name": "JAPANESE YEN",
+      "Shares Held": "68,792",
+      "Ticker": "JPY",
+      "Weight": "0.06%"
+    },
+    {
+      "Asset Category": "—",
+      "Identifier": "CASHKRW",
+      "Market Value": "$74.01",
+      "Name": "SOUTH KOREA WON",
+      "Shares Held": "97,689",
+      "Ticker": "KRW",
+      "Weight": "0.01%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "5902941",
+      "Market Value": "$72533.81",
+      "Name": "Nokia Oyj",
+      "Shares Held": "9,255",
+      "Ticker": "NOKIA FH",
+      "Weight": "10.46%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "73044W302",
+      "Market Value": "$1151.40",
+      "Name": "POET Technologies Inc",
+      "Shares Held": "303",
+      "Ticker": "POET",
+      "Weight": "0.17%"
+    },
+    {
+      "Asset Category": "—",
+      "Identifier": "CASHTWD",
+      "Market Value": "$-4787.35",
+      "Name": "NEW TAIWAN DOLLAR",
+      "Shares Held": "-157,953.94",
+      "Ticker": "TWD",
+      "Weight": "-0.69%"
+    },
+    {
+      "Asset Category": "Money Market",
+      "Identifier": "Cash&Other",
+      "Market Value": "$-382210.04",
+      "Name": "Cash & Other",
+      "Shares Held": "-382,210.04",
+      "Ticker": "Cash&Other",
+      "Weight": "-55.10%"
+    }
+  ],
+  "ticker": "OPTC",
+  "totalRows": 26
+}

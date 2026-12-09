@@ -1,19 +1,21 @@
 {
 "schemaVersion": 1,
-"generatedAt": "2026-12-09T05:52:27Z",
+"generatedAt": "2026-12-09T06:54:35Z",
 "basis": "Close",
 "source": "Yahoo Finance public chart API (split-adjusted daily close)",
 "windows": ["1W","1M","1Q","6M","1Y","2Y","3Y","5Y","10Y"],
-"counts": {"symbols":11},
+"counts": {"symbols":13},
 "ranges": {
 "AGMI": {"asOf":"2026-12-08","close":56.574,"since":"2024-05-03","low":[55.407,48.345,48.345,48.345,48.345,24.261,null,null,null],"high":[57.258,66.116,79.762,81.22,89.655,89.655,null,null,null]},
 "AUMI": {"asOf":"2026-12-08","close":87.556,"since":"2023-12-13","low":[82.915,72.21,72.21,72.21,72.21,34.17,null,null,null],"high":[88.68,96.703,102.819,110.005,122.217,122.217,null,null,null]},
 "BOTT": {"asOf":"2026-12-08","close":36.64,"since":"2024-04-22","low":[35.577,29.844,29.844,29.844,29.844,22.055,null,null,null],"high":[39.113,39.33,43.556,52.736,63.74,63.74,null,null,null]},
 "CLOD": {"asOf":"2026-12-08","close":32.969,"since":"2023-12-15","low":[31.776,29.566,29.566,29.117,24.754,24.754,null,null,null],"high":[32.969,33.38,36.92,36.92,36.92,36.92,null,null,null]},
 "COPA": {"asOf":"2026-12-08","close":38.871,"since":"2024-09-24","low":[38.675,34.579,34.579,34.579,34.579,18.513,null,null,null],"high":[39.663,46.14,58.629,58.988,58.988,58.988,null,null,null]},
+"DDRX": {"asOf":"2026-12-08","close":23.73,"since":"2026-12-02","low":[null,null,null,null,null,null,null,null,null],"high":[null,null,null,null,null,null,null,null,null]},
 "DRGN": {"asOf":"2026-12-08","close":26,"since":"2025-07-15","low":[25.395,23.945,23.945,23.945,23.945,null,null,null,null],"high":[27.03,28.814,34.551,38.643,40.88,null,null,null,null]},
 "GSIB": {"asOf":"2026-12-08","close":57.676,"since":"2023-12-15","low":[57.676,56.245,56.245,56.245,48.622,32.43,null,null,null],"high":[59.183,62.024,66.319,66.632,66.632,66.632,null,null,null]},
 "NATO": {"asOf":"2026-12-08","close":37.454,"since":"2024-10-11","low":[36.905,34.174,34.174,34.174,34.174,25.305,null,null,null],"high":[37.98,37.98,39.033,43.715,44.22,44.22,null,null,null]},
+"OPTC": {"asOf":"2026-12-08","close":23.18,"since":"2026-12-02","low":[null,null,null,null,null,null,null,null,null],"high":[null,null,null,null,null,null,null,null,null]},
 "SPAM": {"asOf":"2026-12-08","close":54.374,"since":"2023-12-08","low":[47.724,41.74,41.74,37.524,27.432,25.669,25.222,null,null],"high":[54.374,54.374,54.374,54.374,54.374,54.374,54.374,null,null]},
 "URAN": {"asOf":"2026-12-08","close":28.48,"since":"2024-09-24","low":[28.344,26.818,26.818,26.818,26.818,23.484,null,null,null],"high":[29.94,32.736,40.82,41.745,54.71,54.71,null,null,null]},
 "WISE": {"asOf":"2026-12-08","close":24.916,"since":"2023-12-08","low":[24.845,23.449,23.449,23.449,23.449,23.449,23.449,null,null],"high":[26.994,30.002,36.24,40.77,44.996,47.721,47.721,null,null]}

@@ -1,14 +1,14 @@
 {
   "counts": {
     "funds": 13,
-    "history": 7063,
-    "holdings": 546
+    "history": 7073,
+    "holdings": 583
   },
   "funds": [
     {
-      "asOfDate": "Dec 1, 2026",
-      "aum": "$7.71M",
-      "aumValue": 7712180,
+      "asOfDate": "Dec 9, 2026",
+      "aum": "$7.90M",
+      "aumValue": 7902874,
       "category": "Commodities",
       "closePrice": "$56.88",
       "closePriceValue": 56.88,
@@ -135,9 +135,9 @@
       "ticker": "AGMI"
     },
     {
-      "asOfDate": "Dec 1, 2026",
-      "aum": "$19.27M",
-      "aumValue": 19271907,
+      "asOfDate": "Dec 9, 2026",
+      "aum": "$21.16M",
+      "aumValue": 21163680,
       "category": "Commodities",
       "closePrice": "$88.61",
       "closePriceValue": 88.61,
@@ -152,7 +152,7 @@
       "exchange": "NasdaqGM",
       "fundPage": "https://themesetfs.com/etfs/aumi",
       "history": 749,
-      "holdings": 35,
+      "holdings": 34,
       "inceptionDate": null,
       "metrics": {
         "ytd": -4.77,
@@ -264,9 +264,9 @@
       "ticker": "AUMI"
     },
     {
-      "asOfDate": "Dec 1, 2026",
-      "aum": "$64.83M",
-      "aumValue": 64827840,
+      "asOfDate": "Dec 9, 2026",
+      "aum": "$60.63M",
+      "aumValue": 60628095,
       "category": "Thematic",
       "closePrice": "$35.58",
       "closePriceValue": 35.58,
@@ -393,9 +393,9 @@
       "ticker": "BOTT"
     },
     {
-      "asOfDate": "Dec 1, 2026",
-      "aum": "$1.92M",
-      "aumValue": 1922538,
+      "asOfDate": "Dec 9, 2026",
+      "aum": "$1.98M",
+      "aumValue": 1976544,
       "category": "Thematic",
       "closePrice": "$31.78",
       "closePriceValue": 31.78,
@@ -522,9 +522,9 @@
       "ticker": "CLOD"
     },
     {
-      "asOfDate": "Dec 1, 2026",
-      "aum": "$9.20M",
-      "aumValue": 9195744,
+      "asOfDate": "Dec 9, 2026",
+      "aum": "$9.35M",
+      "aumValue": 9354288,
       "category": "Commodities",
       "closePrice": "$38.68",
       "closePriceValue": 38.68,
@@ -651,21 +651,25 @@
       "ticker": "COPA"
     },
     {
-      "aum": "—",
-      "aumValue": null,
+      "asOfDate": "Dec 9, 2026",
+      "aum": "$238.03K",
+      "aumValue": 238034,
       "category": "Thematic",
       "closePrice": "$23.57",
       "closePriceValue": 23.57,
-      "dataFile": null,
+      "dataFile": "./funds/DDRX/meta.json",
+      "distributionFrequency": "00 - None",
       "distributions": {
         "dividend": null,
         "exDate": null,
         "frequency": "00 - None",
         "paymentsPerYear": null
       },
+      "exchange": "Cboe US",
       "fundPage": "https://themesetfs.com/etfs/ddrx",
-      "history": 0,
-      "holdings": 0,
+      "history": 5,
+      "holdings": 12,
+      "inceptionDate": null,
       "metrics": {
         "ytd": null,
         "tr1y": null,
@@ -685,18 +689,18 @@
         "dividendYieldBasis": null,
         "secYield": null,
         "secYieldText": "—",
-        "week52Low": null,
-        "week52High": null,
-        "range52w": null,
-        "range52wClose": null,
-        "range52wAsOf": null,
-        "range52wSince": null,
-        "range52wBasis": null,
-        "pctFrom52wHigh": null,
-        "athPrice": null,
-        "athDate": null,
-        "athBasis": null,
-        "pctFromAth": null,
+        "week52Low": 23.57,
+        "week52High": 26.48,
+        "range52w": 5.5,
+        "range52wClose": 23.73,
+        "range52wAsOf": "2026-12-08",
+        "range52wSince": "2026-12-02",
+        "range52wBasis": "Close",
+        "pctFrom52wHigh": -10.39,
+        "athPrice": 26.48,
+        "athDate": "2026-12-03",
+        "athBasis": "daily closes since 2026-12-02",
+        "pctFromAth": -10.39,
         "volatility1y": null,
         "sigmaFromMean60d": null,
         "high60d": null,
@@ -740,21 +744,45 @@
         "relStrength3mQqq": null,
         "stressReturnQqq": null,
         "stressBasisQqq": null,
-        "benchmarkAsOf": null,
+        "benchmarkAsOf": "2026-12-08",
         "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-        "performanceAsOf": null
+        "performanceAsOf": "2026-12-08"
       },
       "name": "Memory ETF",
       "nav": "$23.75",
+      "navKind": "official Themes ETFs catalog NAV",
       "navValue": 23.75,
+      "providerCategory": "Thematic",
+      "returns": {
+        "monthEnd": {
+          "asOfDate": "Dec 8, 2026",
+          "sinceInception": null,
+          "sinceInceptionCumulative": null,
+          "yr1": null,
+          "yr10": null,
+          "yr3": null,
+          "yr5": null,
+          "ytd": null
+        },
+        "quarterEnd": {
+          "asOfDate": null,
+          "sinceInception": null,
+          "sinceInceptionCumulative": null,
+          "yr1": null,
+          "yr10": null,
+          "yr3": null,
+          "yr5": null,
+          "ytd": null
+        }
+      },
       "ter": "0.55%",
       "terValue": 0.55,
       "ticker": "DDRX"
     },
     {
-      "asOfDate": "Dec 1, 2026",
-      "aum": "$16.62M",
-      "aumValue": 16621158,
+      "asOfDate": "Dec 9, 2026",
+      "aum": "$15.98M",
+      "aumValue": 15981878,
       "category": "Thematic",
       "closePrice": "$25.40",
       "closePriceValue": 25.4,
@@ -881,9 +909,9 @@
       "ticker": "DRGN"
     },
     {
-      "asOfDate": "Dec 1, 2026",
-      "aum": "$30.88M",
-      "aumValue": 30884425,
+      "asOfDate": "Dec 9, 2026",
+      "aum": "$30.59M",
+      "aumValue": 30589374,
       "category": "Thematic",
       "closePrice": "$57.69",
       "closePriceValue": 57.69,
@@ -1010,9 +1038,9 @@
       "ticker": "GSIB"
     },
     {
-      "asOfDate": "Dec 1, 2026",
-      "aum": "$86.10M",
-      "aumValue": 86104705,
+      "asOfDate": "Dec 9, 2026",
+      "aum": "$80.21M",
+      "aumValue": 80208698,
       "category": "Thematic",
       "closePrice": "$37.24",
       "closePriceValue": 37.24,
@@ -1139,21 +1167,25 @@
       "ticker": "NATO"
     },
     {
-      "aum": "—",
-      "aumValue": null,
+      "asOfDate": "Dec 9, 2026",
+      "aum": "$693.68K",
+      "aumValue": 693678,
       "category": "Thematic",
       "closePrice": "$23.28",
       "closePriceValue": 23.28,
-      "dataFile": null,
+      "dataFile": "./funds/OPTC/meta.json",
+      "distributionFrequency": "00 - None",
       "distributions": {
         "dividend": null,
         "exDate": null,
         "frequency": "00 - None",
         "paymentsPerYear": null
       },
+      "exchange": "Cboe US",
       "fundPage": "https://themesetfs.com/etfs/optc",
-      "history": 0,
-      "holdings": 0,
+      "history": 5,
+      "holdings": 26,
+      "inceptionDate": null,
       "metrics": {
         "ytd": null,
         "tr1y": null,
@@ -1173,18 +1205,18 @@
         "dividendYieldBasis": null,
         "secYield": null,
         "secYieldText": "—",
-        "week52Low": null,
-        "week52High": null,
-        "range52w": null,
-        "range52wClose": null,
-        "range52wAsOf": null,
-        "range52wSince": null,
-        "range52wBasis": null,
-        "pctFrom52wHigh": null,
-        "athPrice": null,
-        "athDate": null,
-        "athBasis": null,
-        "pctFromAth": null,
+        "week52Low": 23.18,
+        "week52High": 25.87,
+        "range52w": 0,
+        "range52wClose": 23.18,
+        "range52wAsOf": "2026-12-08",
+        "range52wSince": "2026-12-02",
+        "range52wBasis": "Close",
+        "pctFrom52wHigh": -10.4,
+        "athPrice": 25.87,
+        "athDate": "2026-12-03",
+        "athBasis": "daily closes since 2026-12-02",
+        "pctFromAth": -10.4,
         "volatility1y": null,
         "sigmaFromMean60d": null,
         "high60d": null,
@@ -1228,21 +1260,45 @@
         "relStrength3mQqq": null,
         "stressReturnQqq": null,
         "stressBasisQqq": null,
-        "benchmarkAsOf": null,
+        "benchmarkAsOf": "2026-12-08",
         "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-        "performanceAsOf": null
+        "performanceAsOf": "2026-12-08"
       },
       "name": "Optical ETF",
       "nav": "$23.20",
+      "navKind": "official Themes ETFs catalog NAV",
       "navValue": 23.2,
+      "providerCategory": "Thematic",
+      "returns": {
+        "monthEnd": {
+          "asOfDate": "Dec 8, 2026",
+          "sinceInception": null,
+          "sinceInceptionCumulative": null,
+          "yr1": null,
+          "yr10": null,
+          "yr3": null,
+          "yr5": null,
+          "ytd": null
+        },
+        "quarterEnd": {
+          "asOfDate": null,
+          "sinceInception": null,
+          "sinceInceptionCumulative": null,
+          "yr1": null,
+          "yr10": null,
+          "yr3": null,
+          "yr5": null,
+          "ytd": null
+        }
+      },
       "ter": "0.55%",
       "terValue": 0.55,
       "ticker": "OPTC"
     },
     {
-      "asOfDate": "Dec 1, 2026",
-      "aum": "$8.62M",
-      "aumValue": 8618778,
+      "asOfDate": "Dec 9, 2026",
+      "aum": "$9.76M",
+      "aumValue": 9757512,
       "category": "Thematic",
       "closePrice": "$51.88",
       "closePriceValue": 51.88,
@@ -1369,9 +1425,9 @@
       "ticker": "SPAM"
     },
     {
-      "asOfDate": "Dec 1, 2026",
-      "aum": "$20.09M",
-      "aumValue": 20085100,
+      "asOfDate": "Dec 9, 2026",
+      "aum": "$19.97M",
+      "aumValue": 19965260,
       "category": "Commodities",
       "closePrice": "$28.34",
       "closePriceValue": 28.34,
@@ -1498,9 +1554,9 @@
       "ticker": "URAN"
     },
     {
-      "asOfDate": "Dec 1, 2026",
-      "aum": "$18.82M",
-      "aumValue": 18815832,
+      "asOfDate": "Dec 9, 2026",
+      "aum": "$17.93M",
+      "aumValue": 17932968,
       "category": "Thematic",
       "closePrice": "$24.84",
       "closePriceValue": 24.84,
@@ -1627,7 +1683,7 @@
       "ticker": "WISE"
     }
   ],
-  "generatedAt": "2026-12-09T05:52:27Z",
+  "generatedAt": "2026-12-09T06:54:35Z",
   "source": {
     "catalog": "https://themesetfs.com/etfs",
     "catalogNote": "Server-rendered catalog exposing window.productsData.",

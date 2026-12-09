@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 1, 2026",
+  "asOfDate": "Dec 9, 2026",
   "aum": {
-    "asOfDate": "Dec 1, 2026",
-    "display": "$18.82M",
-    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
-    "value": 18815832
+    "asOfDate": "Dec 9, 2026",
+    "display": "$17.93M",
+    "source": "official Themes ETFs daily holdings CSV",
+    "value": 17932968
   },
-  "aumValue": 18815832,
+  "aumValue": 17932968,
   "category": "Thematic",
   "closePrice": "$24.84",
   "closePriceValue": 24.84,
@@ -28,7 +28,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/wise",
-  "generatedAt": "2026-12-09T00:02:27Z",
+  "generatedAt": "2026-12-09T06:54:28Z",
   "history": {
     "asOf": "2026-12-08",
     "asOfDate": "Dec 8, 2026",
@@ -41,8 +41,8 @@
     "totalRows": 752
   },
   "holdings": {
-    "asOf": "2026-12-01",
-    "asOfDate": "Dec 1, 2026",
+    "asOf": "2026-12-09",
+    "asOfDate": "Dec 9, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -75,7 +75,7 @@
   },
   "name": "Generative Artificial Intelligence ETF",
   "nav": {
-    "asOfDate": "Dec 1, 2026",
+    "asOfDate": "Dec 9, 2026",
     "display": "$24.82",
     "kind": "official Themes ETFs catalog NAV",
     "value": 24.82
@@ -106,7 +106,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 1, 2026",
+    "asOfDate": "Dec 9, 2026",
     "display": "720,000",
     "value": 720000
   },
@@ -117,19 +117,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/WISE",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-WISE.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
+    "holdingsSource": "official Themes ETFs daily holdings CSV",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Generative-Artificial-Intelligence-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
-    "retained": {
-      "holdings": true,
-      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
-    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "WISE",
-  "totalNetAssets": 18815832
+  "totalNetAssets": 17932968
 }

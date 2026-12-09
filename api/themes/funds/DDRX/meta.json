@@ -1,0 +1,126 @@
+{
+  "asOfDate": "Dec 9, 2026",
+  "aum": {
+    "asOfDate": "Dec 9, 2026",
+    "display": "$238.03K",
+    "source": "official Themes ETFs daily holdings CSV",
+    "value": 238034
+  },
+  "aumValue": 238034,
+  "category": "Thematic",
+  "closePrice": "$23.57",
+  "closePriceValue": 23.57,
+  "dataFile": "./funds/DDRX/meta.json",
+  "distributionFrequency": "00 - None",
+  "distributions": {
+    "frequency": "00 - None",
+    "headers": [
+      "Ex-Date",
+      "Amount"
+    ],
+    "paymentsPerYear": null,
+    "rows": []
+  },
+  "exchange": "Cboe US",
+  "fundPage": "https://themesetfs.com/etfs/ddrx",
+  "generatedAt": "2026-12-09T06:54:21Z",
+  "history": {
+    "asOf": "2026-12-08",
+    "asOfDate": "Dec 8, 2026",
+    "pageSize": 1000,
+    "pages": [
+      "./history/001.json"
+    ],
+    "source": "https://query1.finance.yahoo.com/v8/finance/chart/DDRX",
+    "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
+    "totalRows": 5
+  },
+  "holdings": {
+    "asOf": "2026-12-09",
+    "asOfDate": "Dec 9, 2026",
+    "pageSize": 250,
+    "pages": [
+      "./holdings/001.json"
+    ],
+    "source": "https://themesetfs.com/storage/holdings/Holdings-DDRX.csv",
+    "sourceKind": "official Themes ETFs daily holdings CSV",
+    "totalRows": 12
+  },
+  "metrics": {
+    "ytd": null,
+    "tr1y": null,
+    "tr3y": null,
+    "tr5y": null,
+    "tr10y": null,
+    "cagr3y": null,
+    "cagr5y": null,
+    "cagr10y": null,
+    "siAnn": null,
+    "dividendYield": null,
+    "dividendYieldText": "—",
+    "distributionYield": null,
+    "distributionYieldText": "—",
+    "yield12M": null,
+    "yield12MText": "—",
+    "dividendYieldBasis": null,
+    "secYield": null,
+    "secYieldText": "—",
+    "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
+    "performanceAsOf": "2026-12-08"
+  },
+  "name": "Memory ETF",
+  "nav": {
+    "asOfDate": "Dec 9, 2026",
+    "display": "$23.75",
+    "kind": "official Themes ETFs catalog NAV",
+    "value": 23.75
+  },
+  "navKind": "official Themes ETFs catalog NAV",
+  "navValue": 23.75,
+  "providerCategory": "Thematic",
+  "returns": {
+    "monthEnd": {
+      "asOfDate": "Dec 8, 2026",
+      "sinceInception": null,
+      "sinceInceptionCumulative": null,
+      "yr1": null,
+      "yr10": null,
+      "yr3": null,
+      "yr5": null,
+      "ytd": null
+    },
+    "quarterEnd": {
+      "asOfDate": null,
+      "sinceInception": null,
+      "sinceInceptionCumulative": null,
+      "yr1": null,
+      "yr10": null,
+      "yr3": null,
+      "yr5": null,
+      "ytd": null
+    }
+  },
+  "sharesOutstanding": {
+    "asOfDate": "Dec 9, 2026",
+    "display": "10,000",
+    "value": 10000
+  },
+  "source": {
+    "catalog": "https://themesetfs.com/etfs",
+    "factsheet": "https://themesetfs.com/documents/Factsheets/Themes-ETFs-Factsheet-DDRX-%2812.02.2026%29.pdf",
+    "fundPage": "https://themesetfs.com/etfs/ddrx",
+    "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
+    "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/DDRX",
+    "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-DDRX.csv",
+    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
+    "prospectus": "https://themesetfs.com/documents/SummaryProspectus/e151123_Themes%20Memory%20ETF_497K_Web.pdf",
+    "provider": "Themes Management Company LLC (Themes ETFs)",
+    "registrant": "Themes ETF Trust, CIK 0001976322",
+    "site": "https://themesetfs.com"
+  },
+  "ter": "0.55%",
+  "terValue": 0.55,
+  "ticker": "DDRX",
+  "totalNetAssets": 238034
+}

@@ -1,0 +1,44 @@
+{
+  "headers": [
+    "Date",
+    "Close",
+    "Adj Close",
+    "Volume"
+  ],
+  "page": 1,
+  "pageSize": 1000,
+  "rows": [
+    {
+      "Adj Close": "23.73",
+      "Close": "23.73",
+      "Date": "2026-12-08",
+      "Volume": "200"
+    },
+    {
+      "Adj Close": "23.57",
+      "Close": "23.57",
+      "Date": "2026-12-07",
+      "Volume": "200"
+    },
+    {
+      "Adj Close": "25.11",
+      "Close": "25.11",
+      "Date": "2026-12-04",
+      "Volume": "100"
+    },
+    {
+      "Adj Close": "26.48",
+      "Close": "26.48",
+      "Date": "2026-12-03",
+      "Volume": "300"
+    },
+    {
+      "Adj Close": "25.15",
+      "Close": "25.15",
+      "Date": "2026-12-02",
+      "Volume": "100"
+    }
+  ],
+  "ticker": "DDRX",
+  "totalRows": 5
+}
