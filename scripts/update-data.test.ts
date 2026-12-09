@@ -450,12 +450,14 @@ function repo(seed: (api: string) => void = () => {}) {
   seed(api);
   const calls: Array<{ url: string; at: number }> = [];
   const logs: string[] = [];
+  const warns: string[] = [];
   const read = (rel: string): string => readFileSync(path.join(api, rel), 'utf8');
   const json = (rel: string) => JSON.parse(read(rel));
   const run = async (handler: (url: string) => Response, env: Record<string, string> = {}): Promise<unknown> => {
     globalThis.fetch = (async (input: RequestInfo | URL) => { const url = String(input); calls.push({ url, at: Date.now() }); return handler(url); }) as typeof fetch;
     console.log = (...args: unknown[]) => { logs.push(args.join(' ')); };
-    console.warn = console.error = () => {};
+    console.warn = (...args: unknown[]) => { warns.push(args.join(' ')); };
+    console.error = () => {};
     // proxy pacing waits 3.2 s between starts; skip the real wait unless the test runs its own fake clock
     if (Date.now === realNow) globalThis.setTimeout = ((callback: () => void, ms?: number) => realSetTimeout(callback, ms && ms >= 1000 ? 0 : ms)) as unknown as typeof setTimeout;
     setApiRoot(api);
@@ -474,7 +476,7 @@ function repo(seed: (api: string) => void = () => {}) {
   const files = (): string[] => (readdirSync(api, { recursive: true }) as string[]).filter((f) => statSync(path.join(api, f)).isFile()).sort();
   const backdate = (): void => { for (const f of files()) utimesSync(path.join(api, f), 1_000_000_000, 1_000_000_000); };
   const touched = (): string[] => files().filter((f) => statSync(path.join(api, f)).mtimeMs !== 1_000_000_000_000);
-  return { root, api, calls, logs, read, json, run, files, backdate, touched, tickers: (): string[] => json('index.json').funds.map((f: any) => f.ticker) };
+  return { root, api, calls, logs, warns, read, json, run, files, backdate, touched, tickers: (): string[] => json('index.json').funds.map((f: any) => f.ticker) };
 }
 const live = { SKIP_YAHOO: 'false' };
 const seedPublished = (api: string, withHistory = false) => {
@@ -921,6 +923,42 @@ describe('pipeline 5', () => {
     expect(lines()).toEqual([]);
     expect(await box.run(feed(three))).toBeNull();
     expect(lines()).toEqual(['NEW FUNDS: NEWB']);
+  });
+
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund', async () => {
+    const box = repo();
+    expect(await box.run(feed([{ t: 'AAA', days: 30 }]), live)).toBeNull(); // closes 20 + 0.01 a day, the last bar today
+    const history = () => box.files().filter((f) => f.startsWith('funds/AAA/history/')).map((f) => [f, box.read(f)]);
+    const published = history();
+    const meta = box.read('funds/AAA/meta.json');
+    const last = Math.floor(Date.now() / 86_400_000) * 86_400;
+    const chart = (timestamps: number[]) => {
+      const close = timestamps.map((t) => (t === last ? 20.29 : 20.28));
+      return Response.json({ chart: { result: [{ timestamp: timestamps, indicators: { quote: [{ close, volume: close.map(() => 5) }], adjclose: [{ adjclose: close }] }, events: {}, meta: { fullExchangeName: 'NYSEArca' } }] } });
+    };
+    let retry: number[] | null = null;
+    const chartUrls: string[] = [];
+    const world = feed([{ t: 'AAA', days: 30, nav: '21.00' }], (url) => {
+      if (!/chart\/AAA\?/.test(url) || url.includes('includePrePost=false')) return null;
+      chartUrls.push(url);
+      return chart(url.includes('period1=0&') ? [last + 13 * 86_400] : retry ?? [last + 13 * 86_400]);
+    });
+    // no overlap twice (Yahoo serves one bar 13 days after the last published day): the history stays byte for byte, the new NAV is published, not failed
+    expect(await box.run(world, live)).toBeNull();
+    expect(history()).toEqual(published);
+    expect(box.read('funds/AAA/meta.json')).not.toBe(meta);
+    expect(box.json('funds/AAA/meta.json').navValue).toBe(21);
+    expect(chartUrls.some((url) => url.includes(`period1=${last - 10 * 86_400}&`))).toBe(true); // the last published day minus 10 days
+    expect(box.warns.filter((line) => line.startsWith('[ chart    ] AAA:'))).toHaveLength(1);
+    expect(box.warns[box.warns.length - 1]).toContain('kept the published history');
+    expect(process.exitCode ?? 0).toBe(0);
+
+    // the request from 10 days before overlaps the published days: joined, the history grows
+    retry = [last - 86_400, last, last + 13 * 86_400];
+    expect(await box.run(world, live)).toBeNull();
+    expect(box.json('funds/AAA/meta.json').history.totalRows).toBe(31);
+    expect(box.warns[box.warns.length - 1]).toContain('joined it');
+    expect(process.exitCode ?? 0).toBe(0);
   });
 });
 
