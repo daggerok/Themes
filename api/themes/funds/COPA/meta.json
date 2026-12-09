@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 9, 2026",
     "display": "$9.35M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 9354288
   },
   "aumValue": 9354288,
   "category": "Commodities",
-  "closePrice": "$38.68",
-  "closePriceValue": 38.68,
+  "closePrice": "$38.87",
+  "closePriceValue": 38.87,
   "dataFile": "./funds/COPA/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/copa",
-  "generatedAt": "2026-12-09T06:54:20Z",
+  "generatedAt": "2026-12-09T16:24:27Z",
   "history": {
-    "asOf": "2026-12-08",
-    "asOfDate": "Dec 8, 2026",
+    "asOf": "2026-12-09",
+    "asOfDate": "Dec 9, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/COPA",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 554
+    "totalRows": 555
   },
   "holdings": {
     "asOf": "2026-12-09",
@@ -65,31 +65,31 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 4.75,
-    "dividendYieldText": "4.75%",
-    "distributionYield": 4.75,
-    "distributionYieldText": "4.75%",
-    "yield12M": 4.75,
-    "yield12MText": "4.75%",
+    "dividendYield": 4.72,
+    "dividendYieldText": "4.72%",
+    "distributionYield": 4.72,
+    "distributionYieldText": "4.72%",
+    "yield12M": 4.72,
+    "yield12MText": "4.72%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-08"
+    "performanceAsOf": "2026-12-09"
   },
   "name": "Copper Miners ETF",
   "nav": {
     "asOfDate": "Dec 9, 2026",
-    "display": "$38.72",
+    "display": "$38.98",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 38.72
+    "value": 38.98
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 38.72,
+  "navValue": 38.98,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 8, 2026",
+      "asOfDate": "Dec 9, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
       "yr1": 0.34,
@@ -121,11 +121,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/COPA",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-COPA.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Copper-Miners-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",

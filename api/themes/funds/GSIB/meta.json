@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 9, 2026",
     "display": "$30.59M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 30589374
   },
   "aumValue": 30589374,
   "category": "Thematic",
-  "closePrice": "$57.69",
-  "closePriceValue": 57.69,
+  "closePrice": "$57.68",
+  "closePriceValue": 57.68,
   "dataFile": "./funds/GSIB/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/gsib",
-  "generatedAt": "2026-12-09T06:54:23Z",
+  "generatedAt": "2026-12-09T16:25:01Z",
   "history": {
     "asOf": "2026-12-08",
     "asOfDate": "Dec 8, 2026",
@@ -80,12 +80,12 @@
   "name": "Global Systemically Important Banks ETF",
   "nav": {
     "asOfDate": "Dec 9, 2026",
-    "display": "$57.64",
+    "display": "$57.72",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 57.64
+    "value": 57.72
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 57.64,
+  "navValue": 57.72,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
@@ -121,11 +121,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/GSIB",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-GSIB.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Global-Systemically-Important-Banks-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",

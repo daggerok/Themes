@@ -11,6 +11,12 @@
     {
       "Adj Close": "38.87",
       "Close": "38.87",
+      "Date": "2026-12-09",
+      "Volume": "22"
+    },
+    {
+      "Adj Close": "38.87",
+      "Close": "38.87",
       "Date": "2026-12-08",
       "Volume": "200"
     },
@@ -3334,5 +3340,5 @@
     }
   ],
   "ticker": "COPA",
-  "totalRows": 554
+  "totalRows": 555
 }

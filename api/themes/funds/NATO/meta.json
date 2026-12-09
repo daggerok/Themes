@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 9, 2026",
     "display": "$80.21M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 80208698
   },
   "aumValue": 80208698,
   "category": "Thematic",
-  "closePrice": "$37.24",
-  "closePriceValue": 37.24,
+  "closePrice": "$37.45",
+  "closePriceValue": 37.45,
   "dataFile": "./funds/NATO/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/nato",
-  "generatedAt": "2026-12-09T06:54:24Z",
+  "generatedAt": "2026-12-09T16:24:34Z",
   "history": {
-    "asOf": "2026-12-08",
-    "asOfDate": "Dec 8, 2026",
+    "asOf": "2026-12-09",
+    "asOfDate": "Dec 9, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/NATO",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 541
+    "totalRows": 542
   },
   "holdings": {
     "asOf": "2026-12-09",
@@ -56,8 +56,8 @@
     "totalRows": 92
   },
   "metrics": {
-    "ytd": -2.09,
-    "tr1y": 2.77,
+    "ytd": -0.16,
+    "tr1y": 4.8,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -65,38 +65,38 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 0.46,
-    "dividendYieldText": "0.46%",
-    "distributionYield": 0.46,
-    "distributionYieldText": "0.46%",
-    "yield12M": 0.46,
-    "yield12MText": "0.46%",
+    "dividendYield": 0.45,
+    "dividendYieldText": "0.45%",
+    "distributionYield": 0.45,
+    "distributionYieldText": "0.45%",
+    "yield12M": 0.45,
+    "yield12MText": "0.45%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-08"
+    "performanceAsOf": "2026-12-09"
   },
   "name": "Transatlantic Defense ETF",
   "nav": {
     "asOfDate": "Dec 9, 2026",
-    "display": "$37.29",
+    "display": "$37.48",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 37.29
+    "value": 37.48
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 37.29,
+  "navValue": 37.48,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 8, 2026",
+      "asOfDate": "Dec 9, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 2.77,
+      "yr1": 4.8,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -2.09
+      "ytd": -0.16
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -121,11 +121,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/NATO",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-NATO.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Transatlantic-Defense-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
