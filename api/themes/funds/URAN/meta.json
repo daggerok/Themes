@@ -8,8 +8,8 @@
   },
   "aumValue": 20085100,
   "category": "Commodities",
-  "closePrice": "$29.04",
-  "closePriceValue": 29.04,
+  "closePrice": "$28.34",
+  "closePriceValue": 28.34,
   "dataFile": "./funds/URAN/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/uran",
-  "generatedAt": "2026-12-08T02:56:08Z",
+  "generatedAt": "2026-12-09T00:02:24Z",
   "history": {
-    "asOf": "2026-12-07",
-    "asOfDate": "Dec 7, 2026",
+    "asOf": "2026-12-08",
+    "asOfDate": "Dec 8, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/URAN",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 553
+    "totalRows": 554
   },
   "holdings": {
     "asOf": "2026-12-01",
@@ -56,8 +56,8 @@
     "totalRows": 57
   },
   "metrics": {
-    "ytd": -31.76,
-    "tr1y": -34.34,
+    "ytd": -31.42,
+    "tr1y": -34.06,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -65,38 +65,38 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 3.65,
-    "dividendYieldText": "3.65%",
-    "distributionYield": 3.65,
-    "distributionYieldText": "3.65%",
-    "yield12M": 3.65,
-    "yield12MText": "3.65%",
+    "dividendYield": 3.7,
+    "dividendYieldText": "3.70%",
+    "distributionYield": 3.7,
+    "distributionYieldText": "3.70%",
+    "yield12M": 3.7,
+    "yield12MText": "3.70%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-07"
+    "performanceAsOf": "2026-12-08"
   },
   "name": "Uranium & Nuclear ETF",
   "nav": {
     "asOfDate": "Dec 1, 2026",
-    "display": "$29.06",
+    "display": "$28.61",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 29.06
+    "value": 28.61
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 29.06,
+  "navValue": 28.61,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 7, 2026",
+      "asOfDate": "Dec 8, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -34.34,
+      "yr1": -34.06,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -31.76
+      "ytd": -31.42
     },
     "quarterEnd": {
       "asOfDate": null,

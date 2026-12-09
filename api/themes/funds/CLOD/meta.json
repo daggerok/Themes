@@ -8,8 +8,8 @@
   },
   "aumValue": 1922538,
   "category": "Thematic",
-  "closePrice": "$32.49",
-  "closePriceValue": 32.49,
+  "closePrice": "$31.78",
+  "closePriceValue": 31.78,
   "dataFile": "./funds/CLOD/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -28,17 +28,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/clod",
-  "generatedAt": "2026-12-08T02:55:50Z",
+  "generatedAt": "2026-12-09T00:02:11Z",
   "history": {
-    "asOf": "2026-12-07",
-    "asOfDate": "Dec 7, 2026",
+    "asOf": "2026-12-08",
+    "asOfDate": "Dec 8, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/CLOD",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 746
+    "totalRows": 747
   },
   "holdings": {
     "asOf": "2026-12-01",
@@ -52,8 +52,8 @@
     "totalRows": 57
   },
   "metrics": {
-    "ytd": -2.34,
-    "tr1y": -5.11,
+    "ytd": 1.32,
+    "tr1y": -2.11,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -61,38 +61,38 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 1.48,
-    "dividendYieldText": "1.48%",
-    "distributionYield": 1.48,
-    "distributionYieldText": "1.48%",
-    "yield12M": 1.48,
-    "yield12MText": "1.48%",
+    "dividendYield": 1.51,
+    "dividendYieldText": "1.51%",
+    "distributionYield": 1.51,
+    "distributionYieldText": "1.51%",
+    "yield12M": 1.51,
+    "yield12MText": "1.51%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-07"
+    "performanceAsOf": "2026-12-08"
   },
   "name": "Cloud Computing ETF",
   "nav": {
     "asOfDate": "Dec 1, 2026",
-    "display": "$32.51",
+    "display": "$31.79",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 32.51
+    "value": 31.79
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 32.51,
+  "navValue": 31.79,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 7, 2026",
+      "asOfDate": "Dec 8, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -5.11,
+      "yr1": -2.11,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -2.34
+      "ytd": 1.32
     },
     "quarterEnd": {
       "asOfDate": null,

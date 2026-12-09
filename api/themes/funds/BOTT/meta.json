@@ -8,8 +8,8 @@
   },
   "aumValue": 64827840,
   "category": "Thematic",
-  "closePrice": "$36.62",
-  "closePriceValue": 36.62,
+  "closePrice": "$35.58",
+  "closePriceValue": 35.58,
   "dataFile": "./funds/BOTT/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/bott",
-  "generatedAt": "2026-12-08T02:55:47Z",
+  "generatedAt": "2026-12-09T00:02:13Z",
   "history": {
-    "asOf": "2026-12-07",
-    "asOfDate": "Dec 7, 2026",
+    "asOf": "2026-12-08",
+    "asOfDate": "Dec 8, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/BOTT",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 660
+    "totalRows": 661
   },
   "holdings": {
     "asOf": "2026-12-01",
@@ -56,8 +56,8 @@
     "totalRows": 41
   },
   "metrics": {
-    "ytd": -16.6,
-    "tr1y": -11.54,
+    "ytd": -14.11,
+    "tr1y": -9.31,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -75,28 +75,28 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-07"
+    "performanceAsOf": "2026-12-08"
   },
   "name": "Humanoid Robotics ETF",
   "nav": {
     "asOfDate": "Dec 1, 2026",
-    "display": "$36.36",
+    "display": "$35.68",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 36.36
+    "value": 35.68
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 36.36,
+  "navValue": 35.68,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 7, 2026",
+      "asOfDate": "Dec 8, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -11.54,
+      "yr1": -9.31,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -16.6
+      "ytd": -14.11
     },
     "quarterEnd": {
       "asOfDate": null,

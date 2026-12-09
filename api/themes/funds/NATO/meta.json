@@ -8,8 +8,8 @@
   },
   "aumValue": 86104705,
   "category": "Thematic",
-  "closePrice": "$37.78",
-  "closePriceValue": 37.78,
+  "closePrice": "$37.24",
+  "closePriceValue": 37.24,
   "dataFile": "./funds/NATO/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/nato",
-  "generatedAt": "2026-12-08T02:55:57Z",
+  "generatedAt": "2026-12-09T00:02:20Z",
   "history": {
-    "asOf": "2026-12-07",
-    "asOfDate": "Dec 7, 2026",
+    "asOf": "2026-12-08",
+    "asOfDate": "Dec 8, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/NATO",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 540
+    "totalRows": 541
   },
   "holdings": {
     "asOf": "2026-12-01",
@@ -56,8 +56,8 @@
     "totalRows": 92
   },
   "metrics": {
-    "ytd": -2.64,
-    "tr1y": 1.67,
+    "ytd": -2.09,
+    "tr1y": 2.77,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -65,38 +65,38 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 0.45,
-    "dividendYieldText": "0.45%",
-    "distributionYield": 0.45,
-    "distributionYieldText": "0.45%",
-    "yield12M": 0.45,
-    "yield12MText": "0.45%",
+    "dividendYield": 0.46,
+    "dividendYieldText": "0.46%",
+    "distributionYield": 0.46,
+    "distributionYieldText": "0.46%",
+    "yield12M": 0.46,
+    "yield12MText": "0.46%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-07"
+    "performanceAsOf": "2026-12-08"
   },
   "name": "Transatlantic Defense ETF",
   "nav": {
     "asOfDate": "Dec 1, 2026",
-    "display": "$37.82",
+    "display": "$37.29",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 37.82
+    "value": 37.29
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 37.82,
+  "navValue": 37.29,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 7, 2026",
+      "asOfDate": "Dec 8, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 1.67,
+      "yr1": 2.77,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -2.64
+      "ytd": -2.09
     },
     "quarterEnd": {
       "asOfDate": null,
