@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-09T16:24:36Z",
+  "generatedAt": "2026-12-10T04:04:51Z",
   "history": {
     "asOf": "2026-12-09",
     "asOfDate": "Dec 9, 2026",
@@ -56,12 +56,12 @@
     "totalRows": 45
   },
   "metrics": {
-    "ytd": 74.23,
-    "tr1y": 63.6,
-    "tr3y": 113,
+    "ytd": 71.06,
+    "tr1y": 59.95,
+    "tr3y": 109.13,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 28.66,
+    "cagr3y": 27.88,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -92,11 +92,11 @@
       "asOfDate": "Dec 9, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 63.6,
+      "yr1": 59.95,
       "yr10": null,
-      "yr3": 113,
+      "yr3": 109.13,
       "yr5": null,
-      "ytd": 74.23
+      "ytd": 71.06
     },
     "quarterEnd": {
       "asOfDate": null,

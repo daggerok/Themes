@@ -9,6 +9,12 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "57.54",
+      "Close": "57.54",
+      "Date": "2026-12-09",
+      "Volume": "2200"
+    },
+    {
       "Adj Close": "57.68",
       "Close": "57.68",
       "Date": "2026-12-08",
@@ -4492,5 +4498,5 @@
     }
   ],
   "ticker": "GSIB",
-  "totalRows": 747
+  "totalRows": 748
 }
