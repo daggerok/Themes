@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-10T04:04:51Z",
+  "generatedAt": "2026-12-10T17:59:02Z",
   "history": {
-    "asOf": "2026-12-09",
-    "asOfDate": "Dec 9, 2026",
+    "asOf": "2026-12-10",
+    "asOfDate": "Dec 10, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPAM",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 753
+    "totalRows": 754
   },
   "holdings": {
     "asOf": "2026-12-09",
@@ -56,12 +56,12 @@
     "totalRows": 45
   },
   "metrics": {
-    "ytd": 71.06,
-    "tr1y": 59.95,
-    "tr3y": 109.13,
+    "ytd": 68.65,
+    "tr1y": 57.69,
+    "tr3y": 106.18,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 27.88,
+    "cagr3y": 27.28,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -75,7 +75,7 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-09"
+    "performanceAsOf": "2026-12-10"
   },
   "name": "Cybersecurity ETF",
   "nav": {
@@ -89,14 +89,14 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 9, 2026",
+      "asOfDate": "Dec 10, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 59.95,
+      "yr1": 57.69,
       "yr10": null,
-      "yr3": 109.13,
+      "yr3": 106.18,
       "yr5": null,
-      "ytd": 71.06
+      "ytd": 68.65
     },
     "quarterEnd": {
       "asOfDate": null,

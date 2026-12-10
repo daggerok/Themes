@@ -28,17 +28,17 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/drgn",
-  "generatedAt": "2026-12-10T04:04:46Z",
+  "generatedAt": "2026-12-10T17:58:57Z",
   "history": {
-    "asOf": "2026-12-09",
-    "asOfDate": "Dec 9, 2026",
+    "asOf": "2026-12-10",
+    "asOfDate": "Dec 10, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/DRGN",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 355
+    "totalRows": 356
   },
   "holdings": {
     "asOf": "2026-12-09",
@@ -52,8 +52,8 @@
     "totalRows": 26
   },
   "metrics": {
-    "ytd": -19.48,
-    "tr1y": -21.74,
+    "ytd": -20.15,
+    "tr1y": -22.39,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -71,7 +71,7 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-09"
+    "performanceAsOf": "2026-12-10"
   },
   "name": "China Generative Artificial Intelligence ETF",
   "nav": {
@@ -85,14 +85,14 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 9, 2026",
+      "asOfDate": "Dec 10, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -21.74,
+      "yr1": -22.39,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -19.48
+      "ytd": -20.15
     },
     "quarterEnd": {
       "asOfDate": null,

@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/aumi",
-  "generatedAt": "2026-12-10T04:04:36Z",
+  "generatedAt": "2026-12-10T17:58:30Z",
   "history": {
-    "asOf": "2026-12-09",
-    "asOfDate": "Dec 9, 2026",
+    "asOf": "2026-12-10",
+    "asOfDate": "Dec 10, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/AUMI",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 750
+    "totalRows": 751
   },
   "holdings": {
     "asOf": "2026-12-09",
@@ -56,8 +56,8 @@
     "totalRows": 34
   },
   "metrics": {
-    "ytd": -1.91,
-    "tr1y": 2.05,
+    "ytd": -7.65,
+    "tr1y": -3.91,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -75,7 +75,7 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-09"
+    "performanceAsOf": "2026-12-10"
   },
   "name": "Gold Miners ETF",
   "nav": {
@@ -89,14 +89,14 @@
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 9, 2026",
+      "asOfDate": "Dec 10, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 2.05,
+      "yr1": -3.91,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -1.91
+      "ytd": -7.65
     },
     "quarterEnd": {
       "asOfDate": null,
