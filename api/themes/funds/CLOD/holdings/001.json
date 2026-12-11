@@ -14,25 +14,25 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "00724F101",
-      "Market Value": "$66615.16",
+      "Market Value": "$61612.53",
       "Name": "Adobe Inc",
       "Shares Held": "302",
       "Ticker": "ADBE",
-      "Weight": "3.37%"
+      "Weight": "3.28%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "052769106",
-      "Market Value": "$38896.20",
+      "Market Value": "$37413.90",
       "Name": "Autodesk Inc",
       "Shares Held": "162",
       "Ticker": "ADSK",
-      "Weight": "1.97%"
+      "Weight": "1.99%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "00971T101",
-      "Market Value": "$11930.10",
+      "Market Value": "$11333.70",
       "Name": "Akamai Technologies Inc",
       "Shares Held": "105",
       "Ticker": "AKAM",
@@ -41,16 +41,16 @@
     {
       "Asset Category": "Consumer Cyclicals",
       "Identifier": "023135106",
-      "Market Value": "$97545.68",
+      "Market Value": "$93958.64",
       "Name": "Amazon.com Inc",
       "Shares Held": "376",
       "Ticker": "AMZN",
-      "Weight": "4.94%"
+      "Weight": "5.01%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "038169207",
-      "Market Value": "$2454.80",
+      "Market Value": "$2211.60",
       "Name": "Applied Digital Corp",
       "Shares Held": "190",
       "Ticker": "APLD",
@@ -59,16 +59,16 @@
     {
       "Asset Category": "Communication Services",
       "Identifier": "03831W108",
-      "Market Value": "$92309.94",
+      "Market Value": "$93372.81",
       "Name": "AppLovin Corp",
       "Shares Held": "213",
       "Ticker": "APP",
-      "Weight": "4.67%"
+      "Weight": "4.98%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHAUD",
-      "Market Value": "$14.58",
+      "Market Value": "$14.40",
       "Name": "AUSTRALIAN DOLLAR",
       "Shares Held": "22.15",
       "Ticker": "AUD",
@@ -77,25 +77,25 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "127190304",
-      "Market Value": "$12506.73",
+      "Market Value": "$12299.33",
       "Name": "CACI International Inc",
       "Shares Held": "17",
       "Ticker": "CACI",
-      "Weight": "0.63%"
+      "Weight": "0.66%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "127387108",
-      "Market Value": "$65391.00",
+      "Market Value": "$63331.29",
       "Name": "Cadence Design Systems Inc",
       "Shares Held": "213",
       "Ticker": "CDNS",
-      "Weight": "3.31%"
+      "Weight": "3.37%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "M22465104",
-      "Market Value": "$10887.60",
+      "Market Value": "$10269.00",
       "Name": "Check Point Software Technologies Ltd",
       "Shares Held": "60",
       "Ticker": "CHKP",
@@ -104,34 +104,34 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "79466L302",
-      "Market Value": "$79953.68",
+      "Market Value": "$73867.12",
       "Name": "Salesforce Inc",
       "Shares Held": "436",
       "Ticker": "CRM",
-      "Weight": "4.05%"
+      "Weight": "3.94%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "22788C105",
-      "Market Value": "$94917.87",
+      "Market Value": "$86556.33",
       "Name": "Crowdstrike Holdings Inc",
       "Shares Held": "369",
       "Ticker": "CRWD",
-      "Weight": "4.80%"
+      "Weight": "4.61%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "21873S108",
-      "Market Value": "$11711.07",
+      "Market Value": "$11465.73",
       "Name": "CoreWeave Inc",
       "Shares Held": "261",
       "Ticker": "CRWV",
-      "Weight": "0.59%"
+      "Weight": "0.61%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "204166102",
-      "Market Value": "$5389.50",
+      "Market Value": "$5062.50",
       "Name": "Commvault Systems Inc",
       "Shares Held": "30",
       "Ticker": "CVLT",
@@ -140,16 +140,16 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "23804L103",
-      "Market Value": "$47597.76",
+      "Market Value": "$43951.32",
       "Name": "Datadog Inc",
       "Shares Held": "252",
       "Ticker": "DDOG",
-      "Weight": "2.41%"
+      "Weight": "2.34%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "25402D102",
-      "Market Value": "$4970.07",
+      "Market Value": "$4776.66",
       "Name": "DigitalOcean Holdings Inc",
       "Shares Held": "63",
       "Ticker": "DOCN",
@@ -158,34 +158,34 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "256163106",
-      "Market Value": "$12781.44",
+      "Market Value": "$11990.88",
       "Name": "Docusign Inc",
       "Shares Held": "144",
       "Ticker": "DOCU",
-      "Weight": "0.65%"
+      "Weight": "0.64%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "BM8H5Y5",
-      "Market Value": "$13469.88",
+      "Market Value": "$12866.04",
       "Name": "Dassault Systemes SE",
       "Shares Held": "525",
       "Ticker": "DSY FP",
-      "Weight": "0.68%"
+      "Weight": "0.69%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "268150109",
-      "Market Value": "$11035.62",
+      "Market Value": "$10362.96",
       "Name": "Dynatrace Inc",
       "Shares Held": "222",
       "Ticker": "DT",
-      "Weight": "0.56%"
+      "Weight": "0.55%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHEUR",
-      "Market Value": "$641.90",
+      "Market Value": "$635.46",
       "Name": "EURO",
       "Shares Held": "590.69",
       "Ticker": "EUR",
@@ -194,34 +194,34 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "315616102",
-      "Market Value": "$17326.26",
+      "Market Value": "$16265.34",
       "Name": "F5 Inc",
       "Shares Held": "42",
       "Ticker": "FFIV",
-      "Weight": "0.88%"
+      "Weight": "0.87%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "34959E109",
-      "Market Value": "$88586.40",
+      "Market Value": "$82267.20",
       "Name": "Fortinet Inc",
       "Shares Held": "480",
       "Ticker": "FTNT",
-      "Weight": "4.48%"
+      "Weight": "4.38%"
     },
     {
       "Asset Category": "Money Market",
       "Identifier": "31846V328",
-      "Market Value": "$6485.99",
+      "Market Value": "$6667.29",
       "Name": "First American Treasury Obligations Fund 01/01/2040",
-      "Shares Held": "6,485.99",
+      "Shares Held": "6,667.29",
       "Ticker": "FXFXX",
-      "Weight": "0.33%"
+      "Weight": "0.36%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHGBP",
-      "Market Value": "$6.96",
+      "Market Value": "$6.90",
       "Name": "BRITISH POUNDS",
       "Shares Held": "5.35",
       "Ticker": "GBP",
@@ -230,25 +230,25 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "380237107",
-      "Market Value": "$9036.00",
+      "Market Value": "$8955.00",
       "Name": "GoDaddy Inc",
       "Shares Held": "90",
       "Ticker": "GDDY",
-      "Weight": "0.46%"
+      "Weight": "0.48%"
     },
     {
       "Asset Category": "Communication Services",
       "Identifier": "02079K305",
-      "Market Value": "$79389.45",
+      "Market Value": "$75882.42",
       "Name": "Alphabet Inc",
       "Shares Held": "279",
       "Ticker": "GOOGL",
-      "Weight": "4.02%"
+      "Weight": "4.04%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "BNZFHC1",
-      "Market Value": "$17200.25",
+      "Market Value": "$16318.40",
       "Name": "Hexagon AB",
       "Shares Held": "1,605",
       "Ticker": "HEXAB SS",
@@ -257,34 +257,34 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "44812J104",
-      "Market Value": "$4183.63",
+      "Market Value": "$4323.06",
       "Name": "HUT 8 CORP",
       "Shares Held": "73",
       "Ticker": "HUT",
-      "Weight": "0.21%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "45867G101",
-      "Market Value": "$4591.62",
-      "Name": "InterDigital Inc",
-      "Shares Held": "18",
-      "Ticker": "IDCC",
       "Weight": "0.23%"
     },
     {
       "Asset Category": "Information Technology",
+      "Identifier": "45867G101",
+      "Market Value": "$4662.72",
+      "Name": "InterDigital Inc",
+      "Shares Held": "18",
+      "Ticker": "IDCC",
+      "Weight": "0.25%"
+    },
+    {
+      "Asset Category": "Information Technology",
       "Identifier": "461202103",
-      "Market Value": "$57166.00",
+      "Market Value": "$56420.62",
       "Name": "Intuit Inc",
       "Shares Held": "202",
       "Ticker": "INTU",
-      "Weight": "2.89%"
+      "Weight": "3.01%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "79589L106",
-      "Market Value": "$11926.75",
+      "Market Value": "$11228.25",
       "Name": "Samsara Inc",
       "Shares Held": "275",
       "Ticker": "IOT",
@@ -293,7 +293,7 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHJPY",
-      "Market Value": "$184.56",
+      "Market Value": "$183.52",
       "Name": "JAPANESE YEN",
       "Shares Held": "29,674",
       "Ticker": "JPY",
@@ -302,133 +302,133 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "60937P106",
-      "Market Value": "$15577.64",
+      "Market Value": "$15080.00",
       "Name": "MongoDB Inc",
       "Shares Held": "58",
       "Ticker": "MDB",
-      "Weight": "0.79%"
+      "Weight": "0.80%"
     },
     {
       "Asset Category": "Consumer Cyclicals",
       "Identifier": "58733R102",
-      "Market Value": "$54727.81",
+      "Market Value": "$52540.00",
       "Name": "MercadoLibre Inc",
       "Shares Held": "37",
       "Ticker": "MELI",
-      "Weight": "2.77%"
+      "Weight": "2.80%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "594918104",
-      "Market Value": "$88222.80",
+      "Market Value": "$81696.00",
       "Name": "Microsoft Corp",
       "Shares Held": "185",
       "Ticker": "MSFT",
-      "Weight": "4.46%"
+      "Weight": "4.35%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "N97284108",
-      "Market Value": "$16563.77",
+      "Market Value": "$16151.17",
       "Name": "Nebius Group NV",
       "Shares Held": "179",
       "Ticker": "NBIS",
-      "Weight": "0.84%"
+      "Weight": "0.86%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "18915M107",
-      "Market Value": "$92496.00",
+      "Market Value": "$81394.02",
       "Name": "Cloudflare Inc",
       "Shares Held": "246",
       "Ticker": "NET",
-      "Weight": "4.68%"
+      "Weight": "4.34%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "81762P102",
-      "Market Value": "$60836.02",
+      "Market Value": "$56444.70",
       "Name": "ServiceNow Inc",
       "Shares Held": "706",
       "Ticker": "NOW",
-      "Weight": "3.08%"
+      "Weight": "3.01%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "67059N108",
-      "Market Value": "$9348.30",
+      "Market Value": "$9018.75",
       "Name": "Nutanix Inc",
       "Shares Held": "195",
       "Ticker": "NTNX",
-      "Weight": "0.47%"
+      "Weight": "0.48%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "679295105",
-      "Market Value": "$28380.69",
+      "Market Value": "$24927.56",
       "Name": "Okta Inc",
       "Shares Held": "127",
       "Ticker": "OKTA",
-      "Weight": "1.44%"
+      "Weight": "1.33%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "68389X105",
-      "Market Value": "$65888.04",
+      "Market Value": "$65603.28",
       "Name": "Oracle Corp",
       "Shares Held": "678",
       "Ticker": "ORCL",
-      "Weight": "3.33%"
+      "Weight": "3.50%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "697435105",
-      "Market Value": "$113066.40",
+      "Market Value": "$105388.80",
       "Name": "Palo Alto Networks Inc",
       "Shares Held": "240",
       "Ticker": "PANW",
-      "Weight": "5.72%"
+      "Weight": "5.62%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "704326107",
-      "Market Value": "$28602.60",
+      "Market Value": "$27831.96",
       "Name": "Paychex Inc",
       "Shares Held": "247",
       "Ticker": "PAYX",
-      "Weight": "1.45%"
+      "Weight": "1.48%"
     },
     {
       "Asset Category": "Consumer Cyclicals",
       "Identifier": "BJDS7L3",
-      "Market Value": "$32296.41",
+      "Market Value": "$32074.57",
       "Name": "Prosus NV",
       "Shares Held": "948",
       "Ticker": "PRX NA",
-      "Weight": "1.63%"
+      "Weight": "1.71%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "781154109",
-      "Market Value": "$14853.96",
+      "Market Value": "$13041.08",
       "Name": "Rubrik Inc",
       "Shares Held": "124",
       "Ticker": "RBRK",
-      "Weight": "0.75%"
+      "Weight": "0.69%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "4846288",
-      "Market Value": "$96692.14",
+      "Market Value": "$93546.92",
       "Name": "SAP SE",
       "Shares Held": "466",
       "Ticker": "SAP GR",
-      "Weight": "4.89%"
+      "Weight": "4.98%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHSEK",
-      "Market Value": "$110.24",
+      "Market Value": "$108.66",
       "Name": "SWEDISH KRONA",
       "Shares Held": "1,140.28",
       "Ticker": "SEK",
@@ -437,92 +437,92 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "833445109",
-      "Market Value": "$79044.20",
+      "Market Value": "$74038.35",
       "Name": "Snowflake Inc",
       "Shares Held": "265",
       "Ticker": "SNOW",
-      "Weight": "4.00%"
+      "Weight": "3.95%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "871607107",
-      "Market Value": "$62131.88",
+      "Market Value": "$65470.76",
       "Name": "Synopsys Inc",
       "Shares Held": "148",
       "Ticker": "SNPS",
-      "Weight": "3.14%"
+      "Weight": "3.49%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "049468101",
-      "Market Value": "$17162.19",
+      "Market Value": "$15805.50",
       "Name": "Atlassian Corp",
       "Shares Held": "123",
       "Ticker": "TEAM",
-      "Weight": "0.87%"
+      "Weight": "0.84%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "90138F102",
-      "Market Value": "$21951.93",
+      "Market Value": "$20126.47",
       "Name": "Twilio Inc",
       "Shares Held": "119",
       "Ticker": "TWLO",
-      "Weight": "1.11%"
+      "Weight": "1.07%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "91332U101",
-      "Market Value": "$13286.74",
+      "Market Value": "$13332.46",
       "Name": "Unity Software Inc",
       "Shares Held": "254",
       "Ticker": "U",
-      "Weight": "0.67%"
+      "Weight": "0.71%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "92343E102",
-      "Market Value": "$19209.02",
+      "Market Value": "$18674.26",
       "Name": "VeriSign Inc",
       "Shares Held": "58",
       "Ticker": "VRSN",
-      "Weight": "0.97%"
+      "Weight": "1.00%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "98138H101",
-      "Market Value": "$25754.40",
+      "Market Value": "$24287.10",
       "Name": "Workday Inc",
       "Shares Held": "146",
       "Ticker": "WDAY",
-      "Weight": "1.30%"
+      "Weight": "1.29%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "98980L101",
-      "Market Value": "$19235.70",
+      "Market Value": "$17750.31",
       "Name": "Zoom Communications Inc",
       "Shares Held": "201",
       "Ticker": "ZM",
-      "Weight": "0.97%"
+      "Weight": "0.95%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "98980G102",
-      "Market Value": "$23850.88",
+      "Market Value": "$21773.39",
       "Name": "Zscaler Inc",
       "Shares Held": "83",
       "Ticker": "ZS",
-      "Weight": "1.21%"
+      "Weight": "1.16%"
     },
     {
       "Asset Category": "Money Market",
       "Identifier": "Cash&Other",
-      "Market Value": "$131.54",
+      "Market Value": "$-118.87",
       "Name": "Cash & Other",
-      "Shares Held": "131.54",
+      "Shares Held": "-118.87",
       "Ticker": "Cash&Other",
-      "Weight": "0.01%"
+      "Weight": "-0.01%"
     }
   ],
   "ticker": "CLOD",

@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 9, 2026",
+  "asOfDate": "Dec 11, 2026",
   "aum": {
-    "asOfDate": "Dec 9, 2026",
-    "display": "$1.98M",
-    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
-    "value": 1976544
+    "asOfDate": "Dec 11, 2026",
+    "display": "$1.88M",
+    "source": "official Themes ETFs daily holdings CSV",
+    "value": 1876572
   },
-  "aumValue": 1976544,
+  "aumValue": 1876572,
   "category": "Thematic",
   "closePrice": "$32.97",
   "closePriceValue": 32.97,
@@ -28,7 +28,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/clod",
-  "generatedAt": "2026-12-11T06:33:35Z",
+  "generatedAt": "2026-12-11T06:59:26Z",
   "history": {
     "asOf": "2026-12-10",
     "asOfDate": "Dec 10, 2026",
@@ -41,8 +41,8 @@
     "totalRows": 749
   },
   "holdings": {
-    "asOf": "2026-12-09",
-    "asOfDate": "Dec 9, 2026",
+    "asOf": "2026-12-11",
+    "asOfDate": "Dec 11, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -75,7 +75,7 @@
   },
   "name": "Cloud Computing ETF",
   "nav": {
-    "asOfDate": "Dec 9, 2026",
+    "asOfDate": "Dec 11, 2026",
     "display": "$32.94",
     "kind": "official Themes ETFs catalog NAV",
     "value": 32.94
@@ -106,7 +106,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 9, 2026",
+    "asOfDate": "Dec 11, 2026",
     "display": "60,000",
     "value": 60000
   },
@@ -117,19 +117,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/CLOD",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-CLOD.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
+    "holdingsSource": "official Themes ETFs daily holdings CSV",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Cloud-Computing-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
-    "retained": {
-      "holdings": true,
-      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
-    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "CLOD",
-  "totalNetAssets": 1976544
+  "totalNetAssets": 1876572
 }

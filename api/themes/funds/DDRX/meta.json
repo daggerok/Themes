@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 9, 2026",
+  "asOfDate": "Dec 11, 2026",
   "aum": {
-    "asOfDate": "Dec 9, 2026",
-    "display": "$238.03K",
-    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
-    "value": 238034
+    "asOfDate": "Dec 11, 2026",
+    "display": "$239.73K",
+    "source": "official Themes ETFs daily holdings CSV",
+    "value": 239726
   },
-  "aumValue": 238034,
+  "aumValue": 239726,
   "category": "Thematic",
   "closePrice": "$23.73",
   "closePriceValue": 23.73,
@@ -23,7 +23,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/ddrx",
-  "generatedAt": "2026-12-10T17:58:47Z",
+  "generatedAt": "2026-12-11T06:59:28Z",
   "history": {
     "asOf": "2026-12-10",
     "asOfDate": "Dec 10, 2026",
@@ -36,8 +36,8 @@
     "totalRows": 7
   },
   "holdings": {
-    "asOf": "2026-12-09",
-    "asOfDate": "Dec 9, 2026",
+    "asOf": "2026-12-11",
+    "asOfDate": "Dec 11, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -70,7 +70,7 @@
   },
   "name": "Memory ETF",
   "nav": {
-    "asOfDate": "Dec 9, 2026",
+    "asOfDate": "Dec 11, 2026",
     "display": "$23.80",
     "kind": "official Themes ETFs catalog NAV",
     "value": 23.8
@@ -101,7 +101,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 9, 2026",
+    "asOfDate": "Dec 11, 2026",
     "display": "10,000",
     "value": 10000
   },
@@ -112,19 +112,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/DDRX",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-DDRX.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
+    "holdingsSource": "official Themes ETFs daily holdings CSV",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/e151123_Themes%20Memory%20ETF_497K_Web.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
-    "retained": {
-      "holdings": true,
-      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
-    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.55%",
   "terValue": 0.55,
   "ticker": "DDRX",
-  "totalNetAssets": 238034
+  "totalNetAssets": 239726
 }
