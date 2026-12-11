@@ -32,7 +32,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/copa",
-  "generatedAt": "2026-12-10T17:58:43Z",
+  "generatedAt": "2026-12-11T06:33:37Z",
   "history": {
     "asOf": "2026-12-10",
     "asOfDate": "Dec 10, 2026",
@@ -56,8 +56,8 @@
     "totalRows": 59
   },
   "metrics": {
-    "ytd": -11.62,
-    "tr1y": -3.17,
+    "ytd": -12.84,
+    "tr1y": -5.83,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -92,11 +92,11 @@
       "asOfDate": "Dec 10, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -3.17,
+      "yr1": -5.83,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -11.62
+      "ytd": -12.84
     },
     "quarterEnd": {
       "asOfDate": null,
