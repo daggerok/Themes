@@ -8,8 +8,8 @@
   },
   "aumValue": 1876572,
   "category": "Thematic",
-  "closePrice": "$32.97",
-  "closePriceValue": 32.97,
+  "closePrice": "$32.39",
+  "closePriceValue": 32.39,
   "dataFile": "./funds/CLOD/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -28,7 +28,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/clod",
-  "generatedAt": "2026-12-11T06:59:26Z",
+  "generatedAt": "2026-12-11T09:24:24Z",
   "history": {
     "asOf": "2026-12-10",
     "asOfDate": "Dec 10, 2026",
@@ -61,12 +61,12 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 1.46,
-    "dividendYieldText": "1.46%",
-    "distributionYield": 1.46,
-    "distributionYieldText": "1.46%",
-    "yield12M": 1.46,
-    "yield12MText": "1.46%",
+    "dividendYield": 1.48,
+    "dividendYieldText": "1.48%",
+    "distributionYield": 1.48,
+    "distributionYieldText": "1.48%",
+    "yield12M": 1.48,
+    "yield12MText": "1.48%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
@@ -76,12 +76,12 @@
   "name": "Cloud Computing ETF",
   "nav": {
     "asOfDate": "Dec 11, 2026",
-    "display": "$32.94",
+    "display": "$32.42",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 32.94
+    "value": 32.42
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 32.94,
+  "navValue": 32.42,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
