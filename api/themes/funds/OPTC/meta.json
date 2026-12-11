@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 11, 2026",
     "display": "$679.15K",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 679155
   },
   "aumValue": 679155,
   "category": "Thematic",
-  "closePrice": "$23.81",
-  "closePriceValue": 23.81,
+  "closePrice": "$22.53",
+  "closePriceValue": 22.53,
   "dataFile": "./funds/OPTC/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -23,17 +23,17 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/optc",
-  "generatedAt": "2026-12-11T09:24:30Z",
+  "generatedAt": "2026-12-11T19:20:48Z",
   "history": {
-    "asOf": "2026-12-10",
-    "asOfDate": "Dec 10, 2026",
+    "asOf": "2026-12-11",
+    "asOfDate": "Dec 11, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/OPTC",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 7
+    "totalRows": 8
   },
   "holdings": {
     "asOf": "2026-12-11",
@@ -66,21 +66,21 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-10"
+    "performanceAsOf": "2026-12-11"
   },
   "name": "Optical ETF",
   "nav": {
     "asOfDate": "Dec 11, 2026",
-    "display": "$23.72",
+    "display": "$22.64",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 23.72
+    "value": 22.64
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 23.72,
+  "navValue": 22.64,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 10, 2026",
+      "asOfDate": "Dec 11, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
       "yr1": null,
@@ -112,11 +112,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/OPTC",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-OPTC.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/e151122_Themes%20Optical%20ETF_497K_Web.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.55%",

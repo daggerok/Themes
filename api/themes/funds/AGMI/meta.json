@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 11, 2026",
     "display": "$7.65M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 7651700
   },
   "aumValue": 7651700,
   "category": "Commodities",
-  "closePrice": "$58.31",
-  "closePriceValue": 58.31,
+  "closePrice": "$54.64",
+  "closePriceValue": 54.64,
   "dataFile": "./funds/AGMI/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/agmi",
-  "generatedAt": "2026-12-11T09:24:22Z",
+  "generatedAt": "2026-12-11T19:20:34Z",
   "history": {
-    "asOf": "2026-12-10",
-    "asOfDate": "Dec 10, 2026",
+    "asOf": "2026-12-11",
+    "asOfDate": "Dec 11, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/AGMI",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 654
+    "totalRows": 655
   },
   "holdings": {
     "asOf": "2026-12-11",
@@ -56,8 +56,8 @@
     "totalRows": 56
   },
   "metrics": {
-    "ytd": -15.55,
-    "tr1y": -12.22,
+    "ytd": -17.06,
+    "tr1y": -13.8,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -65,38 +65,38 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 4.95,
-    "dividendYieldText": "4.95%",
-    "distributionYield": 4.95,
-    "distributionYieldText": "4.95%",
-    "yield12M": 4.95,
-    "yield12MText": "4.95%",
+    "dividendYield": 5.25,
+    "dividendYieldText": "5.25%",
+    "distributionYield": 5.25,
+    "distributionYieldText": "5.25%",
+    "yield12M": 5.25,
+    "yield12MText": "5.25%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-10"
+    "performanceAsOf": "2026-12-11"
   },
   "name": "Silver Miners ETF",
   "nav": {
     "asOfDate": "Dec 11, 2026",
-    "display": "$57.93",
+    "display": "$54.66",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 57.93
+    "value": 54.66
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 57.93,
+  "navValue": 54.66,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 10, 2026",
+      "asOfDate": "Dec 11, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -12.22,
+      "yr1": -13.8,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -15.55
+      "ytd": -17.06
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -121,11 +121,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/AGMI",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-AGMI.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Silver-Miners-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: HTTP 403; proxy: HTTP 422"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",

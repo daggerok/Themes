@@ -9,6 +9,12 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "86.02",
+      "Close": "86.02",
+      "Date": "2026-12-11",
+      "Volume": "1537"
+    },
+    {
       "Adj Close": "84.29",
       "Close": "84.29",
       "Date": "2026-12-10",
@@ -4516,5 +4522,5 @@
     }
   ],
   "ticker": "AUMI",
-  "totalRows": 751
+  "totalRows": 752
 }

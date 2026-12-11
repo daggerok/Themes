@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 11, 2026",
     "display": "$18.92M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 18919164
   },
   "aumValue": 18919164,
   "category": "Commodities",
-  "closePrice": "$28.62",
-  "closePriceValue": 28.62,
+  "closePrice": "$27.59",
+  "closePriceValue": 27.59,
   "dataFile": "./funds/URAN/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/uran",
-  "generatedAt": "2026-12-11T09:24:32Z",
+  "generatedAt": "2026-12-11T19:21:04Z",
   "history": {
-    "asOf": "2026-12-10",
-    "asOfDate": "Dec 10, 2026",
+    "asOf": "2026-12-11",
+    "asOfDate": "Dec 11, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/URAN",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 556
+    "totalRows": 557
   },
   "holdings": {
     "asOf": "2026-12-11",
@@ -56,8 +56,8 @@
     "totalRows": 57
   },
   "metrics": {
-    "ytd": -33.57,
-    "tr1y": -37.57,
+    "ytd": -33.71,
+    "tr1y": -37.7,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -65,38 +65,38 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 3.7,
-    "dividendYieldText": "3.70%",
-    "distributionYield": 3.7,
-    "distributionYieldText": "3.70%",
-    "yield12M": 3.7,
-    "yield12MText": "3.70%",
+    "dividendYield": 3.81,
+    "dividendYieldText": "3.81%",
+    "distributionYield": 3.81,
+    "distributionYieldText": "3.81%",
+    "yield12M": 3.81,
+    "yield12MText": "3.81%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-10"
+    "performanceAsOf": "2026-12-11"
   },
   "name": "Uranium & Nuclear ETF",
   "nav": {
     "asOfDate": "Dec 11, 2026",
-    "display": "$28.65",
+    "display": "$27.82",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 28.65
+    "value": 27.82
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 28.65,
+  "navValue": 27.82,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 10, 2026",
+      "asOfDate": "Dec 11, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -37.57,
+      "yr1": -37.7,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -33.57
+      "ytd": -33.71
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -121,11 +121,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/URAN",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-URAN.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Uranium-Nuclear-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",

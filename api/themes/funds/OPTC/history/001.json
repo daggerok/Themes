@@ -9,6 +9,12 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "24.27",
+      "Close": "24.27",
+      "Date": "2026-12-11",
+      "Volume": "19"
+    },
+    {
       "Adj Close": "22.53",
       "Close": "22.53",
       "Date": "2026-12-10",
@@ -52,5 +58,5 @@
     }
   ],
   "ticker": "OPTC",
-  "totalRows": 7
+  "totalRows": 8
 }

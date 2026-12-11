@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 11, 2026",
     "display": "$9.14M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 9135120
   },
   "aumValue": 9135120,
   "category": "Commodities",
-  "closePrice": "$39.49",
-  "closePriceValue": 39.49,
+  "closePrice": "$37.66",
+  "closePriceValue": 37.66,
   "dataFile": "./funds/COPA/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/copa",
-  "generatedAt": "2026-12-11T09:24:26Z",
+  "generatedAt": "2026-12-11T19:20:39Z",
   "history": {
-    "asOf": "2026-12-10",
-    "asOfDate": "Dec 10, 2026",
+    "asOf": "2026-12-11",
+    "asOfDate": "Dec 11, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/COPA",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 556
+    "totalRows": 557
   },
   "holdings": {
     "asOf": "2026-12-11",
@@ -56,8 +56,8 @@
     "totalRows": 59
   },
   "metrics": {
-    "ytd": -12.84,
-    "tr1y": -5.83,
+    "ytd": -13.03,
+    "tr1y": -6.03,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -65,38 +65,38 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 4.67,
-    "dividendYieldText": "4.67%",
-    "distributionYield": 4.67,
-    "distributionYieldText": "4.67%",
-    "yield12M": 4.67,
-    "yield12MText": "4.67%",
+    "dividendYield": 4.83,
+    "dividendYieldText": "4.83%",
+    "distributionYield": 4.83,
+    "distributionYieldText": "4.83%",
+    "yield12M": 4.83,
+    "yield12MText": "4.83%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-10"
+    "performanceAsOf": "2026-12-11"
   },
   "name": "Copper Miners ETF",
   "nav": {
     "asOfDate": "Dec 11, 2026",
-    "display": "$39.37",
+    "display": "$38.06",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 39.37
+    "value": 38.06
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 39.37,
+  "navValue": 38.06,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 10, 2026",
+      "asOfDate": "Dec 11, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -5.83,
+      "yr1": -6.03,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -12.84
+      "ytd": -13.03
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -121,11 +121,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/COPA",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-COPA.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Copper-Miners-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",

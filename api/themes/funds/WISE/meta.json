@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 11, 2026",
     "display": "$17.36M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 17363016
   },
   "aumValue": 17363016,
   "category": "Thematic",
-  "closePrice": "$25.01",
-  "closePriceValue": 25.01,
+  "closePrice": "$24.07",
+  "closePriceValue": 24.07,
   "dataFile": "./funds/WISE/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -28,17 +28,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/wise",
-  "generatedAt": "2026-12-11T09:24:33Z",
+  "generatedAt": "2026-12-11T19:21:05Z",
   "history": {
-    "asOf": "2026-12-10",
-    "asOfDate": "Dec 10, 2026",
+    "asOf": "2026-12-11",
+    "asOfDate": "Dec 11, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/WISE",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 754
+    "totalRows": 755
   },
   "holdings": {
     "asOf": "2026-12-11",
@@ -52,47 +52,47 @@
     "totalRows": 46
   },
   "metrics": {
-    "ytd": -38.23,
-    "tr1y": -41.9,
-    "tr3y": -2.19,
+    "ytd": -38.65,
+    "tr1y": -42.29,
+    "tr3y": -2.84,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": -0.74,
+    "cagr3y": -0.96,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 6.45,
-    "dividendYieldText": "6.45%",
-    "distributionYield": 6.45,
-    "distributionYieldText": "6.45%",
-    "yield12M": 6.45,
-    "yield12MText": "6.45%",
+    "dividendYield": 6.67,
+    "dividendYieldText": "6.67%",
+    "distributionYield": 6.67,
+    "distributionYieldText": "6.67%",
+    "yield12M": 6.67,
+    "yield12MText": "6.67%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-10"
+    "performanceAsOf": "2026-12-11"
   },
   "name": "Generative Artificial Intelligence ETF",
   "nav": {
     "asOfDate": "Dec 11, 2026",
-    "display": "$24.95",
+    "display": "$24.12",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 24.95
+    "value": 24.12
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 24.95,
+  "navValue": 24.12,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 10, 2026",
+      "asOfDate": "Dec 11, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -41.9,
+      "yr1": -42.29,
       "yr10": null,
-      "yr3": -2.19,
+      "yr3": -2.84,
       "yr5": null,
-      "ytd": -38.23
+      "ytd": -38.65
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -117,11 +117,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/WISE",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-WISE.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Generative-Artificial-Intelligence-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
