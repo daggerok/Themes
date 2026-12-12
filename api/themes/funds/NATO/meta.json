@@ -8,8 +8,8 @@
   },
   "aumValue": 80651678,
   "category": "Thematic",
-  "closePrice": "$37.48",
-  "closePriceValue": 37.48,
+  "closePrice": "$37.96",
+  "closePriceValue": 37.96,
   "dataFile": "./funds/NATO/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/nato",
-  "generatedAt": "2026-12-12T06:30:58Z",
+  "generatedAt": "2026-12-12T17:58:57Z",
   "history": {
     "asOf": "2026-12-11",
     "asOfDate": "Dec 11, 2026",
@@ -80,12 +80,12 @@
   "name": "Transatlantic Defense ETF",
   "nav": {
     "asOfDate": "Dec 11, 2026",
-    "display": "$37.69",
+    "display": "$38.04",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 37.69
+    "value": 38.04
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 37.69,
+  "navValue": 38.04,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {

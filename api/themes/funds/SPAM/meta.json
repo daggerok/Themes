@@ -8,8 +8,8 @@
   },
   "aumValue": 8154240,
   "category": "Thematic",
-  "closePrice": "$50.90",
-  "closePriceValue": 50.9,
+  "closePrice": "$50.54",
+  "closePriceValue": 50.54,
   "dataFile": "./funds/SPAM/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-12T06:31:00Z",
+  "generatedAt": "2026-12-12T17:58:59Z",
   "history": {
     "asOf": "2026-12-11",
     "asOfDate": "Dec 11, 2026",
@@ -65,12 +65,12 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 0.29,
-    "dividendYieldText": "0.29%",
-    "distributionYield": 0.29,
-    "distributionYieldText": "0.29%",
-    "yield12M": 0.29,
-    "yield12MText": "0.29%",
+    "dividendYield": 0.3,
+    "dividendYieldText": "0.30%",
+    "distributionYield": 0.3,
+    "distributionYieldText": "0.30%",
+    "yield12M": 0.3,
+    "yield12MText": "0.30%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
@@ -80,12 +80,12 @@
   "name": "Cybersecurity ETF",
   "nav": {
     "asOfDate": "Dec 11, 2026",
-    "display": "$50.96",
+    "display": "$50.56",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 50.96
+    "value": 50.56
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 50.96,
+  "navValue": 50.56,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
