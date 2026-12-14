@@ -949,7 +949,7 @@ describe('pipeline 5', () => {
     expect(box.read('funds/AAA/meta.json')).not.toBe(meta);
     expect(box.json('funds/AAA/meta.json').navValue).toBe(21);
     expect(chartUrls.some((url) => url.includes(`period1=${last - 10 * 86_400}&`))).toBe(true); // the last published day minus 10 days
-    expect(box.warns.filter((line) => line.startsWith('[ chart    ] AAA:'))).toHaveLength(1);
+    expect(box.warns.filter((line) => line.startsWith('[ chart     ] AAA:'))).toHaveLength(1);
     expect(box.warns[box.warns.length - 1]).toContain('kept the published history');
     expect(process.exitCode ?? 0).toBe(0);
 
