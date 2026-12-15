@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/nato",
-  "generatedAt": "2026-12-15T13:18:13Z",
+  "generatedAt": "2026-12-15T22:55:53Z",
   "history": {
-    "asOf": "2026-12-14",
-    "asOfDate": "Dec 14, 2026",
+    "asOf": "2026-12-15",
+    "asOfDate": "Dec 15, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/NATO",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 545
+    "totalRows": 546
   },
   "holdings": {
     "asOf": "2026-12-15",
@@ -56,8 +56,8 @@
     "totalRows": 92
   },
   "metrics": {
-    "ytd": -1.88,
-    "tr1y": 1.02,
+    "ytd": -3.11,
+    "tr1y": -0.24,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -75,7 +75,7 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-14"
+    "performanceAsOf": "2026-12-15"
   },
   "name": "Transatlantic Defense ETF",
   "nav": {
@@ -89,14 +89,14 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 14, 2026",
+      "asOfDate": "Dec 15, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 1.02,
+      "yr1": -0.24,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -1.88
+      "ytd": -3.11
     },
     "quarterEnd": {
       "asOfDate": null,
