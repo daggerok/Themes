@@ -12,6 +12,7 @@ import {
   parseYahooChart, performanceFields, proxyEligible, readConfig, resetIssuerState, resetSecState, resolveControls, retainedLabel,
   rotateFromCursor, runtimeControls, samePublishedContent, setApiRoot, skeletonEntry, stableStringify, stripProxyPreamble,
   trailingDividendYield, withPerformanceFields, holdingsGuard, yahooChartUrl, priceRangeStart, candlePeriodStart, candlePeriodShift,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data.ts';
 
 // ---------------------------------------------------------------------------
@@ -149,6 +150,7 @@ describe('controls', () => {
     expect((await runtimeControls({ TICKERS: 'BOTT', UNRELATED: 'x' })).TICKERS).toBe('BOTT');
     expect((await runtimeControls({})).CONCURRENCY).toBe('2');
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {
