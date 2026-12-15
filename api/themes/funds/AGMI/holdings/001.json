@@ -13,60 +13,6 @@
   "rows": [
     {
       "Asset Category": "Materials",
-      "Identifier": "BD5LTX4",
-      "Market Value": "$5107.66",
-      "Name": "Inner Mongolia Xingye Silver&Tin Mining Co Ltd",
-      "Shares Held": "1,600",
-      "Ticker": "000426 C2",
-      "Weight": "0.07%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "6728793",
-      "Market Value": "$6695.63",
-      "Name": "MMG Ltd",
-      "Shares Held": "8,875",
-      "Ticker": "1208 HK",
-      "Weight": "0.09%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "BFD2096",
-      "Market Value": "$5088.28",
-      "Name": "Shandong Gold Mining Co Ltd",
-      "Shares Held": "2,353",
-      "Ticker": "1787 HK",
-      "Weight": "0.07%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "6725299",
-      "Market Value": "$318679.94",
-      "Name": "Zijin Mining Group Co Ltd",
-      "Shares Held": "99,618",
-      "Ticker": "2899 HK",
-      "Weight": "4.33%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "6000305",
-      "Market Value": "$59091.27",
-      "Name": "Jiangxi Copper Co Ltd",
-      "Shares Held": "23,824",
-      "Ticker": "358 HK",
-      "Weight": "0.80%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "BP3R4R7",
-      "Market Value": "$12413.28",
-      "Name": "Jiangxi Copper Co Ltd",
-      "Shares Held": "2,800",
-      "Ticker": "600362 C1",
-      "Weight": "0.17%"
-    },
-    {
-      "Asset Category": "Materials",
       "Identifier": "BP3R701",
       "Market Value": "$721.14",
       "Name": "Yunnan Chihong Zinc&Germanium Co Ltd",
@@ -390,6 +336,15 @@
       "Weight": "9.07%"
     },
     {
+      "Asset Category": "Materials",
+      "Identifier": "BD5LTX4",
+      "Market Value": "$5107.66",
+      "Name": "Inner Mongolia Xingye Silver&Tin Mining Co Ltd",
+      "Shares Held": "1,600",
+      "Ticker": "000426 C2",
+      "Weight": "0.07%"
+    },
+    {
       "Asset Category": "—",
       "Identifier": "CASHPLN",
       "Market Value": "$-39.46",
@@ -397,6 +352,15 @@
       "Shares Held": "-164.07",
       "Ticker": "PLN",
       "Weight": "0.00%"
+    },
+    {
+      "Asset Category": "Materials",
+      "Identifier": "6728793",
+      "Market Value": "$6695.63",
+      "Name": "MMG Ltd",
+      "Shares Held": "8,875",
+      "Ticker": "1208 HK",
+      "Weight": "0.09%"
     },
     {
       "Asset Category": "Materials",
@@ -409,6 +373,15 @@
     },
     {
       "Asset Category": "Materials",
+      "Identifier": "BFD2096",
+      "Market Value": "$5088.28",
+      "Name": "Shandong Gold Mining Co Ltd",
+      "Shares Held": "2,353",
+      "Ticker": "1787 HK",
+      "Weight": "0.07%"
+    },
+    {
+      "Asset Category": "Materials",
       "Identifier": "B89P443",
       "Market Value": "$12997.55",
       "Name": "Sotkamo Silver AB",
@@ -418,12 +391,30 @@
     },
     {
       "Asset Category": "Materials",
+      "Identifier": "6725299",
+      "Market Value": "$318679.94",
+      "Name": "Zijin Mining Group Co Ltd",
+      "Shares Held": "99,618",
+      "Ticker": "2899 HK",
+      "Weight": "4.33%"
+    },
+    {
+      "Asset Category": "Materials",
       "Identifier": "BNQQTG1",
       "Market Value": "$10344.00",
       "Name": "Sun Silver Ltd",
       "Shares Held": "22,732",
       "Ticker": "SS1 AU",
       "Weight": "0.14%"
+    },
+    {
+      "Asset Category": "Materials",
+      "Identifier": "6000305",
+      "Market Value": "$59091.27",
+      "Name": "Jiangxi Copper Co Ltd",
+      "Shares Held": "23,824",
+      "Ticker": "358 HK",
+      "Weight": "0.80%"
     },
     {
       "Asset Category": "Materials",
@@ -442,6 +433,15 @@
       "Shares Held": "32,127",
       "Ticker": "SVM CN",
       "Weight": "3.05%"
+    },
+    {
+      "Asset Category": "Materials",
+      "Identifier": "BP3R4R7",
+      "Market Value": "$12413.28",
+      "Name": "Jiangxi Copper Co Ltd",
+      "Shares Held": "2,800",
+      "Ticker": "600362 C1",
+      "Weight": "0.17%"
     },
     {
       "Asset Category": "Materials",
