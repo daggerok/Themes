@@ -10,8 +10,8 @@
       "aum": "$7.37M",
       "aumValue": 7365792,
       "category": "Commodities",
-      "closePrice": "$54.58",
-      "closePriceValue": 54.58,
+      "closePrice": "$52.64",
+      "closePriceValue": 52.64,
       "dataFile": "./funds/AGMI/meta.json",
       "distributionFrequency": "12 - Annually",
       "distributions": {
@@ -35,12 +35,12 @@
         "cagr5y": null,
         "cagr10y": null,
         "siAnn": null,
-        "dividendYield": 5.28,
-        "dividendYieldText": "5.28%",
-        "distributionYield": 5.28,
-        "distributionYieldText": "5.28%",
-        "yield12M": 5.28,
-        "yield12MText": "5.28%",
+        "dividendYield": 5.46,
+        "dividendYieldText": "5.46%",
+        "distributionYield": 5.46,
+        "distributionYieldText": "5.46%",
+        "yield12M": 5.46,
+        "yield12MText": "5.46%",
         "dividendYieldBasis": "computed-trailing-12m",
         "secYield": null,
         "secYieldText": "—",
@@ -104,9 +104,9 @@
         "performanceAsOf": "2026-12-14"
       },
       "name": "Silver Miners ETF",
-      "nav": "$54.40",
+      "nav": "$52.61",
       "navKind": "official Themes ETFs catalog NAV",
-      "navValue": 54.4,
+      "navValue": 52.61,
       "providerCategory": "Commodities",
       "returns": {
         "monthEnd": {
@@ -139,8 +139,8 @@
       "aum": "$19.69M",
       "aumValue": 19693176,
       "category": "Commodities",
-      "closePrice": "$85.27",
-      "closePriceValue": 85.27,
+      "closePrice": "$81.51",
+      "closePriceValue": 81.51,
       "dataFile": "./funds/AUMI/meta.json",
       "distributionFrequency": "12 - Annually",
       "distributions": {
@@ -164,12 +164,12 @@
         "cagr5y": null,
         "cagr10y": null,
         "siAnn": null,
-        "dividendYield": 0.94,
-        "dividendYieldText": "0.94%",
-        "distributionYield": 0.94,
-        "distributionYieldText": "0.94%",
-        "yield12M": 0.94,
-        "yield12MText": "0.94%",
+        "dividendYield": 0.98,
+        "dividendYieldText": "0.98%",
+        "distributionYield": 0.98,
+        "distributionYieldText": "0.98%",
+        "yield12M": 0.98,
+        "yield12MText": "0.98%",
         "dividendYieldBasis": "computed-trailing-12m",
         "secYield": null,
         "secYieldText": "—",
@@ -233,9 +233,9 @@
         "performanceAsOf": "2026-12-14"
       },
       "name": "Gold Miners ETF",
-      "nav": "$84.93",
+      "nav": "$82.05",
       "navKind": "official Themes ETFs catalog NAV",
-      "navValue": 84.93,
+      "navValue": 82.05,
       "providerCategory": "Commodities",
       "returns": {
         "monthEnd": {
@@ -268,8 +268,8 @@
       "aum": "$62.01M",
       "aumValue": 62009805,
       "category": "Thematic",
-      "closePrice": "$37.98",
-      "closePriceValue": 37.98,
+      "closePrice": "$37.39",
+      "closePriceValue": 37.39,
       "dataFile": "./funds/BOTT/meta.json",
       "distributionFrequency": "12 - Annually",
       "distributions": {
@@ -362,9 +362,9 @@
         "performanceAsOf": "2026-12-14"
       },
       "name": "Humanoid Robotics ETF",
-      "nav": "$37.48",
+      "nav": "$37.58",
       "navKind": "official Themes ETFs catalog NAV",
-      "navValue": 37.48,
+      "navValue": 37.58,
       "providerCategory": "Thematic",
       "returns": {
         "monthEnd": {
@@ -397,8 +397,8 @@
       "aum": "$1.85M",
       "aumValue": 1853772,
       "category": "Thematic",
-      "closePrice": "$30.96",
-      "closePriceValue": 30.96,
+      "closePrice": "$30.91",
+      "closePriceValue": 30.91,
       "dataFile": "./funds/CLOD/meta.json",
       "distributionFrequency": "00 - None",
       "distributions": {
@@ -491,9 +491,9 @@
         "performanceAsOf": "2026-12-14"
       },
       "name": "Cloud Computing ETF",
-      "nav": "$30.96",
+      "nav": "$30.90",
       "navKind": "official Themes ETFs catalog NAV",
-      "navValue": 30.96,
+      "navValue": 30.9,
       "providerCategory": "Thematic",
       "returns": {
         "monthEnd": {
@@ -526,8 +526,8 @@
       "aum": "$8.76M",
       "aumValue": 8762304,
       "category": "Commodities",
-      "closePrice": "$37.73",
-      "closePriceValue": 37.73,
+      "closePrice": "$36.19",
+      "closePriceValue": 36.19,
       "dataFile": "./funds/COPA/meta.json",
       "distributionFrequency": "12 - Annually",
       "distributions": {
@@ -551,12 +551,12 @@
         "cagr5y": null,
         "cagr10y": null,
         "siAnn": null,
-        "dividendYield": 4.88,
-        "dividendYieldText": "4.88%",
-        "distributionYield": 4.88,
-        "distributionYieldText": "4.88%",
-        "yield12M": 4.88,
-        "yield12MText": "4.88%",
+        "dividendYield": 5.04,
+        "dividendYieldText": "5.04%",
+        "distributionYield": 5.04,
+        "distributionYieldText": "5.04%",
+        "yield12M": 5.04,
+        "yield12MText": "5.04%",
         "dividendYieldBasis": "computed-trailing-12m",
         "secYield": null,
         "secYieldText": "—",
@@ -620,9 +620,9 @@
         "performanceAsOf": "2026-12-14"
       },
       "name": "Copper Miners ETF",
-      "nav": "$37.70",
+      "nav": "$36.51",
       "navKind": "official Themes ETFs catalog NAV",
-      "navValue": 37.7,
+      "navValue": 36.51,
       "providerCategory": "Commodities",
       "returns": {
         "monthEnd": {
@@ -655,8 +655,8 @@
       "aum": "$235.77K",
       "aumValue": 235774,
       "category": "Thematic",
-      "closePrice": "$23.97",
-      "closePriceValue": 23.97,
+      "closePrice": "$23.56",
+      "closePriceValue": 23.56,
       "dataFile": "./funds/DDRX/meta.json",
       "distributionFrequency": "00 - None",
       "distributions": {
@@ -749,9 +749,9 @@
         "performanceAsOf": "2026-12-14"
       },
       "name": "Memory ETF",
-      "nav": "$23.51",
+      "nav": "$23.58",
       "navKind": "official Themes ETFs catalog NAV",
-      "navValue": 23.51,
+      "navValue": 23.58,
       "providerCategory": "Thematic",
       "returns": {
         "monthEnd": {
@@ -784,8 +784,8 @@
       "aum": "$15.83M",
       "aumValue": 15830232,
       "category": "Thematic",
-      "closePrice": "$25.98",
-      "closePriceValue": 25.98,
+      "closePrice": "$25.67",
+      "closePriceValue": 25.67,
       "dataFile": "./funds/DRGN/meta.json",
       "distributionFrequency": "00 - None",
       "distributions": {
@@ -878,9 +878,9 @@
         "performanceAsOf": "2026-12-14"
       },
       "name": "China Generative Artificial Intelligence ETF",
-      "nav": "$25.93",
+      "nav": "$25.95",
       "navKind": "official Themes ETFs catalog NAV",
-      "navValue": 25.93,
+      "navValue": 25.95,
       "providerCategory": "Thematic",
       "returns": {
         "monthEnd": {
@@ -913,8 +913,8 @@
       "aum": "$27.45M",
       "aumValue": 27453750,
       "category": "Thematic",
-      "closePrice": "$55.76",
-      "closePriceValue": 55.76,
+      "closePrice": "$54.86",
+      "closePriceValue": 54.86,
       "dataFile": "./funds/GSIB/meta.json",
       "distributionFrequency": "12 - Annually",
       "distributions": {
@@ -938,12 +938,12 @@
         "cagr5y": null,
         "cagr10y": null,
         "siAnn": null,
-        "dividendYield": 1.79,
-        "dividendYieldText": "1.79%",
-        "distributionYield": 1.79,
-        "distributionYieldText": "1.79%",
-        "yield12M": 1.79,
-        "yield12MText": "1.79%",
+        "dividendYield": 1.82,
+        "dividendYieldText": "1.82%",
+        "distributionYield": 1.82,
+        "distributionYieldText": "1.82%",
+        "yield12M": 1.82,
+        "yield12MText": "1.82%",
         "dividendYieldBasis": "computed-trailing-12m",
         "secYield": null,
         "secYieldText": "—",
@@ -1007,9 +1007,9 @@
         "performanceAsOf": "2026-12-14"
       },
       "name": "Global Systemically Important Banks ETF",
-      "nav": "$55.76",
+      "nav": "$54.91",
       "navKind": "official Themes ETFs catalog NAV",
-      "navValue": 55.76,
+      "navValue": 54.91,
       "providerCategory": "Thematic",
       "returns": {
         "monthEnd": {
@@ -1042,8 +1042,8 @@
       "aum": "$78.65M",
       "aumValue": 78647327,
       "category": "Thematic",
-      "closePrice": "$37.96",
-      "closePriceValue": 37.96,
+      "closePrice": "$37.53",
+      "closePriceValue": 37.53,
       "dataFile": "./funds/NATO/meta.json",
       "distributionFrequency": "12 - Annually",
       "distributions": {
@@ -1136,9 +1136,9 @@
         "performanceAsOf": "2026-12-14"
       },
       "name": "Transatlantic Defense ETF",
-      "nav": "$38.04",
+      "nav": "$37.63",
       "navKind": "official Themes ETFs catalog NAV",
-      "navValue": 38.04,
+      "navValue": 37.63,
       "providerCategory": "Thematic",
       "returns": {
         "monthEnd": {
@@ -1171,8 +1171,8 @@
       "aum": "$684.91K",
       "aumValue": 684915,
       "category": "Thematic",
-      "closePrice": "$23.08",
-      "closePriceValue": 23.08,
+      "closePrice": "$22.86",
+      "closePriceValue": 22.86,
       "dataFile": "./funds/OPTC/meta.json",
       "distributionFrequency": "00 - None",
       "distributions": {
@@ -1265,9 +1265,9 @@
         "performanceAsOf": "2026-12-14"
       },
       "name": "Optical ETF",
-      "nav": "$22.96",
+      "nav": "$22.83",
       "navKind": "official Themes ETFs catalog NAV",
-      "navValue": 22.96,
+      "navValue": 22.83,
       "providerCategory": "Thematic",
       "returns": {
         "monthEnd": {
@@ -1300,8 +1300,8 @@
       "aum": "$8.01M",
       "aumValue": 8008720,
       "category": "Thematic",
-      "closePrice": "$50.54",
-      "closePriceValue": 50.54,
+      "closePrice": "$50.11",
+      "closePriceValue": 50.11,
       "dataFile": "./funds/SPAM/meta.json",
       "distributionFrequency": "12 - Annually",
       "distributions": {
@@ -1394,9 +1394,9 @@
         "performanceAsOf": "2026-12-14"
       },
       "name": "Cybersecurity ETF",
-      "nav": "$50.56",
+      "nav": "$50.05",
       "navKind": "official Themes ETFs catalog NAV",
-      "navValue": 50.56,
+      "navValue": 50.05,
       "providerCategory": "Thematic",
       "returns": {
         "monthEnd": {
@@ -1429,8 +1429,8 @@
       "aum": "$19.06M",
       "aumValue": 19060400,
       "category": "Commodities",
-      "closePrice": "$27.38",
-      "closePriceValue": 27.38,
+      "closePrice": "$27.90",
+      "closePriceValue": 27.9,
       "dataFile": "./funds/URAN/meta.json",
       "distributionFrequency": "12 - Annually",
       "distributions": {
@@ -1454,12 +1454,12 @@
         "cagr5y": null,
         "cagr10y": null,
         "siAnn": null,
-        "dividendYield": 3.86,
-        "dividendYieldText": "3.86%",
-        "distributionYield": 3.86,
-        "distributionYieldText": "3.86%",
-        "yield12M": 3.86,
-        "yield12MText": "3.86%",
+        "dividendYield": 3.78,
+        "dividendYieldText": "3.78%",
+        "distributionYield": 3.78,
+        "distributionYieldText": "3.78%",
+        "yield12M": 3.78,
+        "yield12MText": "3.78%",
         "dividendYieldBasis": "computed-trailing-12m",
         "secYield": null,
         "secYieldText": "—",
@@ -1523,9 +1523,9 @@
         "performanceAsOf": "2026-12-14"
       },
       "name": "Uranium & Nuclear ETF",
-      "nav": "$27.46",
+      "nav": "$28.03",
       "navKind": "official Themes ETFs catalog NAV",
-      "navValue": 27.46,
+      "navValue": 28.03,
       "providerCategory": "Commodities",
       "returns": {
         "monthEnd": {
@@ -1558,8 +1558,8 @@
       "aum": "$17.03M",
       "aumValue": 17029008,
       "category": "Thematic",
-      "closePrice": "$23.80",
-      "closePriceValue": 23.8,
+      "closePrice": "$23.67",
+      "closePriceValue": 23.67,
       "dataFile": "./funds/WISE/meta.json",
       "distributionFrequency": "00 - None",
       "distributions": {
@@ -1583,12 +1583,12 @@
         "cagr5y": null,
         "cagr10y": null,
         "siAnn": null,
-        "dividendYield": 6.78,
-        "dividendYieldText": "6.78%",
-        "distributionYield": 6.78,
-        "distributionYieldText": "6.78%",
-        "yield12M": 6.78,
-        "yield12MText": "6.78%",
+        "dividendYield": 6.81,
+        "dividendYieldText": "6.81%",
+        "distributionYield": 6.81,
+        "distributionYieldText": "6.81%",
+        "yield12M": 6.81,
+        "yield12MText": "6.81%",
         "dividendYieldBasis": "computed-trailing-12m",
         "secYield": null,
         "secYieldText": "—",
@@ -1652,9 +1652,9 @@
         "performanceAsOf": "2026-12-14"
       },
       "name": "Generative Artificial Intelligence ETF",
-      "nav": "$23.73",
+      "nav": "$23.65",
       "navKind": "official Themes ETFs catalog NAV",
-      "navValue": 23.73,
+      "navValue": 23.65,
       "providerCategory": "Thematic",
       "returns": {
         "monthEnd": {
@@ -1683,7 +1683,7 @@
       "ticker": "WISE"
     }
   ],
-  "generatedAt": "2026-12-15T06:17:19Z",
+  "generatedAt": "2026-12-15T13:18:24Z",
   "source": {
     "catalog": "https://themesetfs.com/etfs",
     "catalogNote": "Server-rendered catalog exposing window.productsData.",
