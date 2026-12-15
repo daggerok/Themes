@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 14, 2026",
+  "asOfDate": "Dec 15, 2026",
   "aum": {
-    "asOfDate": "Dec 14, 2026",
-    "display": "$1.86M",
+    "asOfDate": "Dec 15, 2026",
+    "display": "$1.85M",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 1857366
+    "value": 1853772
   },
-  "aumValue": 1857366,
+  "aumValue": 1853772,
   "category": "Thematic",
   "closePrice": "$30.96",
   "closePriceValue": 30.96,
@@ -28,7 +28,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/clod",
-  "generatedAt": "2026-12-14T23:04:29Z",
+  "generatedAt": "2026-12-15T06:17:02Z",
   "history": {
     "asOf": "2026-12-14",
     "asOfDate": "Dec 14, 2026",
@@ -41,8 +41,8 @@
     "totalRows": 751
   },
   "holdings": {
-    "asOf": "2026-12-14",
-    "asOfDate": "Dec 14, 2026",
+    "asOf": "2026-12-15",
+    "asOfDate": "Dec 15, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -53,7 +53,7 @@
   },
   "metrics": {
     "ytd": -5.01,
-    "tr1y": -6.56,
+    "tr1y": -4.45,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -75,7 +75,7 @@
   },
   "name": "Cloud Computing ETF",
   "nav": {
-    "asOfDate": "Dec 14, 2026",
+    "asOfDate": "Dec 15, 2026",
     "display": "$30.96",
     "kind": "official Themes ETFs catalog NAV",
     "value": 30.96
@@ -88,7 +88,7 @@
       "asOfDate": "Dec 14, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -6.56,
+      "yr1": -4.45,
       "yr10": null,
       "yr3": null,
       "yr5": null,
@@ -106,7 +106,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 14, 2026",
+    "asOfDate": "Dec 15, 2026",
     "display": "60,000",
     "value": 60000
   },
@@ -127,5 +127,5 @@
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "CLOD",
-  "totalNetAssets": 1857366
+  "totalNetAssets": 1853772
 }

@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 14, 2026",
+  "asOfDate": "Dec 15, 2026",
   "aum": {
-    "asOfDate": "Dec 14, 2026",
-    "display": "$17.09M",
+    "asOfDate": "Dec 15, 2026",
+    "display": "$17.03M",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 17086176
+    "value": 17029008
   },
-  "aumValue": 17086176,
+  "aumValue": 17029008,
   "category": "Thematic",
   "closePrice": "$23.80",
   "closePriceValue": 23.8,
@@ -28,7 +28,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/wise",
-  "generatedAt": "2026-12-14T23:04:38Z",
+  "generatedAt": "2026-12-15T06:17:11Z",
   "history": {
     "asOf": "2026-12-14",
     "asOfDate": "Dec 14, 2026",
@@ -41,8 +41,8 @@
     "totalRows": 756
   },
   "holdings": {
-    "asOf": "2026-12-14",
-    "asOfDate": "Dec 14, 2026",
+    "asOf": "2026-12-15",
+    "asOfDate": "Dec 15, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -53,11 +53,11 @@
   },
   "metrics": {
     "ytd": -39.26,
-    "tr1y": -40.68,
-    "tr3y": -7.32,
+    "tr1y": -39.01,
+    "tr3y": -7.68,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": -2.5,
+    "cagr3y": -2.63,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -75,7 +75,7 @@
   },
   "name": "Generative Artificial Intelligence ETF",
   "nav": {
-    "asOfDate": "Dec 14, 2026",
+    "asOfDate": "Dec 15, 2026",
     "display": "$23.73",
     "kind": "official Themes ETFs catalog NAV",
     "value": 23.73
@@ -88,9 +88,9 @@
       "asOfDate": "Dec 14, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -40.68,
+      "yr1": -39.01,
       "yr10": null,
-      "yr3": -7.32,
+      "yr3": -7.68,
       "yr5": null,
       "ytd": -39.26
     },
@@ -106,7 +106,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 14, 2026",
+    "asOfDate": "Dec 15, 2026",
     "display": "720,000",
     "value": 720000
   },
@@ -127,5 +127,5 @@
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "WISE",
-  "totalNetAssets": 17086176
+  "totalNetAssets": 17029008
 }

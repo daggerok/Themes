@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 14, 2026",
+  "asOfDate": "Dec 15, 2026",
   "aum": {
-    "asOfDate": "Dec 14, 2026",
-    "display": "$8.09M",
+    "asOfDate": "Dec 15, 2026",
+    "display": "$8.01M",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 8088864
+    "value": 8008720
   },
-  "aumValue": 8088864,
+  "aumValue": 8008720,
   "category": "Thematic",
   "closePrice": "$50.54",
   "closePriceValue": 50.54,
@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-14T23:04:36Z",
+  "generatedAt": "2026-12-15T06:17:10Z",
   "history": {
     "asOf": "2026-12-14",
     "asOfDate": "Dec 14, 2026",
@@ -45,8 +45,8 @@
     "totalRows": 756
   },
   "holdings": {
-    "asOf": "2026-12-14",
-    "asOfDate": "Dec 14, 2026",
+    "asOf": "2026-12-15",
+    "asOfDate": "Dec 15, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -57,11 +57,11 @@
   },
   "metrics": {
     "ytd": 63.49,
-    "tr1y": 54.9,
-    "tr3y": 92.51,
+    "tr1y": 58.33,
+    "tr3y": 91.04,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 24.4,
+    "cagr3y": 24.08,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -79,7 +79,7 @@
   },
   "name": "Cybersecurity ETF",
   "nav": {
-    "asOfDate": "Dec 14, 2026",
+    "asOfDate": "Dec 15, 2026",
     "display": "$50.56",
     "kind": "official Themes ETFs catalog NAV",
     "value": 50.56
@@ -92,9 +92,9 @@
       "asOfDate": "Dec 14, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 54.9,
+      "yr1": 58.33,
       "yr10": null,
-      "yr3": 92.51,
+      "yr3": 91.04,
       "yr5": null,
       "ytd": 63.49
     },
@@ -110,7 +110,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 14, 2026",
+    "asOfDate": "Dec 15, 2026",
     "display": "160,000",
     "value": 160000
   },
@@ -131,5 +131,5 @@
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "SPAM",
-  "totalNetAssets": 8088864
+  "totalNetAssets": 8008720
 }

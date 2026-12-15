@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 14, 2026",
+  "asOfDate": "Dec 15, 2026",
   "aum": {
-    "asOfDate": "Dec 14, 2026",
-    "display": "$7.62M",
+    "asOfDate": "Dec 15, 2026",
+    "display": "$7.37M",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 7616392
+    "value": 7365792
   },
-  "aumValue": 7616392,
+  "aumValue": 7365792,
   "category": "Commodities",
   "closePrice": "$54.58",
   "closePriceValue": 54.58,
@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/agmi",
-  "generatedAt": "2026-12-14T23:04:27Z",
+  "generatedAt": "2026-12-15T06:17:00Z",
   "history": {
     "asOf": "2026-12-14",
     "asOfDate": "Dec 14, 2026",
@@ -45,8 +45,8 @@
     "totalRows": 656
   },
   "holdings": {
-    "asOf": "2026-12-14",
-    "asOfDate": "Dec 14, 2026",
+    "asOf": "2026-12-15",
+    "asOfDate": "Dec 15, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -57,7 +57,7 @@
   },
   "metrics": {
     "ytd": -18.64,
-    "tr1y": -14.41,
+    "tr1y": -14.63,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -79,7 +79,7 @@
   },
   "name": "Silver Miners ETF",
   "nav": {
-    "asOfDate": "Dec 14, 2026",
+    "asOfDate": "Dec 15, 2026",
     "display": "$54.40",
     "kind": "official Themes ETFs catalog NAV",
     "value": 54.4
@@ -92,7 +92,7 @@
       "asOfDate": "Dec 14, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -14.41,
+      "yr1": -14.63,
       "yr10": null,
       "yr3": null,
       "yr5": null,
@@ -110,7 +110,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 14, 2026",
+    "asOfDate": "Dec 15, 2026",
     "display": "140,000",
     "value": 140000
   },
@@ -131,5 +131,5 @@
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "AGMI",
-  "totalNetAssets": 7616392
+  "totalNetAssets": 7365792
 }

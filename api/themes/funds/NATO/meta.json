@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 14, 2026",
+  "asOfDate": "Dec 15, 2026",
   "aum": {
-    "asOfDate": "Dec 14, 2026",
-    "display": "$79.50M",
+    "asOfDate": "Dec 15, 2026",
+    "display": "$78.65M",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 79496912
+    "value": 78647327
   },
-  "aumValue": 79496912,
+  "aumValue": 78647327,
   "category": "Thematic",
   "closePrice": "$37.96",
   "closePriceValue": 37.96,
@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/nato",
-  "generatedAt": "2026-12-14T23:04:34Z",
+  "generatedAt": "2026-12-15T06:17:08Z",
   "history": {
     "asOf": "2026-12-14",
     "asOfDate": "Dec 14, 2026",
@@ -45,8 +45,8 @@
     "totalRows": 545
   },
   "holdings": {
-    "asOf": "2026-12-14",
-    "asOfDate": "Dec 14, 2026",
+    "asOf": "2026-12-15",
+    "asOfDate": "Dec 15, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -57,7 +57,7 @@
   },
   "metrics": {
     "ytd": -1.88,
-    "tr1y": 1.13,
+    "tr1y": 1.02,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -79,7 +79,7 @@
   },
   "name": "Transatlantic Defense ETF",
   "nav": {
-    "asOfDate": "Dec 14, 2026",
+    "asOfDate": "Dec 15, 2026",
     "display": "$38.04",
     "kind": "official Themes ETFs catalog NAV",
     "value": 38.04
@@ -92,7 +92,7 @@
       "asOfDate": "Dec 14, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 1.13,
+      "yr1": 1.02,
       "yr10": null,
       "yr3": null,
       "yr5": null,
@@ -110,7 +110,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 14, 2026",
+    "asOfDate": "Dec 15, 2026",
     "display": "2,090,000",
     "value": 2090000
   },
@@ -131,5 +131,5 @@
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "NATO",
-  "totalNetAssets": 79496912
+  "totalNetAssets": 78647327
 }
