@@ -3,7 +3,7 @@
   "aum": {
     "asOfDate": "Dec 16, 2026",
     "display": "$1.87M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 1869378
   },
   "aumValue": 1869378,
@@ -28,17 +28,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/clod",
-  "generatedAt": "2026-12-16T14:28:06Z",
+  "generatedAt": "2026-12-16T21:40:51Z",
   "history": {
-    "asOf": "2026-12-15",
-    "asOfDate": "Dec 15, 2026",
+    "asOf": "2026-12-16",
+    "asOfDate": "Dec 16, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/CLOD",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 752
+    "totalRows": 753
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -52,12 +52,12 @@
     "totalRows": 57
   },
   "metrics": {
-    "ytd": -4.27,
-    "tr1y": -4.07,
-    "tr3y": 25.1,
+    "ytd": -3.26,
+    "tr1y": -3.05,
+    "tr3y": 26.43,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 7.75,
+    "cagr3y": 8.13,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -71,7 +71,7 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-15"
+    "performanceAsOf": "2026-12-16"
   },
   "name": "Cloud Computing ETF",
   "nav": {
@@ -85,14 +85,14 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 15, 2026",
+      "asOfDate": "Dec 16, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -4.07,
+      "yr1": -3.05,
       "yr10": null,
-      "yr3": 25.1,
+      "yr3": 26.43,
       "yr5": null,
-      "ytd": -4.27
+      "ytd": -3.26
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -117,11 +117,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/CLOD",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-CLOD.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Cloud-Computing-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
