@@ -9,6 +9,12 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "31.15",
+      "Close": "31.15",
+      "Date": "2026-12-15",
+      "Volume": "1200"
+    },
+    {
       "Adj Close": "30.91",
       "Close": "30.91",
       "Date": "2026-12-14",
@@ -4516,5 +4522,5 @@
     }
   ],
   "ticker": "CLOD",
-  "totalRows": 751
+  "totalRows": 752
 }

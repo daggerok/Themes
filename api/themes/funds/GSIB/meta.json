@@ -3,7 +3,7 @@
   "aum": {
     "asOfDate": "Dec 16, 2026",
     "display": "$27.06M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 27056350
   },
   "aumValue": 27056350,
@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/gsib",
-  "generatedAt": "2026-12-16T06:29:51Z",
+  "generatedAt": "2026-12-16T14:12:05Z",
   "history": {
-    "asOf": "2026-12-14",
-    "asOfDate": "Dec 14, 2026",
+    "asOf": "2026-12-15",
+    "asOfDate": "Dec 15, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/GSIB",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 751
+    "totalRows": 752
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -56,12 +56,12 @@
     "totalRows": 32
   },
   "metrics": {
-    "ytd": 4.4,
-    "tr1y": 7.17,
-    "tr3y": null,
+    "ytd": 2.87,
+    "tr1y": 5.61,
+    "tr3y": 126.19,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": null,
+    "cagr3y": 31.27,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -75,7 +75,7 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-14"
+    "performanceAsOf": "2026-12-15"
   },
   "name": "Global Systemically Important Banks ETF",
   "nav": {
@@ -89,14 +89,14 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 14, 2026",
+      "asOfDate": "Dec 15, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 7.17,
+      "yr1": 5.61,
       "yr10": null,
-      "yr3": null,
+      "yr3": 126.19,
       "yr5": null,
-      "ytd": 4.4
+      "ytd": 2.87
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -121,11 +121,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/GSIB",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-GSIB.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Global-Systemically-Important-Banks-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
