@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 15, 2026",
+  "asOfDate": "Dec 16, 2026",
   "aum": {
-    "asOfDate": "Dec 15, 2026",
-    "display": "$8.01M",
+    "asOfDate": "Dec 16, 2026",
+    "display": "$9.18M",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 8008720
+    "value": 9180738
   },
-  "aumValue": 8008720,
+  "aumValue": 9180738,
   "category": "Thematic",
   "closePrice": "$50.11",
   "closePriceValue": 50.11,
@@ -32,21 +32,21 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-15T22:55:55Z",
+  "generatedAt": "2026-12-16T06:29:55Z",
   "history": {
-    "asOf": "2026-12-15",
-    "asOfDate": "Dec 15, 2026",
+    "asOf": "2026-12-14",
+    "asOfDate": "Dec 14, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPAM",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 757
+    "totalRows": 756
   },
   "holdings": {
-    "asOf": "2026-12-15",
-    "asOfDate": "Dec 15, 2026",
+    "asOf": "2026-12-16",
+    "asOfDate": "Dec 16, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -56,12 +56,12 @@
     "totalRows": 45
   },
   "metrics": {
-    "ytd": 66.59,
-    "tr1y": 61.33,
-    "tr3y": 94.66,
+    "ytd": 63.49,
+    "tr1y": 58.78,
+    "tr3y": 91.04,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 24.86,
+    "cagr3y": 24.08,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -75,11 +75,11 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-15"
+    "performanceAsOf": "2026-12-14"
   },
   "name": "Cybersecurity ETF",
   "nav": {
-    "asOfDate": "Dec 15, 2026",
+    "asOfDate": "Dec 16, 2026",
     "display": "$50.05",
     "kind": "official Themes ETFs catalog NAV",
     "value": 50.05
@@ -89,14 +89,14 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 15, 2026",
+      "asOfDate": "Dec 14, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 61.33,
+      "yr1": 58.78,
       "yr10": null,
-      "yr3": 94.66,
+      "yr3": 91.04,
       "yr5": null,
-      "ytd": 66.59
+      "ytd": 63.49
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -110,9 +110,9 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 15, 2026",
-    "display": "160,000",
-    "value": 160000
+    "asOfDate": "Dec 16, 2026",
+    "display": "180,000",
+    "value": 180000
   },
   "source": {
     "catalog": "https://themesetfs.com/etfs",
@@ -131,5 +131,5 @@
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "SPAM",
-  "totalNetAssets": 8008720
+  "totalNetAssets": 9180738
 }

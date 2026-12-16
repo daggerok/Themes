@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 15, 2026",
+  "asOfDate": "Dec 16, 2026",
   "aum": {
-    "asOfDate": "Dec 15, 2026",
-    "display": "$17.03M",
+    "asOfDate": "Dec 16, 2026",
+    "display": "$17.05M",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 17029008
+    "value": 17048160
   },
-  "aumValue": 17029008,
+  "aumValue": 17048160,
   "category": "Thematic",
   "closePrice": "$23.67",
   "closePriceValue": 23.67,
@@ -28,21 +28,21 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/wise",
-  "generatedAt": "2026-12-15T22:55:57Z",
+  "generatedAt": "2026-12-16T06:29:56Z",
   "history": {
-    "asOf": "2026-12-15",
-    "asOfDate": "Dec 15, 2026",
+    "asOf": "2026-12-14",
+    "asOfDate": "Dec 14, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/WISE",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 757
+    "totalRows": 756
   },
   "holdings": {
-    "asOf": "2026-12-15",
-    "asOfDate": "Dec 15, 2026",
+    "asOf": "2026-12-16",
+    "asOfDate": "Dec 16, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -52,12 +52,12 @@
     "totalRows": 46
   },
   "metrics": {
-    "ytd": -39.29,
-    "tr1y": -39.04,
-    "tr3y": -7.72,
+    "ytd": -39.26,
+    "tr1y": -39.57,
+    "tr3y": -7.68,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": -2.64,
+    "cagr3y": -2.63,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -71,11 +71,11 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-15"
+    "performanceAsOf": "2026-12-14"
   },
   "name": "Generative Artificial Intelligence ETF",
   "nav": {
-    "asOfDate": "Dec 15, 2026",
+    "asOfDate": "Dec 16, 2026",
     "display": "$23.65",
     "kind": "official Themes ETFs catalog NAV",
     "value": 23.65
@@ -85,14 +85,14 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 15, 2026",
+      "asOfDate": "Dec 14, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -39.04,
+      "yr1": -39.57,
       "yr10": null,
-      "yr3": -7.72,
+      "yr3": -7.68,
       "yr5": null,
-      "ytd": -39.29
+      "ytd": -39.26
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -106,7 +106,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 15, 2026",
+    "asOfDate": "Dec 16, 2026",
     "display": "720,000",
     "value": 720000
   },
@@ -127,5 +127,5 @@
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "WISE",
-  "totalNetAssets": 17029008
+  "totalNetAssets": 17048160
 }

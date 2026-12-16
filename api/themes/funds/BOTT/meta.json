@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 15, 2026",
+  "asOfDate": "Dec 16, 2026",
   "aum": {
-    "asOfDate": "Dec 15, 2026",
-    "display": "$62.01M",
+    "asOfDate": "Dec 16, 2026",
+    "display": "$62.51M",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 62009805
+    "value": 62505960
   },
-  "aumValue": 62009805,
+  "aumValue": 62505960,
   "category": "Thematic",
   "closePrice": "$37.39",
   "closePriceValue": 37.39,
@@ -32,21 +32,21 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/bott",
-  "generatedAt": "2026-12-15T22:55:47Z",
+  "generatedAt": "2026-12-16T06:29:47Z",
   "history": {
-    "asOf": "2026-12-15",
-    "asOfDate": "Dec 15, 2026",
+    "asOf": "2026-12-14",
+    "asOfDate": "Dec 14, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/BOTT",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 666
+    "totalRows": 665
   },
   "holdings": {
-    "asOf": "2026-12-15",
-    "asOfDate": "Dec 15, 2026",
+    "asOf": "2026-12-16",
+    "asOfDate": "Dec 16, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -56,8 +56,8 @@
     "totalRows": 41
   },
   "metrics": {
-    "ytd": -11.72,
-    "tr1y": -9.25,
+    "ytd": -12.35,
+    "tr1y": -7.47,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -75,11 +75,11 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-15"
+    "performanceAsOf": "2026-12-14"
   },
   "name": "Humanoid Robotics ETF",
   "nav": {
-    "asOfDate": "Dec 15, 2026",
+    "asOfDate": "Dec 16, 2026",
     "display": "$37.58",
     "kind": "official Themes ETFs catalog NAV",
     "value": 37.58
@@ -89,14 +89,14 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 15, 2026",
+      "asOfDate": "Dec 14, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -9.25,
+      "yr1": -7.47,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -11.72
+      "ytd": -12.35
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -110,7 +110,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 15, 2026",
+    "asOfDate": "Dec 16, 2026",
     "display": "1,650,000",
     "value": 1650000
   },
@@ -131,5 +131,5 @@
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "BOTT",
-  "totalNetAssets": 62009805
+  "totalNetAssets": 62505960
 }

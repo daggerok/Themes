@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 15, 2026",
+  "asOfDate": "Dec 16, 2026",
   "aum": {
-    "asOfDate": "Dec 15, 2026",
-    "display": "$684.91K",
+    "asOfDate": "Dec 16, 2026",
+    "display": "$683.96K",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 684915
+    "value": 683955
   },
-  "aumValue": 684915,
+  "aumValue": 683955,
   "category": "Thematic",
   "closePrice": "$22.86",
   "closePriceValue": 22.86,
@@ -23,7 +23,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/optc",
-  "generatedAt": "2026-12-15T13:18:14Z",
+  "generatedAt": "2026-12-16T06:29:53Z",
   "history": {
     "asOf": "2026-12-14",
     "asOfDate": "Dec 14, 2026",
@@ -36,8 +36,8 @@
     "totalRows": 9
   },
   "holdings": {
-    "asOf": "2026-12-15",
-    "asOfDate": "Dec 15, 2026",
+    "asOf": "2026-12-16",
+    "asOfDate": "Dec 16, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -70,7 +70,7 @@
   },
   "name": "Optical ETF",
   "nav": {
-    "asOfDate": "Dec 15, 2026",
+    "asOfDate": "Dec 16, 2026",
     "display": "$22.83",
     "kind": "official Themes ETFs catalog NAV",
     "value": 22.83
@@ -101,7 +101,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 15, 2026",
+    "asOfDate": "Dec 16, 2026",
     "display": "30,000",
     "value": 30000
   },
@@ -122,5 +122,5 @@
   "ter": "0.55%",
   "terValue": 0.55,
   "ticker": "OPTC",
-  "totalNetAssets": 684915
+  "totalNetAssets": 683955
 }

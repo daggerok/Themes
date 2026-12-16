@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 15, 2026",
+  "asOfDate": "Dec 16, 2026",
   "aum": {
-    "asOfDate": "Dec 15, 2026",
-    "display": "$235.77K",
+    "asOfDate": "Dec 16, 2026",
+    "display": "$460.75K",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 235774
+    "value": 460750
   },
-  "aumValue": 235774,
+  "aumValue": 460750,
   "category": "Thematic",
   "closePrice": "$23.56",
   "closePriceValue": 23.56,
@@ -23,21 +23,21 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/ddrx",
-  "generatedAt": "2026-12-15T22:55:50Z",
+  "generatedAt": "2026-12-16T06:29:49Z",
   "history": {
-    "asOf": "2026-12-15",
-    "asOfDate": "Dec 15, 2026",
+    "asOf": "2026-12-14",
+    "asOfDate": "Dec 14, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/DDRX",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 10
+    "totalRows": 9
   },
   "holdings": {
-    "asOf": "2026-12-15",
-    "asOfDate": "Dec 15, 2026",
+    "asOf": "2026-12-16",
+    "asOfDate": "Dec 16, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -66,11 +66,11 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-15"
+    "performanceAsOf": "2026-12-14"
   },
   "name": "Memory ETF",
   "nav": {
-    "asOfDate": "Dec 15, 2026",
+    "asOfDate": "Dec 16, 2026",
     "display": "$23.58",
     "kind": "official Themes ETFs catalog NAV",
     "value": 23.58
@@ -80,7 +80,7 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 15, 2026",
+      "asOfDate": "Dec 14, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
       "yr1": null,
@@ -101,9 +101,9 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 15, 2026",
-    "display": "10,000",
-    "value": 10000
+    "asOfDate": "Dec 16, 2026",
+    "display": "20,000",
+    "value": 20000
   },
   "source": {
     "catalog": "https://themesetfs.com/etfs",
@@ -122,5 +122,5 @@
   "ter": "0.55%",
   "terValue": 0.55,
   "ticker": "DDRX",
-  "totalNetAssets": 235774
+  "totalNetAssets": 460750
 }
