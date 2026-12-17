@@ -8,8 +8,8 @@
   },
   "aumValue": 19058496,
   "category": "Commodities",
-  "closePrice": "$27.90",
-  "closePriceValue": 27.9,
+  "closePrice": "$27.85",
+  "closePriceValue": 27.85,
   "dataFile": "./funds/URAN/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,7 +32,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/uran",
-  "generatedAt": "2026-12-16T21:41:03Z",
+  "generatedAt": "2026-12-17T09:37:31Z",
   "history": {
     "asOf": "2026-12-16",
     "asOfDate": "Dec 16, 2026",
@@ -57,7 +57,7 @@
   },
   "metrics": {
     "ytd": -32.55,
-    "tr1y": -31.68,
+    "tr1y": -30.1,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -92,7 +92,7 @@
       "asOfDate": "Dec 16, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -31.68,
+      "yr1": -30.1,
       "yr10": null,
       "yr3": null,
       "yr5": null,

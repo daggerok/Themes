@@ -8,8 +8,8 @@
   },
   "aumValue": 683955,
   "category": "Thematic",
-  "closePrice": "$22.86",
-  "closePriceValue": 22.86,
+  "closePrice": "$22.85",
+  "closePriceValue": 22.85,
   "dataFile": "./funds/OPTC/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -23,17 +23,17 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/optc",
-  "generatedAt": "2026-12-16T21:41:01Z",
+  "generatedAt": "2026-12-17T09:37:23Z",
   "history": {
-    "asOf": "2026-12-15",
-    "asOfDate": "Dec 15, 2026",
+    "asOf": "2026-12-16",
+    "asOfDate": "Dec 16, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/OPTC",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 10
+    "totalRows": 11
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -66,21 +66,21 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-15"
+    "performanceAsOf": "2026-12-16"
   },
   "name": "Optical ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$22.83",
+    "display": "$22.80",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 22.83
+    "value": 22.8
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 22.83,
+  "navValue": 22.8,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 15, 2026",
+      "asOfDate": "Dec 16, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
       "yr1": null,
