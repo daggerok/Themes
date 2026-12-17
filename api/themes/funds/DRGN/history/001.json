@@ -9,6 +9,12 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "25.92",
+      "Close": "25.92",
+      "Date": "2026-12-17",
+      "Volume": "7256"
+    },
+    {
       "Adj Close": "25.77",
       "Close": "25.77",
       "Date": "2026-12-16",
@@ -2170,5 +2176,5 @@
     }
   ],
   "ticker": "DRGN",
-  "totalRows": 360
+  "totalRows": 361
 }

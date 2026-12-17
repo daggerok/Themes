@@ -8,8 +8,8 @@
   },
   "aumValue": 460750,
   "category": "Thematic",
-  "closePrice": "$22.98",
-  "closePriceValue": 22.98,
+  "closePrice": "$24.84",
+  "closePriceValue": 24.84,
   "dataFile": "./funds/DDRX/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -23,17 +23,17 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/ddrx",
-  "generatedAt": "2026-12-17T09:37:20Z",
+  "generatedAt": "2026-12-17T18:21:28Z",
   "history": {
-    "asOf": "2026-12-16",
-    "asOfDate": "Dec 16, 2026",
+    "asOf": "2026-12-17",
+    "asOfDate": "Dec 17, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/DDRX",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 11
+    "totalRows": 12
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -66,21 +66,21 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-16"
+    "performanceAsOf": "2026-12-17"
   },
   "name": "Memory ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$23.04",
+    "display": "$24.26",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 23.04
+    "value": 24.26
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 23.04,
+  "navValue": 24.26,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 16, 2026",
+      "asOfDate": "Dec 17, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
       "yr1": null,
