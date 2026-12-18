@@ -28,17 +28,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/clod",
-  "generatedAt": "2026-12-17T18:21:22Z",
+  "generatedAt": "2026-12-18T00:39:25Z",
   "history": {
-    "asOf": "2026-12-16",
-    "asOfDate": "Dec 16, 2026",
+    "asOf": "2026-12-17",
+    "asOfDate": "Dec 17, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/CLOD",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 753
+    "totalRows": 754
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -52,12 +52,12 @@
     "totalRows": 57
   },
   "metrics": {
-    "ytd": -3.26,
-    "tr1y": -1.66,
-    "tr3y": 26.43,
+    "ytd": -0.55,
+    "tr1y": -0.28,
+    "tr3y": 29.23,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 8.13,
+    "cagr3y": 8.92,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -71,7 +71,7 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-16"
+    "performanceAsOf": "2026-12-17"
   },
   "name": "Cloud Computing ETF",
   "nav": {
@@ -85,14 +85,14 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 16, 2026",
+      "asOfDate": "Dec 17, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -1.66,
+      "yr1": -0.28,
       "yr10": null,
-      "yr3": 26.43,
+      "yr3": 29.23,
       "yr5": null,
-      "ytd": -3.26
+      "ytd": -0.55
     },
     "quarterEnd": {
       "asOfDate": null,

@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/bott",
-  "generatedAt": "2026-12-17T18:21:19Z",
+  "generatedAt": "2026-12-18T00:39:22Z",
   "history": {
     "asOf": "2026-12-17",
     "asOfDate": "Dec 17, 2026",
@@ -56,8 +56,8 @@
     "totalRows": 41
   },
   "metrics": {
-    "ytd": -9.4,
-    "tr1y": -0.39,
+    "ytd": -8.95,
+    "tr1y": -1.02,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -92,11 +92,11 @@
       "asOfDate": "Dec 17, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -0.39,
+      "yr1": -1.02,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -9.4
+      "ytd": -8.95
     },
     "quarterEnd": {
       "asOfDate": null,
