@@ -1,7 +1,7 @@
 {
   "counts": {
     "funds": 13,
-    "history": 7162,
+    "history": 7164,
     "holdings": 583
   },
   "funds": [
@@ -667,7 +667,7 @@
       },
       "exchange": "Cboe US",
       "fundPage": "https://themesetfs.com/etfs/ddrx",
-      "history": 11,
+      "history": 12,
       "holdings": 12,
       "inceptionDate": null,
       "metrics": {
@@ -691,16 +691,16 @@
         "secYieldText": "—",
         "week52Low": 22.98,
         "week52High": 26.48,
-        "range52w": 53.14,
-        "range52wClose": 24.84,
-        "range52wAsOf": "2026-12-16",
+        "range52w": 98.57,
+        "range52wClose": 26.43,
+        "range52wAsOf": "2026-12-17",
         "range52wSince": "2026-12-02",
         "range52wBasis": "Close",
-        "pctFrom52wHigh": -6.19,
+        "pctFrom52wHigh": -0.19,
         "athPrice": 26.48,
         "athDate": "2026-12-03",
         "athBasis": "daily closes since 2026-12-02",
-        "pctFromAth": -6.19,
+        "pctFromAth": -0.19,
         "volatility1y": null,
         "sigmaFromMean60d": null,
         "high60d": null,
@@ -744,9 +744,9 @@
         "relStrength3mQqq": null,
         "stressReturnQqq": null,
         "stressBasisQqq": null,
-        "benchmarkAsOf": "2026-12-16",
+        "benchmarkAsOf": "2026-12-17",
         "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-        "performanceAsOf": "2026-12-16"
+        "performanceAsOf": "2026-12-17"
       },
       "name": "Memory ETF",
       "nav": "$24.26",
@@ -755,7 +755,7 @@
       "providerCategory": "Thematic",
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 16, 2026",
+          "asOfDate": "Dec 17, 2026",
           "sinceInception": null,
           "sinceInceptionCumulative": null,
           "yr1": null,
@@ -980,7 +980,7 @@
         "maxDrawdown3y": -18.87,
         "maxDrawdown5y": null,
         "maxDrawdown10y": null,
-        "vsSpy1y": 0.34,
+        "vsSpy1y": 0.35,
         "vsSpy3y": 15.89,
         "vsSpy5y": null,
         "vsSpy10y": null,
@@ -1183,7 +1183,7 @@
       },
       "exchange": "Cboe US",
       "fundPage": "https://themesetfs.com/etfs/optc",
-      "history": 11,
+      "history": 12,
       "holdings": 26,
       "inceptionDate": null,
       "metrics": {
@@ -1206,17 +1206,17 @@
         "secYield": null,
         "secYieldText": "—",
         "week52Low": 22.53,
-        "week52High": 25.87,
-        "range52w": 54.19,
-        "range52wClose": 24.34,
-        "range52wAsOf": "2026-12-16",
+        "week52High": 26.31,
+        "range52w": 100,
+        "range52wClose": 26.31,
+        "range52wAsOf": "2026-12-17",
         "range52wSince": "2026-12-02",
         "range52wBasis": "Close",
-        "pctFrom52wHigh": -5.91,
-        "athPrice": 25.87,
-        "athDate": "2026-12-03",
+        "pctFrom52wHigh": 0,
+        "athPrice": 26.31,
+        "athDate": "2026-12-17",
         "athBasis": "daily closes since 2026-12-02",
-        "pctFromAth": -5.91,
+        "pctFromAth": 0,
         "volatility1y": null,
         "sigmaFromMean60d": null,
         "high60d": null,
@@ -1260,9 +1260,9 @@
         "relStrength3mQqq": null,
         "stressReturnQqq": null,
         "stressBasisQqq": null,
-        "benchmarkAsOf": "2026-12-16",
+        "benchmarkAsOf": "2026-12-17",
         "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-        "performanceAsOf": "2026-12-16"
+        "performanceAsOf": "2026-12-17"
       },
       "name": "Optical ETF",
       "nav": "$24.07",
@@ -1271,7 +1271,7 @@
       "providerCategory": "Thematic",
       "returns": {
         "monthEnd": {
-          "asOfDate": "Dec 16, 2026",
+          "asOfDate": "Dec 17, 2026",
           "sinceInception": null,
           "sinceInceptionCumulative": null,
           "yr1": null,
@@ -1620,7 +1620,7 @@
         "perf3y": -3.27,
         "perf5y": null,
         "perf10y": null,
-        "perfSi": 1.79,
+        "perfSi": 1.8,
         "maxDrawdown1y": -47.89,
         "maxDrawdown3y": -48.77,
         "maxDrawdown5y": null,
@@ -1683,7 +1683,7 @@
       "ticker": "WISE"
     }
   ],
-  "generatedAt": "2026-12-18T00:39:49Z",
+  "generatedAt": "2026-12-18T09:25:28Z",
   "source": {
     "catalog": "https://themesetfs.com/etfs",
     "catalogNote": "Server-rendered catalog exposing window.productsData.",
