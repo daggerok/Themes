@@ -23,17 +23,17 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/optc",
-  "generatedAt": "2026-12-18T09:25:17Z",
+  "generatedAt": "2026-12-18T18:04:27Z",
   "history": {
-    "asOf": "2026-12-17",
-    "asOfDate": "Dec 17, 2026",
+    "asOf": "2026-12-18",
+    "asOfDate": "Dec 18, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/OPTC",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 12
+    "totalRows": 13
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -66,7 +66,7 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-17"
+    "performanceAsOf": "2026-12-18"
   },
   "name": "Optical ETF",
   "nav": {
@@ -80,7 +80,7 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 17, 2026",
+      "asOfDate": "Dec 18, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
       "yr1": null,

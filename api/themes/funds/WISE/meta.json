@@ -28,17 +28,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/wise",
-  "generatedAt": "2026-12-18T00:39:41Z",
+  "generatedAt": "2026-12-18T18:04:30Z",
   "history": {
-    "asOf": "2026-12-17",
-    "asOfDate": "Dec 17, 2026",
+    "asOf": "2026-12-18",
+    "asOfDate": "Dec 18, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/WISE",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 759
+    "totalRows": 760
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -52,12 +52,12 @@
     "totalRows": 46
   },
   "metrics": {
-    "ytd": -33.64,
-    "tr1y": -32.29,
-    "tr3y": 0.43,
+    "ytd": -32.54,
+    "tr1y": -31.16,
+    "tr3y": 2.1,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 0.14,
+    "cagr3y": 0.7,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -71,7 +71,7 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-17"
+    "performanceAsOf": "2026-12-18"
   },
   "name": "Generative Artificial Intelligence ETF",
   "nav": {
@@ -85,14 +85,14 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 17, 2026",
+      "asOfDate": "Dec 18, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -32.29,
+      "yr1": -31.16,
       "yr10": null,
-      "yr3": 0.43,
+      "yr3": 2.1,
       "yr5": null,
-      "ytd": -33.64
+      "ytd": -32.54
     },
     "quarterEnd": {
       "asOfDate": null,

@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/agmi",
-  "generatedAt": "2026-12-18T00:39:24Z",
+  "generatedAt": "2026-12-18T18:04:15Z",
   "history": {
-    "asOf": "2026-12-17",
-    "asOfDate": "Dec 17, 2026",
+    "asOf": "2026-12-18",
+    "asOfDate": "Dec 18, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/AGMI",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 659
+    "totalRows": 660
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -56,8 +56,8 @@
     "totalRows": 56
   },
   "metrics": {
-    "ytd": -16.72,
-    "tr1y": -12.69,
+    "ytd": -17.81,
+    "tr1y": -13.82,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -75,7 +75,7 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-17"
+    "performanceAsOf": "2026-12-18"
   },
   "name": "Silver Miners ETF",
   "nav": {
@@ -89,14 +89,14 @@
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 17, 2026",
+      "asOfDate": "Dec 18, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -12.69,
+      "yr1": -13.82,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -16.72
+      "ytd": -17.81
     },
     "quarterEnd": {
       "asOfDate": null,

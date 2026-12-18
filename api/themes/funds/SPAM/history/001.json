@@ -9,6 +9,12 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "55.29",
+      "Close": "55.29",
+      "Date": "2026-12-18",
+      "Volume": "5361"
+    },
+    {
       "Adj Close": "52.45",
       "Close": "52.45",
       "Date": "2026-12-17",
@@ -4564,5 +4570,5 @@
     }
   ],
   "ticker": "SPAM",
-  "totalRows": 759
+  "totalRows": 760
 }
