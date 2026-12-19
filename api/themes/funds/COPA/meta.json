@@ -8,8 +8,8 @@
   },
   "aumValue": 8690352,
   "category": "Commodities",
-  "closePrice": "$36.15",
-  "closePriceValue": 36.15,
+  "closePrice": "$37.49",
+  "closePriceValue": 37.49,
   "dataFile": "./funds/COPA/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,7 +32,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/copa",
-  "generatedAt": "2026-12-18T18:04:18Z",
+  "generatedAt": "2026-12-19T00:33:13Z",
   "history": {
     "asOf": "2026-12-18",
     "asOfDate": "Dec 18, 2026",
@@ -56,8 +56,8 @@
     "totalRows": 59
   },
   "metrics": {
-    "ytd": -13.45,
-    "tr1y": -6.34,
+    "ytd": -13.52,
+    "tr1y": -8.59,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -65,13 +65,13 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 5.09,
-    "dividendYieldText": "5.09%",
-    "distributionYield": 5.09,
-    "distributionYieldText": "5.09%",
-    "yield12M": 5.09,
-    "yield12MText": "5.09%",
-    "dividendYieldBasis": "computed-trailing-12m",
+    "dividendYield": null,
+    "dividendYieldText": "—",
+    "distributionYield": null,
+    "distributionYieldText": "—",
+    "yield12M": null,
+    "yield12MText": "—",
+    "dividendYieldBasis": null,
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
@@ -80,23 +80,23 @@
   "name": "Copper Miners ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$36.12",
+    "display": "$37.29",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 36.12
+    "value": 37.29
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 36.12,
+  "navValue": 37.29,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 18, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -6.34,
+      "yr1": -8.59,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -13.45
+      "ytd": -13.52
     },
     "quarterEnd": {
       "asOfDate": null,

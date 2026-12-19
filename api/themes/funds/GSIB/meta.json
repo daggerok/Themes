@@ -8,8 +8,8 @@
   },
   "aumValue": 27056350,
   "category": "Thematic",
-  "closePrice": "$54.32",
-  "closePriceValue": 54.32,
+  "closePrice": "$55.51",
+  "closePriceValue": 55.51,
   "dataFile": "./funds/GSIB/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/gsib",
-  "generatedAt": "2026-12-18T18:04:26Z",
+  "generatedAt": "2026-12-19T00:33:18Z",
   "history": {
     "asOf": "2026-12-18",
     "asOfDate": "Dec 18, 2026",
@@ -56,22 +56,22 @@
     "totalRows": 32
   },
   "metrics": {
-    "ytd": 6.74,
-    "tr1y": 8.81,
-    "tr3y": 135.47,
+    "ytd": 6.37,
+    "tr1y": 7.4,
+    "tr3y": 132.34,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 33.04,
+    "cagr3y": 32.45,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 1.84,
-    "dividendYieldText": "1.84%",
-    "distributionYield": 1.84,
-    "distributionYieldText": "1.84%",
-    "yield12M": 1.84,
-    "yield12MText": "1.84%",
-    "dividendYieldBasis": "computed-trailing-12m",
+    "dividendYield": null,
+    "dividendYieldText": "—",
+    "distributionYield": null,
+    "distributionYieldText": "—",
+    "yield12M": null,
+    "yield12MText": "—",
+    "dividendYieldBasis": null,
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
@@ -80,23 +80,23 @@
   "name": "Global Systemically Important Banks ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$54.30",
+    "display": "$55.51",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 54.3
+    "value": 55.51
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 54.3,
+  "navValue": 55.51,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 18, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 8.81,
+      "yr1": 7.4,
       "yr10": null,
-      "yr3": 135.47,
+      "yr3": 132.34,
       "yr5": null,
-      "ytd": 6.74
+      "ytd": 6.37
     },
     "quarterEnd": {
       "asOfDate": null,

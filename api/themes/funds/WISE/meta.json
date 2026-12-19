@@ -8,8 +8,8 @@
   },
   "aumValue": 17048160,
   "category": "Thematic",
-  "closePrice": "$24.39",
-  "closePriceValue": 24.39,
+  "closePrice": "$25.86",
+  "closePriceValue": 25.86,
   "dataFile": "./funds/WISE/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -28,7 +28,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/wise",
-  "generatedAt": "2026-12-18T18:04:30Z",
+  "generatedAt": "2026-12-19T00:33:28Z",
   "history": {
     "asOf": "2026-12-18",
     "asOfDate": "Dec 18, 2026",
@@ -52,22 +52,22 @@
     "totalRows": 46
   },
   "metrics": {
-    "ytd": -32.54,
-    "tr1y": -31.16,
-    "tr3y": 2.1,
+    "ytd": -31.72,
+    "tr1y": -32.19,
+    "tr3y": 1.45,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 0.7,
+    "cagr3y": 0.48,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 6.61,
-    "dividendYieldText": "6.61%",
-    "distributionYield": 6.61,
-    "distributionYieldText": "6.61%",
-    "yield12M": 6.61,
-    "yield12MText": "6.61%",
-    "dividendYieldBasis": "computed-trailing-12m",
+    "dividendYield": null,
+    "dividendYieldText": "—",
+    "distributionYield": null,
+    "distributionYieldText": "—",
+    "yield12M": null,
+    "yield12MText": "—",
+    "dividendYieldBasis": null,
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
@@ -76,23 +76,23 @@
   "name": "Generative Artificial Intelligence ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$24.35",
+    "display": "$25.76",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 24.35
+    "value": 25.76
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 24.35,
+  "navValue": 25.76,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 18, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -31.16,
+      "yr1": -32.19,
       "yr10": null,
-      "yr3": 2.1,
+      "yr3": 1.45,
       "yr5": null,
-      "ytd": -32.54
+      "ytd": -31.72
     },
     "quarterEnd": {
       "asOfDate": null,

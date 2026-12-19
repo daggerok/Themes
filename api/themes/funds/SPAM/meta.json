@@ -8,8 +8,8 @@
   },
   "aumValue": 9180738,
   "category": "Thematic",
-  "closePrice": "$51.61",
-  "closePriceValue": 51.61,
+  "closePrice": "$52.45",
+  "closePriceValue": 52.45,
   "dataFile": "./funds/SPAM/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-18T18:04:28Z",
+  "generatedAt": "2026-12-19T00:33:22Z",
   "history": {
     "asOf": "2026-12-18",
     "asOfDate": "Dec 18, 2026",
@@ -56,22 +56,22 @@
     "totalRows": 45
   },
   "metrics": {
-    "ytd": 80.39,
-    "tr1y": 76.48,
-    "tr3y": 110.47,
+    "ytd": 80.88,
+    "tr1y": 75.78,
+    "tr3y": 108.11,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 28.15,
+    "cagr3y": 27.67,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 0.29,
-    "dividendYieldText": "0.29%",
-    "distributionYield": 0.29,
-    "distributionYieldText": "0.29%",
-    "yield12M": 0.29,
-    "yield12MText": "0.29%",
-    "dividendYieldBasis": "computed-trailing-12m",
+    "dividendYield": null,
+    "dividendYieldText": "—",
+    "distributionYield": null,
+    "distributionYieldText": "—",
+    "yield12M": null,
+    "yield12MText": "—",
+    "dividendYieldBasis": null,
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
@@ -80,23 +80,23 @@
   "name": "Cybersecurity ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$51.50",
+    "display": "$52.36",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 51.5
+    "value": 52.36
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 51.5,
+  "navValue": 52.36,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 18, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 76.48,
+      "yr1": 75.78,
       "yr10": null,
-      "yr3": 110.47,
+      "yr3": 108.11,
       "yr5": null,
-      "ytd": 80.39
+      "ytd": 80.88
     },
     "quarterEnd": {
       "asOfDate": null,
