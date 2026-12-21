@@ -9,6 +9,30 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "26.61",
+      "Close": "26.61",
+      "Date": "2026-12-18",
+      "Volume": "5600"
+    },
+    {
+      "Adj Close": "25.86",
+      "Close": "25.86",
+      "Date": "2026-12-17",
+      "Volume": "3900"
+    },
+    {
+      "Adj Close": "24.39",
+      "Close": "24.39",
+      "Date": "2026-12-16",
+      "Volume": "2900"
+    },
+    {
+      "Adj Close": "23.66",
+      "Close": "23.66",
+      "Date": "2026-12-15",
+      "Volume": "10800"
+    },
+    {
       "Adj Close": "23.67",
       "Close": "23.67",
       "Date": "2026-12-14",
@@ -4546,5 +4570,5 @@
     }
   ],
   "ticker": "WISE",
-  "totalRows": 756
+  "totalRows": 760
 }

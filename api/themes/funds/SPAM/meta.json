@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 16, 2026",
     "display": "$9.18M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 9180738
   },
   "aumValue": 9180738,
   "category": "Thematic",
-  "closePrice": "$50.11",
-  "closePriceValue": 50.11,
+  "closePrice": "$52.45",
+  "closePriceValue": 52.45,
   "dataFile": "./funds/SPAM/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-16T06:29:55Z",
+  "generatedAt": "2026-12-19T00:33:22Z",
   "history": {
-    "asOf": "2026-12-14",
-    "asOfDate": "Dec 14, 2026",
+    "asOf": "2026-12-18",
+    "asOfDate": "Dec 18, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPAM",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 756
+    "totalRows": 760
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -56,47 +56,47 @@
     "totalRows": 45
   },
   "metrics": {
-    "ytd": 63.49,
-    "tr1y": 58.78,
-    "tr3y": 91.04,
+    "ytd": 80.88,
+    "tr1y": 75.78,
+    "tr3y": 108.11,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 24.08,
+    "cagr3y": 27.67,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 0.3,
-    "dividendYieldText": "0.30%",
-    "distributionYield": 0.3,
-    "distributionYieldText": "0.30%",
-    "yield12M": 0.3,
-    "yield12MText": "0.30%",
-    "dividendYieldBasis": "computed-trailing-12m",
+    "dividendYield": null,
+    "dividendYieldText": "—",
+    "distributionYield": null,
+    "distributionYieldText": "—",
+    "yield12M": null,
+    "yield12MText": "—",
+    "dividendYieldBasis": null,
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-14"
+    "performanceAsOf": "2026-12-18"
   },
   "name": "Cybersecurity ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$50.05",
+    "display": "$52.36",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 50.05
+    "value": 52.36
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 50.05,
+  "navValue": 52.36,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 14, 2026",
+      "asOfDate": "Dec 18, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 58.78,
+      "yr1": 75.78,
       "yr10": null,
-      "yr3": 91.04,
+      "yr3": 108.11,
       "yr5": null,
-      "ytd": 63.49
+      "ytd": 80.88
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -121,11 +121,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/SPAM",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-SPAM.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Cybersecurity-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",

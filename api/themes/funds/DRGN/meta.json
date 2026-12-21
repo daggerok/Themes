@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 16, 2026",
     "display": "$15.70M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 15702193
   },
   "aumValue": 15702193,
   "category": "Thematic",
-  "closePrice": "$25.67",
-  "closePriceValue": 25.67,
+  "closePrice": "$25.93",
+  "closePriceValue": 25.93,
   "dataFile": "./funds/DRGN/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -28,17 +28,17 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/drgn",
-  "generatedAt": "2026-12-16T06:29:51Z",
+  "generatedAt": "2026-12-19T00:33:16Z",
   "history": {
-    "asOf": "2026-12-14",
-    "asOfDate": "Dec 14, 2026",
+    "asOf": "2026-12-18",
+    "asOfDate": "Dec 18, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/DRGN",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 358
+    "totalRows": 362
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -52,8 +52,8 @@
     "totalRows": 26
   },
   "metrics": {
-    "ytd": -21.26,
-    "tr1y": -18.64,
+    "ytd": -21.1,
+    "tr1y": -18.76,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -61,38 +61,38 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 1.54,
-    "dividendYieldText": "1.54%",
-    "distributionYield": 1.54,
-    "distributionYieldText": "1.54%",
-    "yield12M": 1.54,
-    "yield12MText": "1.54%",
-    "dividendYieldBasis": "computed-trailing-12m",
+    "dividendYield": null,
+    "dividendYieldText": "—",
+    "distributionYield": null,
+    "distributionYieldText": "—",
+    "yield12M": null,
+    "yield12MText": "—",
+    "dividendYieldBasis": null,
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-14"
+    "performanceAsOf": "2026-12-18"
   },
   "name": "China Generative Artificial Intelligence ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$25.95",
+    "display": "$25.88",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 25.95
+    "value": 25.88
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 25.95,
+  "navValue": 25.88,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 14, 2026",
+      "asOfDate": "Dec 18, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -18.64,
+      "yr1": -18.76,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -21.26
+      "ytd": -21.1
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -117,11 +117,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/DRGN",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-DRGN.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-China-Generative-Artificial-Intelligence-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.39%",

@@ -9,6 +9,30 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "55.44",
+      "Close": "55.44",
+      "Date": "2026-12-18",
+      "Volume": "6300"
+    },
+    {
+      "Adj Close": "52.45",
+      "Close": "52.45",
+      "Date": "2026-12-17",
+      "Volume": "3800"
+    },
+    {
+      "Adj Close": "51.61",
+      "Close": "51.61",
+      "Date": "2026-12-16",
+      "Volume": "4000"
+    },
+    {
+      "Adj Close": "51.06",
+      "Close": "51.06",
+      "Date": "2026-12-15",
+      "Volume": "2600"
+    },
+    {
       "Adj Close": "50.11",
       "Close": "50.10",
       "Date": "2026-12-14",
@@ -4546,5 +4570,5 @@
     }
   ],
   "ticker": "SPAM",
-  "totalRows": 756
+  "totalRows": 760
 }

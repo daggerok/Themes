@@ -9,6 +9,30 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "37.62",
+      "Close": "37.62",
+      "Date": "2026-12-18",
+      "Volume": "5800"
+    },
+    {
+      "Adj Close": "36.91",
+      "Close": "36.91",
+      "Date": "2026-12-17",
+      "Volume": "15500"
+    },
+    {
+      "Adj Close": "36.53",
+      "Close": "36.53",
+      "Date": "2026-12-16",
+      "Volume": "25700"
+    },
+    {
+      "Adj Close": "37.06",
+      "Close": "37.06",
+      "Date": "2026-12-15",
+      "Volume": "3900"
+    },
+    {
       "Adj Close": "37.53",
       "Close": "37.53",
       "Date": "2026-12-14",
@@ -3280,5 +3304,5 @@
     }
   ],
   "ticker": "NATO",
-  "totalRows": 545
+  "totalRows": 549
 }

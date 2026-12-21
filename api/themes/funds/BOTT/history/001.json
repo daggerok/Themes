@@ -9,6 +9,30 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "38.05",
+      "Close": "38.05",
+      "Date": "2026-12-18",
+      "Volume": "73300"
+    },
+    {
+      "Adj Close": "38.84",
+      "Close": "38.84",
+      "Date": "2026-12-17",
+      "Volume": "22600"
+    },
+    {
+      "Adj Close": "37.42",
+      "Close": "37.42",
+      "Date": "2026-12-16",
+      "Volume": "8900"
+    },
+    {
+      "Adj Close": "37.66",
+      "Close": "37.66",
+      "Date": "2026-12-15",
+      "Volume": "14700"
+    },
+    {
       "Adj Close": "37.39",
       "Close": "37.39",
       "Date": "2026-12-14",
@@ -4000,5 +4024,5 @@
     }
   ],
   "ticker": "BOTT",
-  "totalRows": 665
+  "totalRows": 669
 }

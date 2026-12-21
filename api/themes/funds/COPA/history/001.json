@@ -9,6 +9,30 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "37.37",
+      "Close": "37.37",
+      "Date": "2026-12-18",
+      "Volume": "1000"
+    },
+    {
+      "Adj Close": "37.49",
+      "Close": "37.49",
+      "Date": "2026-12-17",
+      "Volume": "900"
+    },
+    {
+      "Adj Close": "36.15",
+      "Close": "36.15",
+      "Date": "2026-12-16",
+      "Volume": "1200"
+    },
+    {
+      "Adj Close": "35.99",
+      "Close": "35.99",
+      "Date": "2026-12-15",
+      "Volume": "2000"
+    },
+    {
       "Adj Close": "36.19",
       "Close": "36.19",
       "Date": "2026-12-14",
@@ -3358,5 +3382,5 @@
     }
   ],
   "ticker": "COPA",
-  "totalRows": 558
+  "totalRows": 562
 }

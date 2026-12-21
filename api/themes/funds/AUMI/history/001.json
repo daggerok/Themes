@@ -9,6 +9,30 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "81.85",
+      "Close": "81.85",
+      "Date": "2026-12-18",
+      "Volume": "1800"
+    },
+    {
+      "Adj Close": "83.46",
+      "Close": "83.46",
+      "Date": "2026-12-17",
+      "Volume": "300"
+    },
+    {
+      "Adj Close": "81.54",
+      "Close": "81.54",
+      "Date": "2026-12-16",
+      "Volume": "1000"
+    },
+    {
+      "Adj Close": "82.19",
+      "Close": "82.19",
+      "Date": "2026-12-15",
+      "Volume": "400"
+    },
+    {
       "Adj Close": "81.51",
       "Close": "81.50",
       "Date": "2026-12-14",
@@ -4528,5 +4552,5 @@
     }
   ],
   "ticker": "AUMI",
-  "totalRows": 753
+  "totalRows": 757
 }
