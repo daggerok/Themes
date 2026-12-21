@@ -8,8 +8,8 @@
   },
   "aumValue": 27056350,
   "category": "Thematic",
-  "closePrice": "$55.51",
-  "closePriceValue": 55.51,
+  "closePrice": "$55.90",
+  "closePriceValue": 55.9,
   "dataFile": "./funds/GSIB/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/gsib",
-  "generatedAt": "2026-12-19T00:33:18Z",
+  "generatedAt": "2026-12-21T21:38:54Z",
   "history": {
-    "asOf": "2026-12-18",
-    "asOfDate": "Dec 18, 2026",
+    "asOf": "2026-12-21",
+    "asOfDate": "Dec 21, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/GSIB",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 755
+    "totalRows": 756
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -56,12 +56,12 @@
     "totalRows": 32
   },
   "metrics": {
-    "ytd": 6.37,
-    "tr1y": 7.4,
-    "tr3y": 132.34,
+    "ytd": 3.01,
+    "tr1y": 4,
+    "tr3y": 124.79,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 32.45,
+    "cagr3y": 31,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -75,28 +75,28 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-18"
+    "performanceAsOf": "2026-12-21"
   },
   "name": "Global Systemically Important Banks ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$55.51",
+    "display": "$55.87",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 55.51
+    "value": 55.87
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 55.51,
+  "navValue": 55.87,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 18, 2026",
+      "asOfDate": "Dec 21, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 7.4,
+      "yr1": 4,
       "yr10": null,
-      "yr3": 132.34,
+      "yr3": 124.79,
       "yr5": null,
-      "ytd": 6.37
+      "ytd": 3.01
     },
     "quarterEnd": {
       "asOfDate": null,

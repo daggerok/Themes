@@ -8,8 +8,8 @@
   },
   "aumValue": 19799160,
   "category": "Commodities",
-  "closePrice": "$83.46",
-  "closePriceValue": 83.46,
+  "closePrice": "$81.85",
+  "closePriceValue": 81.85,
   "dataFile": "./funds/AUMI/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/aumi",
-  "generatedAt": "2026-12-19T00:33:07Z",
+  "generatedAt": "2026-12-21T21:38:37Z",
   "history": {
-    "asOf": "2026-12-18",
-    "asOfDate": "Dec 18, 2026",
+    "asOf": "2026-12-21",
+    "asOfDate": "Dec 21, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/AUMI",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 757
+    "totalRows": 758
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -56,12 +56,12 @@
     "totalRows": 34
   },
   "metrics": {
-    "ytd": -10.98,
-    "tr1y": -11.87,
-    "tr3y": 199.82,
+    "ytd": -12.69,
+    "tr1y": -13.56,
+    "tr3y": 194.07,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 44.2,
+    "cagr3y": 43.27,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -75,28 +75,28 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-18"
+    "performanceAsOf": "2026-12-21"
   },
   "name": "Gold Miners ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$82.98",
+    "display": "$81.76",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 82.98
+    "value": 81.76
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 82.98,
+  "navValue": 81.76,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 18, 2026",
+      "asOfDate": "Dec 21, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -11.87,
+      "yr1": -13.56,
       "yr10": null,
-      "yr3": 199.82,
+      "yr3": 194.07,
       "yr5": null,
-      "ytd": -10.98
+      "ytd": -12.69
     },
     "quarterEnd": {
       "asOfDate": null,

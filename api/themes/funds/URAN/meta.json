@@ -8,8 +8,8 @@
   },
   "aumValue": 19058496,
   "category": "Commodities",
-  "closePrice": "$28.75",
-  "closePriceValue": 28.75,
+  "closePrice": "$29.36",
+  "closePriceValue": 29.36,
   "dataFile": "./funds/URAN/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/uran",
-  "generatedAt": "2026-12-19T00:33:22Z",
+  "generatedAt": "2026-12-21T21:39:08Z",
   "history": {
-    "asOf": "2026-12-18",
-    "asOfDate": "Dec 18, 2026",
+    "asOf": "2026-12-21",
+    "asOfDate": "Dec 21, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/URAN",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 562
+    "totalRows": 563
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -56,8 +56,8 @@
     "totalRows": 57
   },
   "metrics": {
-    "ytd": -29.3,
-    "tr1y": -30.75,
+    "ytd": -30.82,
+    "tr1y": -32.24,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -75,28 +75,28 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-18"
+    "performanceAsOf": "2026-12-21"
   },
   "name": "Uranium & Nuclear ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$28.90",
+    "display": "$29.44",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 28.9
+    "value": 29.44
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 28.9,
+  "navValue": 29.44,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 18, 2026",
+      "asOfDate": "Dec 21, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -30.75,
+      "yr1": -32.24,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -29.3
+      "ytd": -30.82
     },
     "quarterEnd": {
       "asOfDate": null,

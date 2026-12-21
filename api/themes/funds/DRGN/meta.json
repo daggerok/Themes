@@ -8,8 +8,8 @@
   },
   "aumValue": 15702193,
   "category": "Thematic",
-  "closePrice": "$25.93",
-  "closePriceValue": 25.93,
+  "closePrice": "$25.72",
+  "closePriceValue": 25.72,
   "dataFile": "./funds/DRGN/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -28,17 +28,17 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/drgn",
-  "generatedAt": "2026-12-19T00:33:16Z",
+  "generatedAt": "2026-12-21T21:38:52Z",
   "history": {
-    "asOf": "2026-12-18",
-    "asOfDate": "Dec 18, 2026",
+    "asOf": "2026-12-21",
+    "asOfDate": "Dec 21, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/DRGN",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 362
+    "totalRows": 363
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -52,8 +52,8 @@
     "totalRows": 26
   },
   "metrics": {
-    "ytd": -21.1,
-    "tr1y": -18.76,
+    "ytd": -18.93,
+    "tr1y": -16.52,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -71,28 +71,28 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-18"
+    "performanceAsOf": "2026-12-21"
   },
   "name": "China Generative Artificial Intelligence ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$25.88",
+    "display": "$25.79",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 25.88
+    "value": 25.79
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 25.88,
+  "navValue": 25.79,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 18, 2026",
+      "asOfDate": "Dec 21, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -18.76,
+      "yr1": -16.52,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -21.1
+      "ytd": -18.93
     },
     "quarterEnd": {
       "asOfDate": null,

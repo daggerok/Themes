@@ -8,8 +8,8 @@
   },
   "aumValue": 9180738,
   "category": "Thematic",
-  "closePrice": "$52.45",
-  "closePriceValue": 52.45,
+  "closePrice": "$55.44",
+  "closePriceValue": 55.44,
   "dataFile": "./funds/SPAM/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,17 +32,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-19T00:33:22Z",
+  "generatedAt": "2026-12-21T21:39:03Z",
   "history": {
-    "asOf": "2026-12-18",
-    "asOfDate": "Dec 18, 2026",
+    "asOf": "2026-12-21",
+    "asOfDate": "Dec 21, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPAM",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 760
+    "totalRows": 761
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -56,12 +56,12 @@
     "totalRows": 45
   },
   "metrics": {
-    "ytd": 80.88,
-    "tr1y": 75.78,
-    "tr3y": 108.11,
+    "ytd": 79.48,
+    "tr1y": 74.41,
+    "tr3y": 108.77,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 27.67,
+    "cagr3y": 27.81,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -75,28 +75,28 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-18"
+    "performanceAsOf": "2026-12-21"
   },
   "name": "Cybersecurity ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$52.36",
+    "display": "$55.29",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 52.36
+    "value": 55.29
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 52.36,
+  "navValue": 55.29,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 18, 2026",
+      "asOfDate": "Dec 21, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 75.78,
+      "yr1": 74.41,
       "yr10": null,
-      "yr3": 108.11,
+      "yr3": 108.77,
       "yr5": null,
-      "ytd": 80.88
+      "ytd": 79.48
     },
     "quarterEnd": {
       "asOfDate": null,

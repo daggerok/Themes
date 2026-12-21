@@ -8,8 +8,8 @@
   },
   "aumValue": 1869378,
   "category": "Thematic",
-  "closePrice": "$32.36",
-  "closePriceValue": 32.36,
+  "closePrice": "$33.21",
+  "closePriceValue": 33.21,
   "dataFile": "./funds/CLOD/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -28,17 +28,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/clod",
-  "generatedAt": "2026-12-19T00:33:12Z",
+  "generatedAt": "2026-12-21T21:38:45Z",
   "history": {
-    "asOf": "2026-12-18",
-    "asOfDate": "Dec 18, 2026",
+    "asOf": "2026-12-21",
+    "asOfDate": "Dec 21, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/CLOD",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 755
+    "totalRows": 756
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -52,12 +52,12 @@
     "totalRows": 57
   },
   "metrics": {
-    "ytd": 2.06,
-    "tr1y": 1.13,
-    "tr3y": 31.94,
+    "ytd": 1.29,
+    "tr1y": 0.37,
+    "tr3y": 31.11,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 9.68,
+    "cagr3y": 9.45,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -71,28 +71,28 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-18"
+    "performanceAsOf": "2026-12-21"
   },
   "name": "Cloud Computing ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$32.38",
+    "display": "$33.22",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 32.38
+    "value": 33.22
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 32.38,
+  "navValue": 33.22,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 18, 2026",
+      "asOfDate": "Dec 21, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 1.13,
+      "yr1": 0.37,
       "yr10": null,
-      "yr3": 31.94,
+      "yr3": 31.11,
       "yr5": null,
-      "ytd": 2.06
+      "ytd": 1.29
     },
     "quarterEnd": {
       "asOfDate": null,
