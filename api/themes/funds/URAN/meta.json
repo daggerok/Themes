@@ -32,7 +32,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/uran",
-  "generatedAt": "2026-12-22T19:54:00Z",
+  "generatedAt": "2026-12-22T21:56:05Z",
   "history": {
     "asOf": "2026-12-22",
     "asOfDate": "Dec 22, 2026",
@@ -56,8 +56,8 @@
     "totalRows": 57
   },
   "metrics": {
-    "ytd": -31.16,
-    "tr1y": -32.95,
+    "ytd": -31.33,
+    "tr1y": -33.11,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -92,11 +92,11 @@
       "asOfDate": "Dec 22, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -32.95,
+      "yr1": -33.11,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -31.16
+      "ytd": -31.33
     },
     "quarterEnd": {
       "asOfDate": null,

@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/nato",
-  "generatedAt": "2026-12-22T19:53:55Z",
+  "generatedAt": "2026-12-22T21:56:02Z",
   "history": {
     "asOf": "2026-12-22",
     "asOfDate": "Dec 22, 2026",
@@ -60,8 +60,8 @@
     "totalRows": 92
   },
   "metrics": {
-    "ytd": 0.37,
-    "tr1y": 0.18,
+    "ytd": 0.61,
+    "tr1y": 0.42,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -96,11 +96,11 @@
       "asOfDate": "Dec 22, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 0.18,
+      "yr1": 0.42,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": 0.37
+      "ytd": 0.61
     },
     "quarterEnd": {
       "asOfDate": null,
