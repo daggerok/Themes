@@ -11,15 +11,19 @@
   "closePrice": "$33.21",
   "closePriceValue": 33.21,
   "dataFile": "./funds/CLOD/meta.json",
-  "distributionFrequency": "00 - None",
+  "distributionFrequency": "12 - Annually",
   "distributions": {
-    "frequency": "00 - None",
+    "frequency": "12 - Annually",
     "headers": [
       "Ex-Date",
       "Amount"
     ],
-    "paymentsPerYear": null,
+    "paymentsPerYear": 1,
     "rows": [
+      {
+        "Amount": "$0.5700",
+        "Ex-Date": "2026-12-21"
+      },
       {
         "Amount": "$0.4800",
         "Ex-Date": "2025-12-18"
@@ -28,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/clod",
-  "generatedAt": "2026-12-21T21:38:45Z",
+  "generatedAt": "2026-12-22T10:00:52Z",
   "history": {
     "asOf": "2026-12-21",
     "asOfDate": "Dec 21, 2026",
@@ -52,22 +56,22 @@
     "totalRows": 57
   },
   "metrics": {
-    "ytd": 1.29,
-    "tr1y": 0.37,
-    "tr3y": 31.11,
+    "ytd": 3.03,
+    "tr1y": 0.98,
+    "tr3y": 33.93,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 9.45,
+    "cagr3y": 10.23,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": null,
-    "dividendYieldText": "—",
-    "distributionYield": null,
-    "distributionYieldText": "—",
-    "yield12M": null,
-    "yield12MText": "—",
-    "dividendYieldBasis": null,
+    "dividendYield": 1.72,
+    "dividendYieldText": "1.72%",
+    "distributionYield": 1.72,
+    "distributionYieldText": "1.72%",
+    "yield12M": 1.72,
+    "yield12MText": "1.72%",
+    "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
@@ -88,11 +92,11 @@
       "asOfDate": "Dec 21, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 0.37,
+      "yr1": 0.98,
       "yr10": null,
-      "yr3": 31.11,
+      "yr3": 33.93,
       "yr5": null,
-      "ytd": 1.29
+      "ytd": 3.03
     },
     "quarterEnd": {
       "asOfDate": null,

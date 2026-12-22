@@ -21,6 +21,10 @@
     "paymentsPerYear": 1,
     "rows": [
       {
+        "Amount": "$0.7800",
+        "Ex-Date": "2026-12-21"
+      },
+      {
         "Amount": "$0.1500",
         "Ex-Date": "2025-12-18"
       },
@@ -32,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-21T21:39:03Z",
+  "generatedAt": "2026-12-22T10:01:39Z",
   "history": {
     "asOf": "2026-12-21",
     "asOfDate": "Dec 21, 2026",
@@ -56,22 +60,22 @@
     "totalRows": 45
   },
   "metrics": {
-    "ytd": 79.48,
-    "tr1y": 74.41,
-    "tr3y": 108.77,
+    "ytd": 82.03,
+    "tr1y": 75.19,
+    "tr3y": 110.44,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 27.81,
+    "cagr3y": 28.15,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": null,
-    "dividendYieldText": "—",
-    "distributionYield": null,
-    "distributionYieldText": "—",
-    "yield12M": null,
-    "yield12MText": "—",
-    "dividendYieldBasis": null,
+    "dividendYield": 1.41,
+    "dividendYieldText": "1.41%",
+    "distributionYield": 1.41,
+    "distributionYieldText": "1.41%",
+    "yield12M": 1.41,
+    "yield12MText": "1.41%",
+    "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
@@ -92,11 +96,11 @@
       "asOfDate": "Dec 21, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 74.41,
+      "yr1": 75.19,
       "yr10": null,
-      "yr3": 108.77,
+      "yr3": 110.44,
       "yr5": null,
-      "ytd": 79.48
+      "ytd": 82.03
     },
     "quarterEnd": {
       "asOfDate": null,
