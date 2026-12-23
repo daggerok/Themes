@@ -8,8 +8,8 @@
   },
   "aumValue": 683955,
   "category": "Thematic",
-  "closePrice": "$26.28",
-  "closePriceValue": 26.28,
+  "closePrice": "$26.00",
+  "closePriceValue": 26,
   "dataFile": "./funds/OPTC/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -23,7 +23,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/optc",
-  "generatedAt": "2026-12-22T21:56:03Z",
+  "generatedAt": "2026-12-23T09:48:59Z",
   "history": {
     "asOf": "2026-12-21",
     "asOfDate": "Dec 21, 2026",
@@ -71,12 +71,12 @@
   "name": "Optical ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$26.05",
+    "display": "$25.95",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 26.05
+    "value": 25.95
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 26.05,
+  "navValue": 25.95,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {

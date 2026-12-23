@@ -8,8 +8,8 @@
   },
   "aumValue": 460750,
   "category": "Thematic",
-  "closePrice": "$25.36",
-  "closePriceValue": 25.36,
+  "closePrice": "$25.37",
+  "closePriceValue": 25.37,
   "dataFile": "./funds/DDRX/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -23,7 +23,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/ddrx",
-  "generatedAt": "2026-12-22T21:55:59Z",
+  "generatedAt": "2026-12-23T09:48:57Z",
   "history": {
     "asOf": "2026-12-21",
     "asOfDate": "Dec 21, 2026",
@@ -71,12 +71,12 @@
   "name": "Memory ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$25.18",
+    "display": "$25.46",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 25.18
+    "value": 25.46
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 25.18,
+  "navValue": 25.46,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {

@@ -8,8 +8,8 @@
   },
   "aumValue": 19799160,
   "category": "Commodities",
-  "closePrice": "$81.85",
-  "closePriceValue": 81.85,
+  "closePrice": "$80.28",
+  "closePriceValue": 80.28,
   "dataFile": "./funds/AUMI/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -36,17 +36,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/aumi",
-  "generatedAt": "2026-12-22T21:55:43Z",
+  "generatedAt": "2026-12-23T09:48:47Z",
   "history": {
-    "asOf": "2026-12-22",
-    "asOfDate": "Dec 22, 2026",
+    "asOf": "2026-12-21",
+    "asOfDate": "Dec 21, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/AUMI",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 759
+    "totalRows": 758
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -60,47 +60,47 @@
     "totalRows": 34
   },
   "metrics": {
-    "ytd": -11.13,
-    "tr1y": -15.54,
-    "tr3y": 196.52,
+    "ytd": -10.85,
+    "tr1y": -14.98,
+    "tr3y": 197.44,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 43.67,
+    "cagr3y": 43.81,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 2.07,
-    "dividendYieldText": "2.07%",
-    "distributionYield": 2.07,
-    "distributionYieldText": "2.07%",
-    "yield12M": 2.07,
-    "yield12MText": "2.07%",
+    "dividendYield": 2.1,
+    "dividendYieldText": "2.10%",
+    "distributionYield": 2.1,
+    "distributionYieldText": "2.10%",
+    "yield12M": 2.1,
+    "yield12MText": "2.10%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-22"
+    "performanceAsOf": "2026-12-21"
   },
   "name": "Gold Miners ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$81.76",
+    "display": "$80.62",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 81.76
+    "value": 80.62
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 81.76,
+  "navValue": 80.62,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 22, 2026",
+      "asOfDate": "Dec 21, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -15.54,
+      "yr1": -14.98,
       "yr10": null,
-      "yr3": 196.52,
+      "yr3": 197.44,
       "yr5": null,
-      "ytd": -11.13
+      "ytd": -10.85
     },
     "quarterEnd": {
       "asOfDate": null,
