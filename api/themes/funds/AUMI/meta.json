@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/aumi",
-  "generatedAt": "2026-12-23T19:33:56Z",
+  "generatedAt": "2026-12-23T21:55:13Z",
   "history": {
     "asOf": "2026-12-23",
     "asOfDate": "Dec 23, 2026",
@@ -60,12 +60,12 @@
     "totalRows": 34
   },
   "metrics": {
-    "ytd": -11.08,
-    "tr1y": -15.2,
-    "tr3y": 196.67,
+    "ytd": -9.73,
+    "tr1y": -13.91,
+    "tr3y": 201.19,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 43.69,
+    "cagr3y": 44.42,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -96,11 +96,11 @@
       "asOfDate": "Dec 23, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -15.2,
+      "yr1": -13.91,
       "yr10": null,
-      "yr3": 196.67,
+      "yr3": 201.19,
       "yr5": null,
-      "ytd": -11.08
+      "ytd": -9.73
     },
     "quarterEnd": {
       "asOfDate": null,
