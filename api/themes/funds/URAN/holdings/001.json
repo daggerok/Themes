@@ -14,517 +14,508 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "BD5CGG9",
-      "Market Value": "$179274.83",
+      "Market Value": "$164811.53",
       "Name": "RongFa Nuclear Equipment Co Ltd",
-      "Shares Held": "248,600",
+      "Shares Held": "209,700",
       "Ticker": "002366 C2",
-      "Weight": "0.94%"
+      "Weight": "0.89%"
     },
     {
       "Asset Category": "Utilities",
       "Identifier": "BKT6GZ5",
-      "Market Value": "$780764.59",
+      "Market Value": "$475447.22",
       "Name": "CGN Power Co Ltd",
-      "Shares Held": "1,069,400",
+      "Shares Held": "685,600",
       "Ticker": "003816 C2",
-      "Weight": "4.10%"
+      "Weight": "2.56%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "B755514",
-      "Market Value": "$551906.30",
+      "Market Value": "$500389.59",
       "Name": "CGN Mining Co Ltd",
-      "Shares Held": "2,130,168",
+      "Shares Held": "2,047,312",
       "Ticker": "1164 HK",
-      "Weight": "2.90%"
+      "Weight": "2.70%"
     },
     {
       "Asset Category": "Utilities",
       "Identifier": "BYQDNJ0",
-      "Market Value": "$790579.82",
+      "Market Value": "$734325.87",
       "Name": "China National Nuclear Power Co Ltd",
-      "Shares Held": "535,400",
+      "Shares Held": "519,400",
       "Ticker": "601985 C1",
-      "Weight": "4.15%"
+      "Weight": "3.96%"
     },
     {
       "Asset Category": "Utilities",
       "Identifier": "BWNN2V4",
-      "Market Value": "$229412.24",
+      "Market Value": "$158524.55",
       "Name": "Kyuden Holdings Inc",
-      "Shares Held": "18,200",
+      "Shares Held": "12,300",
       "Ticker": "642A JP",
-      "Weight": "1.20%"
+      "Weight": "0.86%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "BNHPPP8",
-      "Market Value": "$167823.52",
+      "Market Value": "$144478.66",
       "Name": "Chengdu Guoguang Electric Co Ltd",
-      "Shares Held": "29,000",
+      "Shares Held": "23,600",
       "Ticker": "688776 C1",
-      "Weight": "0.88%"
+      "Weight": "0.78%"
     },
     {
       "Asset Category": "Utilities",
       "Identifier": "025537101",
-      "Market Value": "$842541.24",
+      "Market Value": "$546252.84",
       "Name": "American Electric Power Co Inc",
-      "Shares Held": "6,962",
+      "Shares Held": "4,354",
       "Ticker": "AEP",
-      "Weight": "4.42%"
-    },
-    {
-      "Asset Category": "#N/A N/A",
-      "Identifier": "BSQM0M7",
-      "Market Value": "$61699.79",
-      "Name": "Atomic Eagle Ltd",
-      "Shares Held": "231,004",
-      "Ticker": "AEU AU",
-      "Weight": "0.32%"
-    },
-    {
-      "Asset Category": "Energy",
-      "Identifier": "B55ZH25",
-      "Market Value": "$125632.08",
-      "Name": "Alligator Energy Ltd",
-      "Shares Held": "5,915,215",
-      "Ticker": "AGE AU",
-      "Weight": "0.66%"
-    },
-    {
-      "Asset Category": "Energy",
-      "Identifier": "BV87YW9",
-      "Market Value": "$16666.24",
-      "Name": "Asarian Energy Ltd",
-      "Shares Held": "70,682",
-      "Ticker": "ARN CN",
-      "Weight": "0.09%"
+      "Weight": "2.95%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHAUD",
-      "Market Value": "$9.87",
+      "Market Value": "$2745.21",
       "Name": "AUSTRALIAN DOLLAR",
-      "Shares Held": "15.33",
+      "Shares Held": "4,219.83",
       "Ticker": "AUD",
-      "Weight": "0.00%"
+      "Weight": "0.01%"
+    },
+    {
+      "Asset Category": "Industrials",
+      "Identifier": "0969703",
+      "Market Value": "$173092.18",
+      "Name": "Babcock International Group PLC",
+      "Shares Held": "10,903",
+      "Ticker": "BAB LN",
+      "Weight": "0.93%"
+    },
+    {
+      "Asset Category": "Energy",
+      "Identifier": "6589473",
+      "Market Value": "$31643.81",
+      "Name": "Berkeley Energia Ltd",
+      "Shares Held": "60,802",
+      "Ticker": "BKY AU",
+      "Weight": "0.17%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "B07DXJ1",
-      "Market Value": "$555254.56",
+      "Market Value": "$482808.41",
       "Name": "Bannerman Energy Ltd",
-      "Shares Held": "210,937",
+      "Shares Held": "191,771",
       "Ticker": "BMN AU",
-      "Weight": "2.91%"
+      "Weight": "2.60%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "B1XLCQ6",
-      "Market Value": "$622886.10",
+      "Market Value": "$517410.19",
       "Name": "Boss Energy Ltd",
-      "Shares Held": "608,689",
+      "Shares Held": "490,952",
       "Ticker": "BOE AU",
-      "Weight": "3.27%"
+      "Weight": "2.79%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "05605H100",
-      "Market Value": "$384365.88",
+      "Market Value": "$293338.80",
       "Name": "BWX Technologies Inc",
-      "Shares Held": "3,044",
+      "Shares Held": "2,076",
       "Ticker": "BWXT",
-      "Weight": "2.02%"
+      "Weight": "1.58%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHCAD",
-      "Market Value": "$3616.96",
+      "Market Value": "$2858.01",
       "Name": "CANADIAN DOLLAR",
-      "Shares Held": "5,215.48",
+      "Shares Held": "4,105.81",
       "Ticker": "CAD",
       "Weight": "0.02%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "2166160",
-      "Market Value": "$1469020.19",
+      "Market Value": "$993954.81",
       "Name": "Cameco Corp",
-      "Shares Held": "22,997",
+      "Shares Held": "14,692",
       "Ticker": "CCO CN",
-      "Weight": "7.71%"
+      "Weight": "5.36%"
     },
     {
       "Asset Category": "Utilities",
       "Identifier": "21037T109",
-      "Market Value": "$1796021.64",
+      "Market Value": "$1770514.76",
       "Name": "Constellation Energy Corp",
-      "Shares Held": "7,413",
+      "Shares Held": "6,286",
       "Ticker": "CEG",
-      "Weight": "9.42%"
+      "Weight": "9.55%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHCNY",
-      "Market Value": "$0.06",
+      "Market Value": "$95626.10",
       "Name": "CHINESE YUAN",
-      "Shares Held": "0.4",
+      "Shares Held": "641,206.49",
       "Ticker": "CNY",
-      "Weight": "0.00%"
-    },
-    {
-      "Asset Category": "Energy",
-      "Identifier": "B04D4W4",
-      "Market Value": "$93549.59",
-      "Name": "Cauldron Energy Ltd",
-      "Shares Held": "2,642,793",
-      "Ticker": "CXU AU",
-      "Weight": "0.49%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "BYV3KD8",
-      "Market Value": "$50251.74",
-      "Name": "DevEx Resources Ltd",
-      "Shares Held": "578,364",
-      "Ticker": "DEV AU",
-      "Weight": "0.26%"
+      "Weight": "0.52%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "2003223",
-      "Market Value": "$405456.01",
+      "Market Value": "$488375.26",
       "Name": "Denison Mines Corp",
-      "Shares Held": "209,551",
+      "Shares Held": "241,931",
       "Ticker": "DML CN",
-      "Weight": "2.13%"
+      "Weight": "2.63%"
     },
     {
       "Asset Category": "Utilities",
       "Identifier": "26441C204",
-      "Market Value": "$903936.51",
+      "Market Value": "$589593.39",
       "Name": "Duke Energy Corp",
-      "Shares Held": "7,209",
+      "Shares Held": "4,621",
       "Ticker": "DUK",
-      "Weight": "4.74%"
+      "Weight": "3.18%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "6480275",
-      "Market Value": "$271676.77",
+      "Market Value": "$489802.46",
       "Name": "Deep Yellow Ltd",
-      "Shares Held": "559,100",
+      "Shares Held": "1,003,873",
       "Ticker": "DYL AU",
-      "Weight": "1.43%"
+      "Weight": "2.64%"
     },
     {
       "Asset Category": "Utilities",
       "Identifier": "5271782",
-      "Market Value": "$330540.42",
+      "Market Value": "$199244.52",
       "Name": "Endesa SA",
-      "Shares Held": "7,057",
+      "Shares Held": "4,177",
       "Ticker": "ELE SM",
-      "Weight": "1.73%"
+      "Weight": "1.07%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "BN48958",
-      "Market Value": "$190995.55",
+      "Market Value": "$346769.59",
       "Name": "Encore Energy Corp",
-      "Shares Held": "529,627",
+      "Shares Held": "830,282",
       "Ticker": "EU CN",
-      "Weight": "1.00%"
+      "Weight": "1.87%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHEUR",
-      "Market Value": "$5.06",
+      "Market Value": "$-1239.20",
       "Name": "EURO",
-      "Shares Held": "4.7",
+      "Shares Held": "-1,160.73",
       "Ticker": "EUR",
-      "Weight": "0.00%"
+      "Weight": "-0.01%"
     },
     {
       "Asset Category": "Money Market",
       "Identifier": "31846V328",
-      "Market Value": "$51749.26",
+      "Market Value": "$14805.31",
       "Name": "First American Treasury Obligations Fund 01/01/2040",
-      "Shares Held": "51,749.26",
+      "Shares Held": "14,805.31",
       "Ticker": "FXFXX",
-      "Weight": "0.27%"
+      "Weight": "0.08%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHGBP",
-      "Market Value": "$25.41",
+      "Market Value": "$-4113.11",
       "Name": "BRITISH POUNDS",
-      "Shares Held": "19.78",
+      "Shares Held": "-3,225.58",
       "Ticker": "GBP",
-      "Weight": "0.00%"
+      "Weight": "-0.02%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHHKD",
-      "Market Value": "$0.65",
+      "Market Value": "$-76.19",
       "Name": "HONG KONG DOLLAR",
-      "Shares Held": "5.07",
+      "Shares Held": "-596.94",
       "Ticker": "HKD",
       "Weight": "0.00%"
     },
     {
+      "Asset Category": "Utilities",
+      "Identifier": "B288C92",
+      "Market Value": "$339533.07",
+      "Name": "Iberdrola SA",
+      "Shares Held": "13,318",
+      "Ticker": "IBE SM",
+      "Weight": "1.83%"
+    },
+    {
       "Asset Category": "Industrials",
       "Identifier": "881454102",
-      "Market Value": "$47559.00",
+      "Market Value": "$22620.45",
       "Name": "Terrestrial Energy Inc",
-      "Shares Held": "19,100",
+      "Shares Held": "7,937",
       "Ticker": "IMSR",
-      "Weight": "0.25%"
+      "Weight": "0.12%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "BTTRKM6",
-      "Market Value": "$369397.73",
+      "Market Value": "$433914.17",
       "Name": "IsoEnergy Ltd",
-      "Shares Held": "56,605",
+      "Shares Held": "65,137",
       "Ticker": "ISO CN",
-      "Weight": "1.94%"
+      "Weight": "2.34%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHJPY",
-      "Market Value": "$2448.48",
+      "Market Value": "$2416.20",
       "Name": "JAPANESE YEN",
-      "Shares Held": "396,164",
+      "Shares Held": "390,978",
       "Ticker": "JPY",
       "Weight": "0.01%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "BGXQL36",
-      "Market Value": "$887859.70",
+      "Market Value": "$624619.80",
       "Name": "NAC Kazatomprom JSC",
-      "Shares Held": "15,883",
+      "Shares Held": "11,214",
       "Ticker": "KAP LI",
-      "Weight": "4.66%"
-    },
-    {
-      "Asset Category": "Energy",
-      "Identifier": "2507952",
-      "Market Value": "$22693.00",
-      "Name": "Laramide Resources Ltd",
-      "Shares Held": "83,903",
-      "Ticker": "LAM CN",
-      "Weight": "0.12%"
+      "Weight": "3.37%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "15643U104",
-      "Market Value": "$220473.20",
+      "Market Value": "$354445.91",
       "Name": "Centrus Energy Corp",
-      "Shares Held": "3,160",
+      "Shares Held": "4,459",
       "Ticker": "LEU",
-      "Weight": "1.16%"
+      "Weight": "1.91%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "53224K302",
-      "Market Value": "$276438.40",
+      "Market Value": "$474606.48",
       "Name": "Lightbridge Corp",
-      "Shares Held": "86,387",
+      "Shares Held": "137,967",
       "Ticker": "LTBR",
-      "Weight": "1.45%"
+      "Weight": "2.56%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "2817833",
-      "Market Value": "$46228.35",
+      "Market Value": "$42165.77",
       "Name": "Mega Uranium Ltd",
-      "Shares Held": "153,239",
+      "Shares Held": "144,227",
       "Ticker": "MGA CN",
-      "Weight": "0.24%"
+      "Weight": "0.23%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "60471A101",
-      "Market Value": "$525215.60",
+      "Market Value": "$362148.60",
       "Name": "Mirion Technologies Inc",
-      "Shares Held": "28,858",
+      "Shares Held": "17,796",
       "Ticker": "MIR",
-      "Weight": "2.76%"
+      "Weight": "1.95%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "63010H108",
-      "Market Value": "$244425.60",
+      "Market Value": "$421882.56",
       "Name": "NANO Nuclear Energy Inc",
-      "Shares Held": "37,260",
+      "Shares Held": "54,648",
       "Ticker": "NNE",
-      "Weight": "1.28%"
-    },
-    {
-      "Asset Category": "Energy",
-      "Identifier": "269710109",
-      "Market Value": "$96424.00",
-      "Name": "Eagle Nuclear Energy Corp",
-      "Shares Held": "48,212",
-      "Ticker": "NUCL",
-      "Weight": "0.51%"
+      "Weight": "2.28%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "B987K72",
-      "Market Value": "$532810.93",
+      "Market Value": "$518609.27",
       "Name": "NexGen Energy Ltd",
-      "Shares Held": "75,028",
+      "Shares Held": "70,022",
       "Ticker": "NXE CN",
       "Weight": "2.80%"
     },
     {
       "Asset Category": "Utilities",
       "Identifier": "02156V109",
-      "Market Value": "$329744.24",
+      "Market Value": "$520273.92",
       "Name": "Oklo Inc",
-      "Shares Held": "18,088",
+      "Shares Held": "25,404",
       "Ticker": "OKLO",
-      "Weight": "1.73%"
+      "Weight": "2.81%"
     },
     {
       "Asset Category": "Utilities",
       "Identifier": "69331C108",
-      "Market Value": "$542856.58",
+      "Market Value": "$320233.08",
       "Name": "PG&E Corp",
-      "Shares Held": "36,754",
+      "Shares Held": "21,652",
       "Ticker": "PCG",
-      "Weight": "2.85%"
+      "Weight": "1.73%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "6668468",
-      "Market Value": "$407839.18",
+      "Market Value": "$500095.14",
       "Name": "Paladin Energy Ltd",
-      "Shares Held": "85,633",
+      "Shares Held": "107,364",
       "Ticker": "PDN AU",
-      "Weight": "2.14%"
+      "Weight": "2.70%"
     },
     {
       "Asset Category": "Utilities",
       "Identifier": "744573106",
-      "Market Value": "$762082.07",
+      "Market Value": "$443668.28",
       "Name": "Public Service Enterprise Group Inc",
-      "Shares Held": "10,657",
+      "Shares Held": "5,914",
       "Ticker": "PEG",
-      "Weight": "4.00%"
+      "Weight": "2.39%"
+    },
+    {
+      "Asset Category": "Industrials",
+      "Identifier": "714157203",
+      "Market Value": "$381046.50",
+      "Name": "Perma-Fix Environmental Services Inc",
+      "Shares Held": "29,886",
+      "Ticker": "PESI",
+      "Weight": "2.06%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "BNQNDF9",
-      "Market Value": "$82608.59",
+      "Market Value": "$60722.05",
       "Name": "Atha Energy Corp",
-      "Shares Held": "154,698",
+      "Shares Held": "113,290",
       "Ticker": "SASK CN",
-      "Weight": "0.43%"
+      "Weight": "0.33%"
+    },
+    {
+      "Asset Category": "—",
+      "Identifier": "CASHSEK",
+      "Market Value": "$-57.74",
+      "Name": "SWEDISH KRONA",
+      "Shares Held": "-606.83",
+      "Ticker": "SEK",
+      "Weight": "0.00%"
+    },
+    {
+      "Asset Category": "Financials",
+      "Identifier": "BMCB521",
+      "Market Value": "$155979.40",
+      "Name": "Sprott Inc",
+      "Shares Held": "1,600",
+      "Ticker": "SII CN",
+      "Weight": "0.84%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "6111735",
-      "Market Value": "$203840.25",
+      "Market Value": "$274628.25",
       "Name": "Silex Systems Ltd",
-      "Shares Held": "102,498",
+      "Shares Held": "133,591",
       "Ticker": "SLX AU",
-      "Weight": "1.07%"
+      "Weight": "1.48%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "67079K100",
-      "Market Value": "$203360.80",
+      "Market Value": "$385645.26",
       "Name": "NuScale Power Corp",
-      "Shares Held": "74,765",
+      "Shares Held": "134,841",
       "Ticker": "SMR",
-      "Weight": "1.07%"
+      "Weight": "2.08%"
+    },
+    {
+      "Asset Category": "Industrials",
+      "Identifier": "7103269",
+      "Market Value": "$124767.45",
+      "Name": "Studsvik AB",
+      "Shares Held": "6,508",
+      "Ticker": "SVIK SS",
+      "Weight": "0.67%"
     },
     {
       "Asset Category": "Utilities",
       "Identifier": "87422Q109",
-      "Market Value": "$467299.25",
+      "Market Value": "$280025.60",
       "Name": "Talen Energy Corp",
-      "Shares Held": "1,255",
+      "Shares Held": "640",
       "Ticker": "TLN",
-      "Weight": "2.45%"
+      "Weight": "1.51%"
     },
     {
       "Asset Category": "Utilities",
       "Identifier": "69349H107",
-      "Market Value": "$243716.90",
+      "Market Value": "$162180.60",
       "Name": "TXNM Energy Inc",
-      "Shares Held": "4,135",
+      "Shares Held": "2,740",
       "Ticker": "TXNM",
-      "Weight": "1.28%"
+      "Weight": "0.87%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "916896103",
-      "Market Value": "$349161.12",
+      "Market Value": "$472387.84",
       "Name": "Uranium Energy Corp",
-      "Shares Held": "67,536",
+      "Shares Held": "81,728",
       "Ticker": "UEC",
-      "Weight": "1.83%"
+      "Weight": "2.55%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "B0CJW86",
-      "Market Value": "$183913.56",
+      "Market Value": "$403421.77",
       "Name": "Ur-Energy Inc",
-      "Shares Held": "473,561",
+      "Shares Held": "999,234",
       "Ticker": "URE CN",
-      "Weight": "0.96%"
+      "Weight": "2.18%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "91703D100",
-      "Market Value": "$314463.85",
+      "Market Value": "$449469.02",
       "Name": "Uranium Royalty Corp",
-      "Shares Held": "149,035",
+      "Shares Held": "185,731",
       "Ticker": "UROY",
-      "Weight": "1.65%"
+      "Weight": "2.42%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "292671708",
-      "Market Value": "$199254.48",
+      "Market Value": "$403139.40",
       "Name": "Energy Fuels Inc/Canada",
-      "Shares Held": "38,392",
+      "Shares Held": "61,548",
       "Ticker": "UUUU",
-      "Weight": "1.05%"
-    },
-    {
-      "Asset Category": "Energy",
-      "Identifier": "BR1FDY7",
-      "Market Value": "$14214.50",
-      "Name": "Verdera Energy Corp",
-      "Shares Held": "95,333",
-      "Ticker": "V CN",
-      "Weight": "0.07%"
+      "Weight": "2.17%"
     },
     {
       "Asset Category": "Energy",
       "Identifier": "BF50RG4",
-      "Market Value": "$592431.40",
+      "Market Value": "$483949.21",
       "Name": "Yellow Cake PLC",
-      "Shares Held": "89,120",
+      "Shares Held": "71,205",
       "Ticker": "YCA LN",
-      "Weight": "3.11%"
+      "Weight": "2.61%"
     },
     {
       "Asset Category": "Money Market",
       "Identifier": "Cash&Other",
-      "Market Value": "$13899.93",
+      "Market Value": "$-94482.66",
       "Name": "Cash & Other",
-      "Shares Held": "13,899.93",
+      "Shares Held": "-94,482.66",
       "Ticker": "Cash&Other",
-      "Weight": "0.07%"
+      "Weight": "-0.51%"
     }
   ],
   "ticker": "URAN",
-  "totalRows": 57
+  "totalRows": 56
 }

@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 16, 2026",
+  "asOfDate": "Dec 24, 2026",
   "aum": {
-    "asOfDate": "Dec 16, 2026",
-    "display": "$7.37M",
-    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
-    "value": 7371504
+    "asOfDate": "Dec 24, 2026",
+    "display": "$7.98M",
+    "source": "official Themes ETFs daily holdings CSV",
+    "value": 7984680
   },
-  "aumValue": 7371504,
+  "aumValue": 7984680,
   "category": "Commodities",
   "closePrice": "$52.64",
   "closePriceValue": 52.64,
@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/agmi",
-  "generatedAt": "2026-12-24T19:29:36Z",
+  "generatedAt": "2026-12-24T21:58:16Z",
   "history": {
     "asOf": "2026-12-24",
     "asOfDate": "Dec 24, 2026",
@@ -49,8 +49,8 @@
     "totalRows": 664
   },
   "holdings": {
-    "asOf": "2026-12-16",
-    "asOfDate": "Dec 16, 2026",
+    "asOf": "2026-12-24",
+    "asOfDate": "Dec 24, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -83,7 +83,7 @@
   },
   "name": "Silver Miners ETF",
   "nav": {
-    "asOfDate": "Dec 16, 2026",
+    "asOfDate": "Dec 24, 2026",
     "display": "$52.43",
     "kind": "official Themes ETFs catalog NAV",
     "value": 52.43
@@ -114,9 +114,9 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 16, 2026",
-    "display": "140,000",
-    "value": 140000
+    "asOfDate": "Dec 24, 2026",
+    "display": "150,000",
+    "value": 150000
   },
   "source": {
     "catalog": "https://themesetfs.com/etfs",
@@ -125,19 +125,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/AGMI",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-AGMI.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
+    "holdingsSource": "official Themes ETFs daily holdings CSV",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Silver-Miners-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
-    "retained": {
-      "holdings": true,
-      "reason": "official holdings unavailable: HTTP 403; proxy: HTTP 422"
-    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "AGMI",
-  "totalNetAssets": 7371504
+  "totalNetAssets": 7984680
 }
