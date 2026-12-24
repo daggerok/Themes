@@ -8,8 +8,8 @@
   },
   "aumValue": 8690352,
   "category": "Commodities",
-  "closePrice": "$33.64",
-  "closePriceValue": 33.64,
+  "closePrice": "$33.34",
+  "closePriceValue": 33.34,
   "dataFile": "./funds/COPA/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,7 +32,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/copa",
-  "generatedAt": "2026-12-23T21:55:18Z",
+  "generatedAt": "2026-12-24T10:06:44Z",
   "history": {
     "asOf": "2026-12-23",
     "asOfDate": "Dec 23, 2026",
@@ -42,7 +42,7 @@
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/COPA",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 564
+    "totalRows": 565
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -57,7 +57,7 @@
   },
   "metrics": {
     "ytd": -22.01,
-    "tr1y": -21.15,
+    "tr1y": -21.21,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -80,19 +80,19 @@
   "name": "Copper Miners ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$33.69",
+    "display": "$33.29",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 33.69
+    "value": 33.29
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 33.69,
+  "navValue": 33.29,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 23, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -21.15,
+      "yr1": -21.21,
       "yr10": null,
       "yr3": null,
       "yr5": null,

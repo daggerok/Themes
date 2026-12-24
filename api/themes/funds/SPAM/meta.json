@@ -8,8 +8,8 @@
   },
   "aumValue": 9180738,
   "category": "Thematic",
-  "closePrice": "$55.01",
-  "closePriceValue": 55.01,
+  "closePrice": "$54.72",
+  "closePriceValue": 54.72,
   "dataFile": "./funds/SPAM/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-23T21:55:27Z",
+  "generatedAt": "2026-12-24T10:06:54Z",
   "history": {
     "asOf": "2026-12-23",
     "asOfDate": "Dec 23, 2026",
@@ -46,7 +46,7 @@
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPAM",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 762
+    "totalRows": 763
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -61,7 +61,7 @@
   },
   "metrics": {
     "ytd": 81.8,
-    "tr1y": 77.23,
+    "tr1y": 77.45,
     "tr3y": 110.18,
     "tr5y": null,
     "tr10y": null,
@@ -69,12 +69,12 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 1.42,
-    "dividendYieldText": "1.42%",
-    "distributionYield": 1.42,
-    "distributionYieldText": "1.42%",
-    "yield12M": 1.42,
-    "yield12MText": "1.42%",
+    "dividendYield": 1.43,
+    "dividendYieldText": "1.43%",
+    "distributionYield": 1.43,
+    "distributionYieldText": "1.43%",
+    "yield12M": 1.43,
+    "yield12MText": "1.43%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
@@ -84,19 +84,19 @@
   "name": "Cybersecurity ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$54.97",
+    "display": "$54.66",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 54.97
+    "value": 54.66
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 54.97,
+  "navValue": 54.66,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 23, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 77.23,
+      "yr1": 77.45,
       "yr10": null,
       "yr3": 110.18,
       "yr5": null,

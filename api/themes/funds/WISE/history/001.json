@@ -12,7 +12,13 @@
       "Adj Close": "25.92",
       "Close": "25.92",
       "Date": "2026-12-23",
-      "Volume": "3304"
+      "Volume": "3300"
+    },
+    {
+      "Adj Close": "25.81",
+      "Close": "25.81",
+      "Date": "2026-12-22",
+      "Volume": "4600"
     },
     {
       "Adj Close": "26.70",
@@ -4582,5 +4588,5 @@
     }
   ],
   "ticker": "WISE",
-  "totalRows": 762
+  "totalRows": 763
 }

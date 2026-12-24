@@ -12,7 +12,13 @@
       "Adj Close": "53.50",
       "Close": "53.50",
       "Date": "2026-12-23",
-      "Volume": "2337"
+      "Volume": "2400"
+    },
+    {
+      "Adj Close": "52.64",
+      "Close": "52.64",
+      "Date": "2026-12-22",
+      "Volume": "2400"
     },
     {
       "Adj Close": "53.02",
@@ -3982,5 +3988,5 @@
     }
   ],
   "ticker": "AGMI",
-  "totalRows": 662
+  "totalRows": 663
 }

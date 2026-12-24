@@ -12,7 +12,13 @@
       "Adj Close": "54.75",
       "Close": "54.75",
       "Date": "2026-12-23",
-      "Volume": "9684"
+      "Volume": "9700"
+    },
+    {
+      "Adj Close": "54.43",
+      "Close": "54.43",
+      "Date": "2026-12-22",
+      "Volume": "15400"
     },
     {
       "Adj Close": "54.13",
@@ -4552,5 +4558,5 @@
     }
   ],
   "ticker": "GSIB",
-  "totalRows": 757
+  "totalRows": 758
 }

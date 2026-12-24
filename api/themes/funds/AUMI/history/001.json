@@ -12,7 +12,13 @@
       "Adj Close": "81.29",
       "Close": "81.29",
       "Date": "2026-12-23",
-      "Volume": "1875"
+      "Volume": "1900"
+    },
+    {
+      "Adj Close": "80.03",
+      "Close": "80.03",
+      "Date": "2026-12-22",
+      "Volume": "800"
     },
     {
       "Adj Close": "80.28",
@@ -4564,5 +4570,5 @@
     }
   ],
   "ticker": "AUMI",
-  "totalRows": 759
+  "totalRows": 760
 }

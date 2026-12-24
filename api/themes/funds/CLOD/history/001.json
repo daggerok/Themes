@@ -12,7 +12,13 @@
       "Adj Close": "32.68",
       "Close": "32.68",
       "Date": "2026-12-23",
-      "Volume": "143"
+      "Volume": "100"
+    },
+    {
+      "Adj Close": "32.56",
+      "Close": "32.56",
+      "Date": "2026-12-22",
+      "Volume": "500"
     },
     {
       "Adj Close": "32.96",
@@ -4552,5 +4558,5 @@
     }
   ],
   "ticker": "CLOD",
-  "totalRows": 757
+  "totalRows": 758
 }

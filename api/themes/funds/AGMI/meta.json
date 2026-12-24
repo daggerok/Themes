@@ -8,8 +8,8 @@
   },
   "aumValue": 7371504,
   "category": "Commodities",
-  "closePrice": "$53.02",
-  "closePriceValue": 53.02,
+  "closePrice": "$52.64",
+  "closePriceValue": 52.64,
   "dataFile": "./funds/AGMI/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/agmi",
-  "generatedAt": "2026-12-23T21:55:28Z",
+  "generatedAt": "2026-12-24T10:06:32Z",
   "history": {
     "asOf": "2026-12-23",
     "asOfDate": "Dec 23, 2026",
@@ -46,7 +46,7 @@
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/AGMI",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 662
+    "totalRows": 663
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -61,7 +61,7 @@
   },
   "metrics": {
     "ytd": -15.01,
-    "tr1y": -17.35,
+    "tr1y": -16.74,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -69,12 +69,12 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 2.76,
-    "dividendYieldText": "2.76%",
-    "distributionYield": 2.76,
-    "distributionYieldText": "2.76%",
-    "yield12M": 2.76,
-    "yield12MText": "2.76%",
+    "dividendYield": 2.78,
+    "dividendYieldText": "2.78%",
+    "distributionYield": 2.78,
+    "distributionYieldText": "2.78%",
+    "yield12M": 2.78,
+    "yield12MText": "2.78%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
@@ -84,19 +84,19 @@
   "name": "Silver Miners ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$52.87",
+    "display": "$52.43",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 52.87
+    "value": 52.43
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 52.87,
+  "navValue": 52.43,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 23, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -17.35,
+      "yr1": -16.74,
       "yr10": null,
       "yr3": null,
       "yr5": null,

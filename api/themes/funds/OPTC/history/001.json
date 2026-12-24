@@ -12,7 +12,13 @@
       "Adj Close": "24.82",
       "Close": "24.82",
       "Date": "2026-12-23",
-      "Volume": "240"
+      "Volume": "200"
+    },
+    {
+      "Adj Close": "24.30",
+      "Close": "24.30",
+      "Date": "2026-12-22",
+      "Volume": "100"
     },
     {
       "Adj Close": "26.00",
@@ -100,5 +106,5 @@
     }
   ],
   "ticker": "OPTC",
-  "totalRows": 15
+  "totalRows": 16
 }

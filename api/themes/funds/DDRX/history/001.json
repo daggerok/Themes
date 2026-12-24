@@ -12,7 +12,13 @@
       "Adj Close": "24.83",
       "Close": "24.83",
       "Date": "2026-12-23",
-      "Volume": "1945"
+      "Volume": "1900"
+    },
+    {
+      "Adj Close": "24.41",
+      "Close": "24.41",
+      "Date": "2026-12-22",
+      "Volume": "100"
     },
     {
       "Adj Close": "25.37",
@@ -100,5 +106,5 @@
     }
   ],
   "ticker": "DDRX",
-  "totalRows": 15
+  "totalRows": 16
 }

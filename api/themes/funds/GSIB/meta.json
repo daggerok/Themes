@@ -8,8 +8,8 @@
   },
   "aumValue": 27056350,
   "category": "Thematic",
-  "closePrice": "$54.13",
-  "closePriceValue": 54.13,
+  "closePrice": "$54.43",
+  "closePriceValue": 54.43,
   "dataFile": "./funds/GSIB/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/gsib",
-  "generatedAt": "2026-12-23T21:55:24Z",
+  "generatedAt": "2026-12-24T10:06:46Z",
   "history": {
     "asOf": "2026-12-23",
     "asOfDate": "Dec 23, 2026",
@@ -46,7 +46,7 @@
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/GSIB",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 757
+    "totalRows": 758
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -61,7 +61,7 @@
   },
   "metrics": {
     "ytd": 8.93,
-    "tr1y": 8.48,
+    "tr1y": 7.5,
     "tr3y": 136.09,
     "tr5y": null,
     "tr10y": null,
@@ -69,12 +69,12 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 4.51,
-    "dividendYieldText": "4.51%",
-    "distributionYield": 4.51,
-    "distributionYieldText": "4.51%",
-    "yield12M": 4.51,
-    "yield12MText": "4.51%",
+    "dividendYield": 4.49,
+    "dividendYieldText": "4.49%",
+    "distributionYield": 4.49,
+    "distributionYieldText": "4.49%",
+    "yield12M": 4.49,
+    "yield12MText": "4.49%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
@@ -84,19 +84,19 @@
   "name": "Global Systemically Important Banks ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$54.07",
+    "display": "$54.39",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 54.07
+    "value": 54.39
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 54.07,
+  "navValue": 54.39,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 23, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 8.48,
+      "yr1": 7.5,
       "yr10": null,
       "yr3": 136.09,
       "yr5": null,

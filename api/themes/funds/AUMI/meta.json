@@ -8,8 +8,8 @@
   },
   "aumValue": 19799160,
   "category": "Commodities",
-  "closePrice": "$80.28",
-  "closePriceValue": 80.28,
+  "closePrice": "$80.03",
+  "closePriceValue": 80.03,
   "dataFile": "./funds/AUMI/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/aumi",
-  "generatedAt": "2026-12-23T21:55:13Z",
+  "generatedAt": "2026-12-24T10:06:34Z",
   "history": {
     "asOf": "2026-12-23",
     "asOfDate": "Dec 23, 2026",
@@ -46,7 +46,7 @@
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/AUMI",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 759
+    "totalRows": 760
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -61,7 +61,7 @@
   },
   "metrics": {
     "ytd": -9.73,
-    "tr1y": -13.91,
+    "tr1y": -13.25,
     "tr3y": 201.19,
     "tr5y": null,
     "tr10y": null,
@@ -69,12 +69,12 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 2.1,
-    "dividendYieldText": "2.10%",
-    "distributionYield": 2.1,
-    "distributionYieldText": "2.10%",
-    "yield12M": 2.1,
-    "yield12MText": "2.10%",
+    "dividendYield": 2.11,
+    "dividendYieldText": "2.11%",
+    "distributionYield": 2.11,
+    "distributionYieldText": "2.11%",
+    "yield12M": 2.11,
+    "yield12MText": "2.11%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
@@ -84,19 +84,19 @@
   "name": "Gold Miners ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$80.62",
+    "display": "$80.06",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 80.62
+    "value": 80.06
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 80.62,
+  "navValue": 80.06,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 23, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -13.91,
+      "yr1": -13.25,
       "yr10": null,
       "yr3": 201.19,
       "yr5": null,

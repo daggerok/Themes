@@ -8,8 +8,8 @@
   },
   "aumValue": 62505960,
   "category": "Thematic",
-  "closePrice": "$38.74",
-  "closePriceValue": 38.74,
+  "closePrice": "$37.90",
+  "closePriceValue": 37.9,
   "dataFile": "./funds/BOTT/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/bott",
-  "generatedAt": "2026-12-23T21:55:15Z",
+  "generatedAt": "2026-12-24T10:06:39Z",
   "history": {
     "asOf": "2026-12-23",
     "asOfDate": "Dec 23, 2026",
@@ -42,7 +42,7 @@
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/BOTT",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 671
+    "totalRows": 672
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -57,7 +57,7 @@
   },
   "metrics": {
     "ytd": -12.61,
-    "tr1y": -9.16,
+    "tr1y": -10.6,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -80,19 +80,19 @@
   "name": "Humanoid Robotics ETF",
   "nav": {
     "asOfDate": "Dec 16, 2026",
-    "display": "$38.65",
+    "display": "$37.79",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 38.65
+    "value": 37.79
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 38.65,
+  "navValue": 37.79,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 23, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -9.16,
+      "yr1": -10.6,
       "yr10": null,
       "yr3": null,
       "yr5": null,

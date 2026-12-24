@@ -12,7 +12,13 @@
       "Adj Close": "37.28",
       "Close": "37.28",
       "Date": "2026-12-23",
-      "Volume": "4107"
+      "Volume": "4200"
+    },
+    {
+      "Adj Close": "37.90",
+      "Close": "37.90",
+      "Date": "2026-12-22",
+      "Volume": "19700"
     },
     {
       "Adj Close": "38.74",
@@ -4036,5 +4042,5 @@
     }
   ],
   "ticker": "BOTT",
-  "totalRows": 671
+  "totalRows": 672
 }

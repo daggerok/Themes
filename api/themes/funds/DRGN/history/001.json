@@ -12,7 +12,13 @@
       "Adj Close": "25.27",
       "Close": "25.27",
       "Date": "2026-12-23",
-      "Volume": "1254"
+      "Volume": "1300"
+    },
+    {
+      "Adj Close": "25.64",
+      "Close": "25.64",
+      "Date": "2026-12-22",
+      "Volume": "5500"
     },
     {
       "Adj Close": "26.43",
@@ -2194,5 +2200,5 @@
     }
   ],
   "ticker": "DRGN",
-  "totalRows": 364
+  "totalRows": 365
 }
