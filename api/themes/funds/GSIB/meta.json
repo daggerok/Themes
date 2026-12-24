@@ -36,17 +36,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/gsib",
-  "generatedAt": "2026-12-24T10:06:46Z",
+  "generatedAt": "2026-12-24T19:29:48Z",
   "history": {
-    "asOf": "2026-12-23",
-    "asOfDate": "Dec 23, 2026",
+    "asOf": "2026-12-24",
+    "asOfDate": "Dec 24, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/GSIB",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 758
+    "totalRows": 759
   },
   "holdings": {
     "asOf": "2026-12-16",
@@ -60,12 +60,12 @@
     "totalRows": 32
   },
   "metrics": {
-    "ytd": 8.93,
-    "tr1y": 7.5,
-    "tr3y": 136.09,
+    "ytd": 9.89,
+    "tr1y": 8.44,
+    "tr3y": 138.16,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 33.16,
+    "cagr3y": 33.54,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -79,7 +79,7 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-23"
+    "performanceAsOf": "2026-12-24"
   },
   "name": "Global Systemically Important Banks ETF",
   "nav": {
@@ -93,14 +93,14 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 23, 2026",
+      "asOfDate": "Dec 24, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 7.5,
+      "yr1": 8.44,
       "yr10": null,
-      "yr3": 136.09,
+      "yr3": 138.16,
       "yr5": null,
-      "ytd": 8.93
+      "ytd": 9.89
     },
     "quarterEnd": {
       "asOfDate": null,

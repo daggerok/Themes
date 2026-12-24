@@ -9,6 +9,12 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "53.57",
+      "Close": "53.57",
+      "Date": "2026-12-24",
+      "Volume": "1205"
+    },
+    {
       "Adj Close": "53.50",
       "Close": "53.50",
       "Date": "2026-12-23",
@@ -3988,5 +3994,5 @@
     }
   ],
   "ticker": "AGMI",
-  "totalRows": 663
+  "totalRows": 664
 }

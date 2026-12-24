@@ -9,6 +9,12 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "24.44",
+      "Close": "24.44",
+      "Date": "2026-12-24",
+      "Volume": "221"
+    },
+    {
       "Adj Close": "24.83",
       "Close": "24.83",
       "Date": "2026-12-23",
@@ -106,5 +112,5 @@
     }
   ],
   "ticker": "DDRX",
-  "totalRows": 16
+  "totalRows": 17
 }
