@@ -14,7 +14,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "BSMW270",
-      "Market Value": "$45043.42",
+      "Market Value": "$45162.79",
       "Name": "Cirrus Aircraft Ltd",
       "Shares Held": "9,205",
       "Ticker": "2507 HK",
@@ -23,7 +23,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "03815J107",
-      "Market Value": "$17758.45",
+      "Market Value": "$17594.21",
       "Name": "Applied Aerospace & Defense Inc",
       "Shares Held": "2,053",
       "Ticker": "AADX",
@@ -32,7 +32,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "03945R102",
-      "Market Value": "$70551.47",
+      "Market Value": "$71996.21",
       "Name": "Archer Aviation Inc",
       "Shares Held": "24,079",
       "Ticker": "ACHR",
@@ -41,7 +41,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "000361105",
-      "Market Value": "$167822.55",
+      "Market Value": "$167657.00",
       "Name": "AAR Corp",
       "Shares Held": "1,505",
       "Ticker": "AIR",
@@ -50,16 +50,16 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "4012250",
-      "Market Value": "$5127152.12",
+      "Market Value": "$5139077.57",
       "Name": "AIRBUS GROUP SE",
       "Shares Held": "22,831",
       "Ticker": "AIR FP",
-      "Weight": "6.35%"
+      "Weight": "6.32%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "009422106",
-      "Market Value": "$20986.86",
+      "Market Value": "$22206.28",
       "Name": "AIRO Group Holdings Inc",
       "Shares Held": "6,418",
       "Ticker": "AIRO",
@@ -68,7 +68,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "BSD3PY0",
-      "Market Value": "$20829.82",
+      "Market Value": "$21669.22",
       "Name": "Altinay Savunma Teknolojileri AS",
       "Shares Held": "100,224.998",
       "Ticker": "ALTNY TI",
@@ -77,7 +77,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "BMT9L19",
-      "Market Value": "$276265.96",
+      "Market Value": "$276808.02",
       "Name": "Dassault Aviation SA",
       "Shares Held": "696",
       "Ticker": "AM FP",
@@ -86,7 +86,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "023939101",
-      "Market Value": "$137445.35",
+      "Market Value": "$137887.83",
       "Name": "Amentum Holdings Inc",
       "Shares Held": "5,531",
       "Ticker": "AMTM",
@@ -95,7 +95,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "04339D105",
-      "Market Value": "$153376.74",
+      "Market Value": "$153974.70",
       "Name": "Arxis Inc",
       "Shares Held": "2,718",
       "Ticker": "ARXS",
@@ -104,7 +104,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "B03MP41",
-      "Market Value": "$320165.58",
+      "Market Value": "$324898.61",
       "Name": "Aselsan Elektronik Sanayi Ve Ticaret AS",
       "Shares Held": "45,915",
       "Ticker": "ASELS TI",
@@ -113,7 +113,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "046433108",
-      "Market Value": "$86570.80",
+      "Market Value": "$86953.60",
       "Name": "Astronics Corp",
       "Shares Held": "1,160",
       "Ticker": "ATRO",
@@ -122,7 +122,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "008073108",
-      "Market Value": "$218714.77",
+      "Market Value": "$215405.49",
       "Name": "AeroVironment Inc",
       "Shares Held": "1,591",
       "Ticker": "AVAV",
@@ -131,7 +131,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "00835T107",
-      "Market Value": "$48009.00",
+      "Market Value": "$47516.60",
       "Name": "Aevex Corp",
       "Shares Held": "2,462",
       "Ticker": "AVEX",
@@ -140,7 +140,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "BYWZZF0",
-      "Market Value": "$58985.44",
+      "Market Value": "$59164.82",
       "Name": "Avio SpA",
       "Shares Held": "1,304",
       "Ticker": "AVIO IM",
@@ -149,7 +149,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "0066701",
-      "Market Value": "$41525.34",
+      "Market Value": "$41692.81",
       "Name": "Avon Technologies PLC",
       "Shares Held": "1,300",
       "Ticker": "AVON LN",
@@ -158,25 +158,25 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "05464C101",
-      "Market Value": "$1326900.90",
+      "Market Value": "$1378858.90",
       "Name": "Axon Enterprise Inc",
       "Shares Held": "3,130",
       "Ticker": "AXON",
-      "Weight": "1.64%"
+      "Weight": "1.70%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "097023105",
-      "Market Value": "$4769612.10",
+      "Market Value": "$4800089.80",
       "Name": "Boeing Co/The",
       "Shares Held": "29,590",
       "Ticker": "BA",
-      "Weight": "5.90%"
+      "Weight": "5.91%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "0263494",
-      "Market Value": "$3343143.58",
+      "Market Value": "$3362845.10",
       "Name": "BAE Systems PLC",
       "Shares Held": "121,434",
       "Ticker": "BA/ LN",
@@ -185,7 +185,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "BN33PL2",
-      "Market Value": "$838948.36",
+      "Market Value": "$843508.55",
       "Name": "Bombardier Inc",
       "Shares Held": "3,467",
       "Ticker": "BBD/B CN",
@@ -194,7 +194,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "086921103",
-      "Market Value": "$77409.32",
+      "Market Value": "$78147.02",
       "Name": "Beta Technologies Inc",
       "Shares Held": "4,918",
       "Ticker": "BETA",
@@ -203,7 +203,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "B3FLWH9",
-      "Market Value": "$80988.94",
+      "Market Value": "$81227.61",
       "Name": "Bodycote PLC",
       "Shares Held": "6,870",
       "Ticker": "BOY LN",
@@ -212,7 +212,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "05605H100",
-      "Market Value": "$527049.00",
+      "Market Value": "$526116.50",
       "Name": "BWX Technologies Inc",
       "Shares Held": "3,730",
       "Ticker": "BWXT",
@@ -221,7 +221,7 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHCAD",
-      "Market Value": "$19.09",
+      "Market Value": "$19.12",
       "Name": "CANADIAN DOLLAR",
       "Shares Held": "27.43",
       "Ticker": "CAD",
@@ -230,7 +230,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "12763L105",
-      "Market Value": "$34590.02",
+      "Market Value": "$34536.87",
       "Name": "Cadre Holdings Inc",
       "Shares Held": "1,063",
       "Ticker": "CDRE",
@@ -239,7 +239,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "B45C9X4",
-      "Market Value": "$82309.68",
+      "Market Value": "$82641.63",
       "Name": "Chemring Group PLC",
       "Shares Held": "10,530",
       "Ticker": "CHG LN",
@@ -248,7 +248,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "B0YD2B9",
-      "Market Value": "$46716.13",
+      "Market Value": "$46984.98",
       "Name": "Cohort PLC",
       "Shares Held": "3,142",
       "Ticker": "CHRT LN",
@@ -257,7 +257,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "BMYGDM0",
-      "Market Value": "$32355.17",
+      "Market Value": "$32451.02",
       "Name": "Colt CZ Group SE",
       "Shares Held": "927",
       "Ticker": "COLT CP",
@@ -266,7 +266,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "224408104",
-      "Market Value": "$462054.04",
+      "Market Value": "$464648.84",
       "Name": "Crane Co",
       "Shares Held": "1,996",
       "Ticker": "CR",
@@ -275,7 +275,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "BLC88P9",
-      "Market Value": "$53595.03",
+      "Market Value": "$53753.80",
       "Name": "CSG NV",
       "Shares Held": "5,923",
       "Ticker": "CSG CP",
@@ -284,7 +284,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "231561101",
-      "Market Value": "$757875.30",
+      "Market Value": "$762763.95",
       "Name": "Curtiss-Wright Corp",
       "Shares Held": "1,495",
       "Ticker": "CW",
@@ -293,7 +293,7 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHCZK",
-      "Market Value": "$92.79",
+      "Market Value": "$93.06",
       "Name": "CZECH KORUNA",
       "Shares Held": "2,126.69",
       "Ticker": "CZK",
@@ -302,7 +302,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "264147109",
-      "Market Value": "$90051.48",
+      "Market Value": "$90176.85",
       "Name": "Ducommun Inc",
       "Shares Held": "597",
       "Ticker": "DCO",
@@ -311,16 +311,16 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "52661A108",
-      "Market Value": "$117011.52",
+      "Market Value": "$118233.00",
       "Name": "Leonardo DRS Inc",
       "Shares Held": "3,132",
       "Ticker": "DRS",
-      "Weight": "0.14%"
+      "Weight": "0.15%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHEUR",
-      "Market Value": "$5399.93",
+      "Market Value": "$5416.36",
       "Name": "EURO",
       "Shares Held": "5,058.01",
       "Ticker": "EUR",
@@ -329,7 +329,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "B06BGH5",
-      "Market Value": "$43411.84",
+      "Market Value": "$43711.98",
       "Name": "Exail Technologies SA",
       "Shares Held": "314",
       "Ticker": "EXA FP",
@@ -338,7 +338,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "5489916",
-      "Market Value": "$53137.04",
+      "Market Value": "$53599.76",
       "Name": "LISI SA",
       "Shares Held": "703",
       "Ticker": "FII FP",
@@ -347,7 +347,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "31816X106",
-      "Market Value": "$56530.98",
+      "Market Value": "$55177.11",
       "Name": "Firefly Aerospace Inc",
       "Shares Held": "2,763",
       "Ticker": "FLY",
@@ -356,11 +356,11 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "G3730V105",
-      "Market Value": "$830577.21",
+      "Market Value": "$832657.71",
       "Name": "FTAI Aviation Ltd",
       "Shares Held": "4,161",
       "Ticker": "FTAI",
-      "Weight": "1.03%"
+      "Weight": "1.02%"
     },
     {
       "Asset Category": "Money Market",
@@ -374,7 +374,7 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHGBP",
-      "Market Value": "$29232.26",
+      "Market Value": "$29350.15",
       "Name": "BRITISH POUNDS",
       "Shares Held": "22,924.52",
       "Ticker": "GBP",
@@ -383,7 +383,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "369550108",
-      "Market Value": "$3489122.34",
+      "Market Value": "$3508906.64",
       "Name": "General Dynamics Corp",
       "Shares Held": "9,202",
       "Ticker": "GD",
@@ -392,16 +392,16 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "369604301",
-      "Market Value": "$6985737.33",
+      "Market Value": "$7055973.35",
       "Name": "GE AEROSPACE",
       "Shares Held": "19,619",
       "Ticker": "GE",
-      "Weight": "8.65%"
+      "Weight": "8.68%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "BN0SDX8",
-      "Market Value": "$251828.16",
+      "Market Value": "$252594.02",
       "Name": "Hensoldt AG",
       "Shares Held": "2,452",
       "Ticker": "HAG GR",
@@ -410,7 +410,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "422806109",
-      "Market Value": "$580862.49",
+      "Market Value": "$583830.78",
       "Name": "HEICO Corp",
       "Shares Held": "1,677",
       "Ticker": "HEI",
@@ -419,7 +419,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "446413106",
-      "Market Value": "$505458.90",
+      "Market Value": "$513232.74",
       "Name": "Huntington Ingalls Industries Inc",
       "Shares Held": "1,593",
       "Ticker": "HII",
@@ -428,7 +428,7 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHHKD",
-      "Market Value": "$25.40",
+      "Market Value": "$25.39",
       "Name": "HONG KONG DOLLAR",
       "Shares Held": "199.03",
       "Ticker": "HKD",
@@ -437,7 +437,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "4162791",
-      "Market Value": "$1068787.63",
+      "Market Value": "$1071659.49",
       "Name": "Thales SA",
       "Shares Held": "3,535",
       "Ticker": "HO FP",
@@ -446,7 +446,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "43849R105",
-      "Market Value": "$2216725.68",
+      "Market Value": "$2225808.00",
       "Name": "Honeywell Aerospace Inc",
       "Shares Held": "12,792",
       "Ticker": "HONA",
@@ -455,16 +455,16 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "443201108",
-      "Market Value": "$3725787.67",
+      "Market Value": "$3759342.48",
       "Name": "Howmet Aerospace Inc",
       "Shares Held": "15,047",
       "Ticker": "HWM",
-      "Weight": "4.61%"
+      "Weight": "4.63%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "428291108",
-      "Market Value": "$250277.73",
+      "Market Value": "$251012.85",
       "Name": "Hexcel Corp",
       "Shares Held": "3,063",
       "Ticker": "HXL",
@@ -473,7 +473,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "45769N105",
-      "Market Value": "$59408.31",
+      "Market Value": "$57686.33",
       "Name": "Innovative Solutions and Support Inc",
       "Shares Held": "2,327",
       "Ticker": "IA",
@@ -482,7 +482,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "G65163100",
-      "Market Value": "$83759.56",
+      "Market Value": "$83296.80",
       "Name": "Joby Aviation Inc",
       "Shares Held": "23,138",
       "Ticker": "JOBY",
@@ -491,7 +491,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "BSTRB82",
-      "Market Value": "$690357.56",
+      "Market Value": "$691382.39",
       "Name": "Kongsberg Gruppen ASA",
       "Shares Held": "16,962",
       "Ticker": "KOG NO",
@@ -500,7 +500,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "485924104",
-      "Market Value": "$194831.39",
+      "Market Value": "$193103.17",
       "Name": "Karman Holdings Inc",
       "Shares Held": "5,083",
       "Ticker": "KRMN",
@@ -509,7 +509,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "50077B207",
-      "Market Value": "$243368.10",
+      "Market Value": "$241250.30",
       "Name": "Kratos Defense & Security Solutions Inc",
       "Shares Held": "7,179",
       "Ticker": "KTOS",
@@ -518,7 +518,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "B0DJNG0",
-      "Market Value": "$1059625.76",
+      "Market Value": "$1062848.30",
       "Name": "LEONARDO-FINMECCANICA SPA",
       "Shares Held": "16,194",
       "Ticker": "LDO IM",
@@ -527,16 +527,16 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "502431109",
-      "Market Value": "$2071521.09",
+      "Market Value": "$2074087.75",
       "Name": "L3Harris Technologies Inc",
       "Shares Held": "7,549",
       "Ticker": "LHX",
-      "Weight": "2.56%"
+      "Weight": "2.55%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "539830109",
-      "Market Value": "$4212981.84",
+      "Market Value": "$4241699.31",
       "Name": "Lockheed Martin Corp",
       "Shares Held": "6,789",
       "Ticker": "LMT",
@@ -545,7 +545,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "53947R105",
-      "Market Value": "$132685.70",
+      "Market Value": "$131764.50",
       "Name": "Loar Holdings Inc",
       "Shares Held": "1,645",
       "Ticker": "LOAR",
@@ -554,16 +554,16 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "46125A100",
-      "Market Value": "$52915.74",
+      "Market Value": "$52758.72",
       "Name": "Intuitive Machines Inc",
       "Shares Held": "5,234",
       "Ticker": "LUNR",
-      "Weight": "0.07%"
+      "Weight": "0.06%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "60471A101",
-      "Market Value": "$189397.45",
+      "Market Value": "$187722.19",
       "Name": "Mirion Technologies Inc",
       "Shares Held": "9,307",
       "Ticker": "MIR",
@@ -572,7 +572,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "615394202",
-      "Market Value": "$390689.81",
+      "Market Value": "$389012.54",
       "Name": "Moog Inc",
       "Shares Held": "1,141",
       "Ticker": "MOG/A",
@@ -581,7 +581,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "589378108",
-      "Market Value": "$189321.34",
+      "Market Value": "$188004.96",
       "Name": "Mercury Systems Inc",
       "Shares Held": "2,158",
       "Ticker": "MRCY",
@@ -590,16 +590,16 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "BNGDN82",
-      "Market Value": "$439677.51",
+      "Market Value": "$443633.55",
       "Name": "Melrose Industries PLC",
       "Shares Held": "50,146",
       "Ticker": "MRO LN",
-      "Weight": "0.54%"
+      "Weight": "0.55%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "B09DHL9",
-      "Market Value": "$770856.00",
+      "Market Value": "$773200.33",
       "Name": "MTU Aero Engines AG",
       "Shares Held": "2,194",
       "Ticker": "MTX GR",
@@ -608,7 +608,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "666807102",
-      "Market Value": "$3342629.97",
+      "Market Value": "$3363600.48",
       "Name": "Northrop Grumman Corp",
       "Shares Held": "5,777",
       "Ticker": "NOC",
@@ -626,7 +626,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "637215104",
-      "Market Value": "$41082.60",
+      "Market Value": "$41269.80",
       "Name": "National Presto Industries Inc",
       "Shares Held": "260",
       "Ticker": "NPK",
@@ -635,16 +635,16 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "671044105",
-      "Market Value": "$117240.05",
+      "Market Value": "$117640.10",
       "Name": "OSI Systems Inc",
       "Shares Held": "635",
       "Ticker": "OSIS",
-      "Weight": "0.15%"
+      "Weight": "0.14%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "70014A104",
-      "Market Value": "$34245.96",
+      "Market Value": "$34273.60",
       "Name": "Park Aerospace Corp",
       "Shares Held": "1,382",
       "Ticker": "PKE",
@@ -653,7 +653,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "B0WMWD0",
-      "Market Value": "$129840.53",
+      "Market Value": "$130125.40",
       "Name": "QinetiQ Group PLC",
       "Shares Held": "18,649",
       "Ticker": "QQ/ LN",
@@ -662,7 +662,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "BMD6RR4",
-      "Market Value": "$131568.55",
+      "Market Value": "$131968.67",
       "Name": "RENK Group AG",
       "Shares Held": "3,175",
       "Ticker": "R3NK GR",
@@ -671,7 +671,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "75776W103",
-      "Market Value": "$59151.32",
+      "Market Value": "$59528.08",
       "Name": "Redwire Corp",
       "Shares Held": "9,419",
       "Ticker": "RDW",
@@ -680,7 +680,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "5334588",
-      "Market Value": "$1666763.68",
+      "Market Value": "$1671832.65",
       "Name": "Rheinmetall AG",
       "Shares Held": "1,894",
       "Ticker": "RHM GR",
@@ -689,34 +689,34 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "773121108",
-      "Market Value": "$1369789.07",
+      "Market Value": "$1346997.04",
       "Name": "Rocket Lab Corp",
       "Shares Held": "23,866",
       "Ticker": "RKLB",
-      "Weight": "1.70%"
+      "Weight": "1.66%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "B63H849",
-      "Market Value": "$6114535.53",
+      "Market Value": "$6162200.57",
       "Name": "Rolls-Royce Holdings PLC",
       "Shares Held": "320,874",
       "Ticker": "RR/ LN",
-      "Weight": "7.57%"
+      "Weight": "7.58%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "75513E101",
-      "Market Value": "$6937090.70",
+      "Market Value": "$7003019.40",
       "Name": "RTX Corp",
       "Shares Held": "33,130",
       "Ticker": "RTX",
-      "Weight": "8.59%"
+      "Weight": "8.62%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "BPXZH27",
-      "Market Value": "$898284.79",
+      "Market Value": "$900817.43",
       "Name": "Saab AB",
       "Shares Held": "12,454",
       "Ticker": "SAABB SS",
@@ -725,16 +725,16 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "B058TZ6",
-      "Market Value": "$4737848.25",
+      "Market Value": "$4785489.59",
       "Name": "Safran SA",
       "Shares Held": "13,493",
       "Ticker": "SAF FP",
-      "Weight": "5.87%"
+      "Weight": "5.89%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "80401C100",
-      "Market Value": "$16691.12",
+      "Market Value": "$16270.84",
       "Name": "Satellogic Inc",
       "Shares Held": "6,004",
       "Ticker": "SATL",
@@ -743,7 +743,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "BMF8WG2",
-      "Market Value": "$15596.08",
+      "Market Value": "$15945.99",
       "Name": "SDT Uzay VE Savunma Teknolojileri AS",
       "Shares Held": "87,563",
       "Ticker": "SDTTR TI",
@@ -752,7 +752,7 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHSEK",
-      "Market Value": "$10.00",
+      "Market Value": "$10.03",
       "Name": "SWEDISH KRONA",
       "Shares Held": "105.14",
       "Ticker": "SEK",
@@ -761,7 +761,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "92766K403",
-      "Market Value": "$18059.66",
+      "Market Value": "$18219.48",
       "Name": "Virgin Galactic Holdings Inc",
       "Shares Held": "15,982",
       "Ticker": "SPCE",
@@ -770,7 +770,7 @@
     {
       "Asset Category": "Consumer Cyclicals",
       "Identifier": "831754106",
-      "Market Value": "$42561.12",
+      "Market Value": "$42433.92",
       "Name": "Smith & Wesson Brands Inc",
       "Shares Held": "2,544",
       "Ticker": "SWBI",
@@ -779,25 +779,25 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "893641100",
-      "Market Value": "$2817017.80",
+      "Market Value": "$2830272.20",
       "Name": "TransDigm Group Inc",
       "Shares Held": "2,180",
       "Ticker": "TDG",
-      "Weight": "3.49%"
+      "Weight": "3.48%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "879360105",
-      "Market Value": "$1238719.06",
+      "Market Value": "$1233745.25",
       "Name": "Teledyne Technologies Inc",
       "Shares Held": "1,849",
       "Ticker": "TDY",
-      "Weight": "1.53%"
+      "Weight": "1.52%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHTRY",
-      "Market Value": "$378.18",
+      "Market Value": "$377.20",
       "Name": "TURKISH LIRA",
       "Shares Held": "19,470.14",
       "Ticker": "TRY",
@@ -806,16 +806,16 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "883203101",
-      "Market Value": "$580849.50",
+      "Market Value": "$580990.50",
       "Name": "Textron Inc",
       "Shares Held": "7,050",
       "Ticker": "TXT",
-      "Weight": "0.72%"
+      "Weight": "0.71%"
     },
     {
       "Asset Category": "Industrials",
       "Identifier": "BW5VWD8",
-      "Market Value": "$39992.60",
+      "Market Value": "$40114.22",
       "Name": "Vincorion SE",
       "Shares Held": "2,091",
       "Ticker": "V1NC GR",
@@ -824,7 +824,7 @@
     {
       "Asset Category": "Industrials",
       "Identifier": "987084100",
-      "Market Value": "$19815.84",
+      "Market Value": "$18990.18",
       "Name": "York Space Systems Inc",
       "Shares Held": "4,587",
       "Ticker": "YSS",
@@ -833,11 +833,11 @@
     {
       "Asset Category": "Money Market",
       "Identifier": "Cash&Other",
-      "Market Value": "$19954.45",
+      "Market Value": "$28389.35",
       "Name": "Cash & Other",
-      "Shares Held": "19,954.45",
+      "Shares Held": "28,389.35",
       "Ticker": "Cash&Other",
-      "Weight": "0.02%"
+      "Weight": "0.03%"
     }
   ],
   "ticker": "NATO",

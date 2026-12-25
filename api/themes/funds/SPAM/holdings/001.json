@@ -13,206 +13,35 @@
   "rows": [
     {
       "Asset Category": "Information Technology",
-      "Identifier": "6222217",
-      "Market Value": "$28870.44",
-      "Name": "SUNeVision Holdings Ltd",
-      "Shares Held": "55,374",
-      "Ticker": "1686 HK",
-      "Weight": "0.29%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "6543587",
-      "Market Value": "$40768.78",
-      "Name": "Digital Arts Inc",
-      "Shares Held": "900",
-      "Ticker": "2326 JP",
-      "Weight": "0.41%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "6125286",
-      "Market Value": "$406313.38",
-      "Name": "Trend Micro Inc/Japan",
-      "Shares Held": "8,200",
-      "Ticker": "4704 JP",
-      "Weight": "4.11%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "00971T101",
-      "Market Value": "$406715.76",
-      "Name": "Akamai Technologies Inc",
-      "Shares Held": "3,462",
-      "Ticker": "AKAM",
-      "Weight": "4.12%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "011642105",
-      "Market Value": "$259179.96",
-      "Name": "Alarm.com Holdings Inc",
-      "Shares Held": "4,044",
-      "Ticker": "ALRM",
-      "Weight": "2.62%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "04206A101",
-      "Market Value": "$130541.98",
-      "Name": "Arlo Technologies Inc",
-      "Shares Held": "8,929",
-      "Ticker": "ARLO",
-      "Weight": "1.32%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "002121101",
-      "Market Value": "$279065.92",
-      "Name": "A10 Networks Inc",
-      "Shares Held": "6,004",
-      "Ticker": "ATEN",
-      "Weight": "2.83%"
-    },
-    {
-      "Asset Category": "—",
-      "Identifier": "CASHAUD",
-      "Market Value": "$-101.69",
-      "Name": "AUSTRALIAN DOLLAR",
-      "Shares Held": "-156.32",
-      "Ticker": "AUD",
-      "Weight": "0.00%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "09228F103",
-      "Market Value": "$543739.35",
-      "Name": "BlackBerry Ltd",
-      "Shares Held": "41,349",
-      "Ticker": "BB",
-      "Weight": "5.51%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "055869101",
-      "Market Value": "$12027.40",
-      "Name": "BTQ Technologies Corp",
-      "Shares Held": "8,591",
-      "Ticker": "BTQ",
-      "Weight": "0.12%"
-    },
-    {
-      "Asset Category": "Industrials",
-      "Identifier": "127190304",
-      "Market Value": "$445663.00",
-      "Name": "CACI International Inc",
-      "Shares Held": "622",
-      "Ticker": "CACI",
-      "Weight": "4.51%"
-    },
-    {
-      "Asset Category": "—",
-      "Identifier": "CASHCAD",
-      "Market Value": "$-656.50",
-      "Name": "CANADIAN DOLLAR",
-      "Shares Held": "-943.13",
-      "Ticker": "CAD",
-      "Weight": "-0.01%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "M22465104",
-      "Market Value": "$514281.74",
-      "Name": "Check Point Software Technologies Ltd",
-      "Shares Held": "2,779",
-      "Ticker": "CHKP",
-      "Weight": "5.21%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "22788C105",
-      "Market Value": "$350643.48",
-      "Name": "Crowdstrike Holdings Inc",
-      "Shares Held": "1,364",
-      "Ticker": "CRWD",
-      "Weight": "3.55%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "22946R101",
-      "Market Value": "$94167.75",
-      "Name": "Csquare Inc",
-      "Shares Held": "5,459",
-      "Ticker": "CSQR",
-      "Weight": "0.95%"
-    },
-    {
-      "Asset Category": "—",
-      "Identifier": "CASHDKK",
-      "Market Value": "$463.68",
-      "Name": "DANISH KRONE",
-      "Shares Held": "3,246.67",
-      "Ticker": "DKK",
-      "Weight": "0.00%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "266042407",
-      "Market Value": "$7582.80",
-      "Name": "Duos Technologies Group Inc",
-      "Shares Held": "2,670",
-      "Ticker": "DUOT",
-      "Weight": "0.08%"
-    },
-    {
-      "Asset Category": "—",
-      "Identifier": "CASHEUR",
-      "Market Value": "$415.37",
-      "Name": "EURO",
-      "Shares Held": "389.07",
-      "Ticker": "EUR",
-      "Weight": "0.00%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "315616102",
-      "Market Value": "$347679.04",
-      "Name": "F5 Inc",
-      "Shares Held": "776",
-      "Ticker": "FFIV",
-      "Weight": "3.52%"
-    },
-    {
-      "Asset Category": "Information Technology",
       "Identifier": "31188V100",
-      "Market Value": "$274759.68",
+      "Market Value": "$270766.08",
       "Name": "Fastly Inc",
       "Shares Held": "13,312",
       "Ticker": "FSLY",
-      "Weight": "2.78%"
+      "Weight": "2.72%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "34959E109",
-      "Market Value": "$381471.33",
+      "Market Value": "$386693.82",
       "Name": "Fortinet Inc",
       "Shares Held": "1,913",
       "Ticker": "FTNT",
-      "Weight": "3.86%"
+      "Weight": "3.88%"
     },
     {
       "Asset Category": "Money Market",
       "Identifier": "31846V328",
-      "Market Value": "$10127.26",
+      "Market Value": "$11235.31",
       "Name": "First American Treasury Obligations Fund 01/01/2040",
-      "Shares Held": "10,127.26",
+      "Shares Held": "11,235.31",
       "Ticker": "FXFXX",
-      "Weight": "0.10%"
+      "Weight": "0.11%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "0687061",
-      "Market Value": "$38597.91",
+      "Market Value": "$39006.54",
       "Name": "GB Group PLC",
       "Shares Held": "19,758",
       "Ticker": "GBG LN",
@@ -221,7 +50,7 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHGBP",
-      "Market Value": "$431.89",
+      "Market Value": "$433.64",
       "Name": "BRITISH POUNDS",
       "Shares Held": "338.7",
       "Ticker": "GBP",
@@ -230,7 +59,7 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "G4000K175",
-      "Market Value": "$12690.25",
+      "Market Value": "$12601.97",
       "Name": "Gorilla Technology Group Inc",
       "Shares Held": "2,207",
       "Ticker": "GRRR",
@@ -239,7 +68,7 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHHKD",
-      "Market Value": "$1005.59",
+      "Market Value": "$1005.11",
       "Name": "HONG KONG DOLLAR",
       "Shares Held": "7,878.92",
       "Ticker": "HKD",
@@ -248,7 +77,7 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHILS",
-      "Market Value": "$26.62",
+      "Market Value": "$26.64",
       "Name": "ISRAELI NEW SHEKEL",
       "Shares Held": "87.86",
       "Ticker": "ILS",
@@ -257,7 +86,7 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHJPY",
-      "Market Value": "$2764.33",
+      "Market Value": "$2763.22",
       "Name": "JAPANESE YEN",
       "Shares Held": "447,310",
       "Ticker": "JPY",
@@ -266,7 +95,7 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "BFYDWS1",
-      "Market Value": "$163428.76",
+      "Market Value": "$163936.82",
       "Name": "Netcompany Group A/S",
       "Shares Held": "2,980",
       "Ticker": "NETC DC",
@@ -275,34 +104,34 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "64119N608",
-      "Market Value": "$639537.80",
+      "Market Value": "$655763.90",
       "Name": "Netskope Inc",
       "Shares Held": "16,390",
       "Ticker": "NTSK",
-      "Weight": "6.48%"
+      "Weight": "6.58%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "679295105",
-      "Market Value": "$383807.27",
+      "Market Value": "$382810.67",
       "Name": "Okta Inc",
       "Shares Held": "1,661",
       "Ticker": "OKTA",
-      "Weight": "3.89%"
+      "Weight": "3.84%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "68287N100",
-      "Market Value": "$78547.30",
+      "Market Value": "$78876.20",
       "Name": "OneSpan Inc",
       "Shares Held": "2,990",
       "Ticker": "OSPN",
-      "Weight": "0.80%"
+      "Weight": "0.79%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "697435105",
-      "Market Value": "$443463.80",
+      "Market Value": "$447348.35",
       "Name": "Palo Alto Networks Inc",
       "Shares Held": "893",
       "Ticker": "PANW",
@@ -311,7 +140,7 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "74758T303",
-      "Market Value": "$438681.00",
+      "Market Value": "$442438.20",
       "Name": "Qualys Inc",
       "Shares Held": "1,860",
       "Ticker": "QLYS",
@@ -320,7 +149,7 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "781154109",
-      "Market Value": "$413438.75",
+      "Market Value": "$418034.14",
       "Name": "Rubrik Inc",
       "Shares Held": "2,927",
       "Ticker": "RBRK",
@@ -329,34 +158,34 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "M81873107",
-      "Market Value": "$144529.12",
+      "Market Value": "$146994.76",
       "Name": "Radware Ltd",
       "Shares Held": "3,044",
       "Ticker": "RDWR",
-      "Weight": "1.46%"
+      "Weight": "1.48%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "753422104",
-      "Market Value": "$110764.68",
+      "Market Value": "$126002.76",
       "Name": "Rapid7 Inc",
       "Shares Held": "5,772",
       "Ticker": "RPD",
-      "Weight": "1.12%"
+      "Weight": "1.26%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "81730H109",
-      "Market Value": "$491084.88",
+      "Market Value": "$494662.13",
       "Name": "SentinelOne Inc",
       "Shares Held": "14,309",
       "Ticker": "S",
-      "Weight": "4.97%"
+      "Weight": "4.96%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "78781J109",
-      "Market Value": "$134608.24",
+      "Market Value": "$135868.98",
       "Name": "SailPoint Inc",
       "Shares Held": "4,849",
       "Ticker": "SAIL",
@@ -365,34 +194,25 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "88025T102",
-      "Market Value": "$514011.00",
+      "Market Value": "$526566.00",
       "Name": "Tenable Holdings Inc",
       "Shares Held": "9,300",
       "Ticker": "TENB",
-      "Weight": "5.21%"
-    },
-    {
-      "Asset Category": "Information Technology",
-      "Identifier": "922280102",
-      "Market Value": "$367926.78",
-      "Name": "Varonis Systems Inc",
-      "Shares Held": "7,397",
-      "Ticker": "VRNS",
-      "Weight": "3.73%"
+      "Weight": "5.28%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "18467V109",
-      "Market Value": "$434137.05",
+      "Market Value": "$447255.45",
       "Name": "Clear Secure Inc",
       "Shares Held": "8,199",
       "Ticker": "YOU",
-      "Weight": "4.40%"
+      "Weight": "4.49%"
     },
     {
       "Asset Category": "Information Technology",
       "Identifier": "5808845",
-      "Market Value": "$41380.19",
+      "Market Value": "$41506.04",
       "Name": "Secunet Security Networks AG",
       "Shares Held": "136",
       "Ticker": "YSN GR",
@@ -401,7 +221,7 @@
     {
       "Asset Category": "Information Technology",
       "Identifier": "98980G102",
-      "Market Value": "$487159.04",
+      "Market Value": "$490856.32",
       "Name": "Zscaler Inc",
       "Shares Held": "1,696",
       "Ticker": "ZS",
@@ -410,13 +230,184 @@
     {
       "Asset Category": "Money Market",
       "Identifier": "Cash&Other",
-      "Market Value": "$-1226.33",
+      "Market Value": "$365335.43",
       "Name": "Cash & Other",
-      "Shares Held": "-1,226.33",
+      "Shares Held": "365,335.43",
       "Ticker": "Cash&Other",
+      "Weight": "3.67%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "6222217",
+      "Market Value": "$28785.99",
+      "Name": "SUNeVision Holdings Ltd",
+      "Shares Held": "55,374",
+      "Ticker": "1686 HK",
+      "Weight": "0.29%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "6543587",
+      "Market Value": "$41308.38",
+      "Name": "Digital Arts Inc",
+      "Shares Held": "900",
+      "Ticker": "2326 JP",
+      "Weight": "0.41%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "6125286",
+      "Market Value": "$414761.55",
+      "Name": "Trend Micro Inc/Japan",
+      "Shares Held": "8,200",
+      "Ticker": "4704 JP",
+      "Weight": "4.16%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "00971T101",
+      "Market Value": "$410558.58",
+      "Name": "Akamai Technologies Inc",
+      "Shares Held": "3,462",
+      "Ticker": "AKAM",
+      "Weight": "4.12%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "011642105",
+      "Market Value": "$260716.68",
+      "Name": "Alarm.com Holdings Inc",
+      "Shares Held": "4,044",
+      "Ticker": "ALRM",
+      "Weight": "2.62%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "04206A101",
+      "Market Value": "$130095.53",
+      "Name": "Arlo Technologies Inc",
+      "Shares Held": "8,929",
+      "Ticker": "ARLO",
+      "Weight": "1.31%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "002121101",
+      "Market Value": "$276484.20",
+      "Name": "A10 Networks Inc",
+      "Shares Held": "6,004",
+      "Ticker": "ATEN",
+      "Weight": "2.77%"
+    },
+    {
+      "Asset Category": "—",
+      "Identifier": "CASHAUD",
+      "Market Value": "$-101.91",
+      "Name": "AUSTRALIAN DOLLAR",
+      "Shares Held": "-156.32",
+      "Ticker": "AUD",
+      "Weight": "0.00%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "09228F103",
+      "Market Value": "$540017.94",
+      "Name": "BlackBerry Ltd",
+      "Shares Held": "41,349",
+      "Ticker": "BB",
+      "Weight": "5.42%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "055869101",
+      "Market Value": "$12113.31",
+      "Name": "BTQ Technologies Corp",
+      "Shares Held": "8,591",
+      "Ticker": "BTQ",
+      "Weight": "0.12%"
+    },
+    {
+      "Asset Category": "Industrials",
+      "Identifier": "127190304",
+      "Market Value": "$438858.32",
+      "Name": "CACI International Inc",
+      "Shares Held": "622",
+      "Ticker": "CACI",
+      "Weight": "4.40%"
+    },
+    {
+      "Asset Category": "—",
+      "Identifier": "CASHCAD",
+      "Market Value": "$-657.55",
+      "Name": "CANADIAN DOLLAR",
+      "Shares Held": "-943.13",
+      "Ticker": "CAD",
       "Weight": "-0.01%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "M22465104",
+      "Market Value": "$515671.24",
+      "Name": "Check Point Software Technologies Ltd",
+      "Shares Held": "2,779",
+      "Ticker": "CHKP",
+      "Weight": "5.17%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "22788C105",
+      "Market Value": "$354148.96",
+      "Name": "Crowdstrike Holdings Inc",
+      "Shares Held": "1,364",
+      "Ticker": "CRWD",
+      "Weight": "3.55%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "22946R101",
+      "Market Value": "$96132.99",
+      "Name": "Csquare Inc",
+      "Shares Held": "5,459",
+      "Ticker": "CSQR",
+      "Weight": "0.96%"
+    },
+    {
+      "Asset Category": "—",
+      "Identifier": "CASHDKK",
+      "Market Value": "$465.12",
+      "Name": "DANISH KRONE",
+      "Shares Held": "3,246.67",
+      "Ticker": "DKK",
+      "Weight": "0.00%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "266042407",
+      "Market Value": "$7556.10",
+      "Name": "Duos Technologies Group Inc",
+      "Shares Held": "2,670",
+      "Ticker": "DUOT",
+      "Weight": "0.08%"
+    },
+    {
+      "Asset Category": "—",
+      "Identifier": "CASHEUR",
+      "Market Value": "$416.63",
+      "Name": "EURO",
+      "Shares Held": "389.07",
+      "Ticker": "EUR",
+      "Weight": "0.00%"
+    },
+    {
+      "Asset Category": "Information Technology",
+      "Identifier": "315616102",
+      "Market Value": "$349277.60",
+      "Name": "F5 Inc",
+      "Shares Held": "776",
+      "Ticker": "FFIV",
+      "Weight": "3.50%"
     }
   ],
   "ticker": "SPAM",
-  "totalRows": 45
+  "totalRows": 44
 }

@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 24, 2026",
+  "asOfDate": "Dec 28, 2026",
   "aum": {
-    "asOfDate": "Dec 24, 2026",
-    "display": "$9.87M",
+    "asOfDate": "Dec 28, 2026",
+    "display": "$9.97M",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 9874890
+    "value": 9965574
   },
-  "aumValue": 9874890,
+  "aumValue": 9965574,
   "category": "Thematic",
   "closePrice": "$54.72",
   "closePriceValue": 54.72,
@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-24T21:58:26Z",
+  "generatedAt": "2026-12-25T01:20:53Z",
   "history": {
     "asOf": "2026-12-23",
     "asOfDate": "Dec 23, 2026",
@@ -49,15 +49,15 @@
     "totalRows": 763
   },
   "holdings": {
-    "asOf": "2026-12-24",
-    "asOfDate": "Dec 24, 2026",
+    "asOf": "2026-12-28",
+    "asOfDate": "Dec 28, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
     ],
     "source": "https://themesetfs.com/storage/holdings/Holdings-SPAM.csv",
     "sourceKind": "official Themes ETFs daily holdings CSV",
-    "totalRows": 45
+    "totalRows": 44
   },
   "metrics": {
     "ytd": 81.8,
@@ -83,7 +83,7 @@
   },
   "name": "Cybersecurity ETF",
   "nav": {
-    "asOfDate": "Dec 24, 2026",
+    "asOfDate": "Dec 28, 2026",
     "display": "$54.66",
     "kind": "official Themes ETFs catalog NAV",
     "value": 54.66
@@ -98,7 +98,7 @@
       "sinceInceptionCumulative": null,
       "yr1": 77.45,
       "yr10": null,
-      "yr3": 110.18,
+      "yr3": 28.09,
       "yr5": null,
       "ytd": 81.8
     },
@@ -114,7 +114,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 24, 2026",
+    "asOfDate": "Dec 28, 2026",
     "display": "180,000",
     "value": 180000
   },
@@ -135,5 +135,5 @@
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "SPAM",
-  "totalNetAssets": 9874890
+  "totalNetAssets": 9965574
 }

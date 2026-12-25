@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 24, 2026",
+  "asOfDate": "Dec 28, 2026",
   "aum": {
-    "asOfDate": "Dec 24, 2026",
-    "display": "$19.43M",
+    "asOfDate": "Dec 28, 2026",
+    "display": "$19.70M",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 19434120
+    "value": 19703592
   },
-  "aumValue": 19434120,
+  "aumValue": 19703592,
   "category": "Commodities",
   "closePrice": "$80.03",
   "closePriceValue": 80.03,
@@ -36,21 +36,21 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/aumi",
-  "generatedAt": "2026-12-24T21:58:16Z",
+  "generatedAt": "2026-12-25T01:20:43Z",
   "history": {
-    "asOf": "2026-12-24",
-    "asOfDate": "Dec 24, 2026",
+    "asOf": "2026-12-23",
+    "asOfDate": "Dec 23, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/AUMI",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 761
+    "totalRows": 760
   },
   "holdings": {
-    "asOf": "2026-12-24",
-    "asOfDate": "Dec 24, 2026",
+    "asOf": "2026-12-28",
+    "asOfDate": "Dec 28, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -60,12 +60,12 @@
     "totalRows": 34
   },
   "metrics": {
-    "ytd": -8.93,
-    "tr1y": -12.49,
-    "tr3y": 203.85,
+    "ytd": -9.73,
+    "tr1y": -13.25,
+    "tr3y": 201.19,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 44.84,
+    "cagr3y": 44.42,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -79,11 +79,11 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-24"
+    "performanceAsOf": "2026-12-23"
   },
   "name": "Gold Miners ETF",
   "nav": {
-    "asOfDate": "Dec 24, 2026",
+    "asOfDate": "Dec 28, 2026",
     "display": "$80.06",
     "kind": "official Themes ETFs catalog NAV",
     "value": 80.06
@@ -93,14 +93,14 @@
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 24, 2026",
+      "asOfDate": "Dec 23, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -12.49,
+      "yr1": -13.25,
       "yr10": null,
-      "yr3": 203.85,
+      "yr3": 44.42,
       "yr5": null,
-      "ytd": -8.93
+      "ytd": -9.73
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -114,7 +114,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 24, 2026",
+    "asOfDate": "Dec 28, 2026",
     "display": "240,000",
     "value": 240000
   },
@@ -135,5 +135,5 @@
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "AUMI",
-  "totalNetAssets": 19434120
+  "totalNetAssets": 19703592
 }

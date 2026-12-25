@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 24, 2026",
+  "asOfDate": "Dec 28, 2026",
   "aum": {
-    "asOfDate": "Dec 24, 2026",
-    "display": "$490.64K",
+    "asOfDate": "Dec 28, 2026",
+    "display": "$489.21K",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 490644
+    "value": 489214
   },
-  "aumValue": 490644,
+  "aumValue": 489214,
   "category": "Thematic",
   "closePrice": "$24.41",
   "closePriceValue": 24.41,
@@ -23,7 +23,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/ddrx",
-  "generatedAt": "2026-12-24T21:58:20Z",
+  "generatedAt": "2026-12-25T01:20:47Z",
   "history": {
     "asOf": "2026-12-24",
     "asOfDate": "Dec 24, 2026",
@@ -36,8 +36,8 @@
     "totalRows": 17
   },
   "holdings": {
-    "asOf": "2026-12-24",
-    "asOfDate": "Dec 24, 2026",
+    "asOf": "2026-12-28",
+    "asOfDate": "Dec 28, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -70,7 +70,7 @@
   },
   "name": "Memory ETF",
   "nav": {
-    "asOfDate": "Dec 24, 2026",
+    "asOfDate": "Dec 28, 2026",
     "display": "$24.34",
     "kind": "official Themes ETFs catalog NAV",
     "value": 24.34
@@ -101,7 +101,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 24, 2026",
+    "asOfDate": "Dec 28, 2026",
     "display": "20,000",
     "value": 20000
   },
@@ -122,5 +122,5 @@
   "ter": "0.55%",
   "terValue": 0.55,
   "ticker": "DDRX",
-  "totalNetAssets": 490644
+  "totalNetAssets": 489214
 }

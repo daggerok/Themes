@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 24, 2026",
+  "asOfDate": "Dec 28, 2026",
   "aum": {
-    "asOfDate": "Dec 24, 2026",
-    "display": "$80.78M",
+    "asOfDate": "Dec 28, 2026",
+    "display": "$81.28M",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 80780799
+    "value": 81277592
   },
-  "aumValue": 80780799,
+  "aumValue": 81277592,
   "category": "Thematic",
   "closePrice": "$38.19",
   "closePriceValue": 38.19,
@@ -36,21 +36,21 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/nato",
-  "generatedAt": "2026-12-24T21:58:24Z",
+  "generatedAt": "2026-12-25T01:20:51Z",
   "history": {
-    "asOf": "2026-12-24",
-    "asOfDate": "Dec 24, 2026",
+    "asOf": "2026-12-23",
+    "asOfDate": "Dec 23, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/NATO",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 553
+    "totalRows": 552
   },
   "holdings": {
-    "asOf": "2026-12-24",
-    "asOfDate": "Dec 24, 2026",
+    "asOf": "2026-12-28",
+    "asOfDate": "Dec 28, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -60,8 +60,8 @@
     "totalRows": 92
   },
   "metrics": {
-    "ytd": 2.61,
-    "tr1y": 1.96,
+    "ytd": 1.77,
+    "tr1y": 1.13,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -79,11 +79,11 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-24"
+    "performanceAsOf": "2026-12-23"
   },
   "name": "Transatlantic Defense ETF",
   "nav": {
-    "asOfDate": "Dec 24, 2026",
+    "asOfDate": "Dec 28, 2026",
     "display": "$38.27",
     "kind": "official Themes ETFs catalog NAV",
     "value": 38.27
@@ -93,14 +93,14 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 24, 2026",
+      "asOfDate": "Dec 23, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 1.96,
+      "yr1": 1.13,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": 2.61
+      "ytd": 1.77
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -114,7 +114,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 24, 2026",
+    "asOfDate": "Dec 28, 2026",
     "display": "2,090,000",
     "value": 2090000
   },
@@ -135,5 +135,5 @@
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "NATO",
-  "totalNetAssets": 80780799
+  "totalNetAssets": 81277592
 }

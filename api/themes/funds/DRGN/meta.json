@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 24, 2026",
+  "asOfDate": "Dec 28, 2026",
   "aum": {
-    "asOfDate": "Dec 24, 2026",
-    "display": "$14.76M",
+    "asOfDate": "Dec 28, 2026",
+    "display": "$15.00M",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 14758448
+    "value": 14999496
   },
-  "aumValue": 14758448,
+  "aumValue": 14999496,
   "category": "Thematic",
   "closePrice": "$25.64",
   "closePriceValue": 25.64,
@@ -28,21 +28,21 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/drgn",
-  "generatedAt": "2026-12-24T21:58:22Z",
+  "generatedAt": "2026-12-25T01:20:49Z",
   "history": {
-    "asOf": "2026-12-24",
-    "asOfDate": "Dec 24, 2026",
+    "asOf": "2026-12-23",
+    "asOfDate": "Dec 23, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/DRGN",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 366
+    "totalRows": 365
   },
   "holdings": {
-    "asOf": "2026-12-24",
-    "asOfDate": "Dec 24, 2026",
+    "asOf": "2026-12-28",
+    "asOfDate": "Dec 28, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -52,8 +52,8 @@
     "totalRows": 24
   },
   "metrics": {
-    "ytd": -20.58,
-    "tr1y": -19.55,
+    "ytd": -22.48,
+    "tr1y": -21.47,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -71,11 +71,11 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-24"
+    "performanceAsOf": "2026-12-23"
   },
   "name": "China Generative Artificial Intelligence ETF",
   "nav": {
-    "asOfDate": "Dec 24, 2026",
+    "asOfDate": "Dec 28, 2026",
     "display": "$25.79",
     "kind": "official Themes ETFs catalog NAV",
     "value": 25.79
@@ -85,14 +85,14 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 24, 2026",
+      "asOfDate": "Dec 23, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -19.55,
+      "yr1": -21.47,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -20.58
+      "ytd": -22.48
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -106,7 +106,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 24, 2026",
+    "asOfDate": "Dec 28, 2026",
     "display": "580,000",
     "value": 580000
   },
@@ -127,5 +127,5 @@
   "ter": "0.39%",
   "terValue": 0.39,
   "ticker": "DRGN",
-  "totalNetAssets": 14758448
+  "totalNetAssets": 14999496
 }

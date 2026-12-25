@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 24, 2026",
+  "asOfDate": "Dec 28, 2026",
   "aum": {
-    "asOfDate": "Dec 24, 2026",
-    "display": "$1.96M",
+    "asOfDate": "Dec 28, 2026",
+    "display": "$1.98M",
     "source": "official Themes ETFs daily holdings CSV",
-    "value": 1960914
+    "value": 1983462
   },
-  "aumValue": 1960914,
+  "aumValue": 1983462,
   "category": "Thematic",
   "closePrice": "$32.56",
   "closePriceValue": 32.56,
@@ -32,21 +32,21 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/clod",
-  "generatedAt": "2026-12-24T21:58:18Z",
+  "generatedAt": "2026-12-25T01:20:45Z",
   "history": {
-    "asOf": "2026-12-24",
-    "asOfDate": "Dec 24, 2026",
+    "asOf": "2026-12-23",
+    "asOfDate": "Dec 23, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/CLOD",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 759
+    "totalRows": 758
   },
   "holdings": {
-    "asOf": "2026-12-24",
-    "asOfDate": "Dec 24, 2026",
+    "asOf": "2026-12-28",
+    "asOfDate": "Dec 28, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -56,12 +56,12 @@
     "totalRows": 57
   },
   "metrics": {
-    "ytd": 3.34,
-    "tr1y": 1.82,
-    "tr3y": 34.34,
+    "ytd": 2.16,
+    "tr1y": 0.65,
+    "tr3y": 32.79,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 10.34,
+    "cagr3y": 9.91,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -75,11 +75,11 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-24"
+    "performanceAsOf": "2026-12-23"
   },
   "name": "Cloud Computing ETF",
   "nav": {
-    "asOfDate": "Dec 24, 2026",
+    "asOfDate": "Dec 28, 2026",
     "display": "$32.57",
     "kind": "official Themes ETFs catalog NAV",
     "value": 32.57
@@ -89,14 +89,14 @@
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 24, 2026",
+      "asOfDate": "Dec 23, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 1.82,
+      "yr1": 0.65,
       "yr10": null,
-      "yr3": 34.34,
+      "yr3": 9.91,
       "yr5": null,
-      "ytd": 3.34
+      "ytd": 2.16
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -110,7 +110,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 24, 2026",
+    "asOfDate": "Dec 28, 2026",
     "display": "60,000",
     "value": 60000
   },
@@ -131,5 +131,5 @@
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "CLOD",
-  "totalNetAssets": 1960914
+  "totalNetAssets": 1983462
 }

@@ -14,7 +14,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BD5LTX4",
-      "Market Value": "$4963.20",
+      "Market Value": "$5115.33",
       "Name": "Inner Mongolia Xingye Silver&Tin Mining Co Ltd",
       "Shares Held": "1,600",
       "Ticker": "000426 C2",
@@ -23,7 +23,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "6728793",
-      "Market Value": "$7062.65",
+      "Market Value": "$7144.18",
       "Name": "MMG Ltd",
       "Shares Held": "9,508",
       "Ticker": "1208 HK",
@@ -32,7 +32,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BFD2096",
-      "Market Value": "$4685.73",
+      "Market Value": "$4708.98",
       "Name": "Shandong Gold Mining Co Ltd",
       "Shares Held": "2,221",
       "Ticker": "1787 HK",
@@ -41,7 +41,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "6725299",
-      "Market Value": "$281676.26",
+      "Market Value": "$282446.07",
       "Name": "Zijin Mining Group Co Ltd",
       "Shares Held": "88,633",
       "Ticker": "2899 HK",
@@ -50,16 +50,16 @@
     {
       "Asset Category": "Materials",
       "Identifier": "6000305",
-      "Market Value": "$61721.10",
+      "Market Value": "$62229.95",
       "Name": "Jiangxi Copper Co Ltd",
       "Shares Held": "24,825",
       "Ticker": "358 HK",
-      "Weight": "0.77%"
+      "Weight": "0.78%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BP3R4R7",
-      "Market Value": "$12009.51",
+      "Market Value": "$12111.78",
       "Name": "Jiangxi Copper Co Ltd",
       "Shares Held": "2,800",
       "Ticker": "600362 C1",
@@ -68,7 +68,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BP3R701",
-      "Market Value": "$698.40",
+      "Market Value": "$700.93",
       "Name": "Yunnan Chihong Zinc&Germanium Co Ltd",
       "Shares Held": "700",
       "Ticker": "600497 C1",
@@ -77,7 +77,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BP3R5D0",
-      "Market Value": "$1777.68",
+      "Market Value": "$1831.29",
       "Name": "Shandong Gold Mining Co Ltd",
       "Shares Held": "500",
       "Ticker": "600547 C1",
@@ -86,7 +86,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BQWR1X0",
-      "Market Value": "$463.81",
+      "Market Value": "$469.98",
       "Name": "Zhuzhou Smelter Group Co Ltd",
       "Shares Held": "200",
       "Ticker": "600961 C1",
@@ -95,7 +95,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BP3R7X4",
-      "Market Value": "$1154.30",
+      "Market Value": "$1169.72",
       "Name": "Western Mining Co Ltd",
       "Shares Held": "300",
       "Ticker": "601168 C1",
@@ -104,7 +104,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BFB4KH2",
-      "Market Value": "$635.31",
+      "Market Value": "$646.60",
       "Name": "Baiyin Nonferrous Group Co Ltd",
       "Shares Held": "1,000",
       "Ticker": "601212 C1",
@@ -113,7 +113,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BP3R400",
-      "Market Value": "$65251.78",
+      "Market Value": "$66015.48",
       "Name": "Zijin Mining Group Co Ltd",
       "Shares Held": "17,600",
       "Ticker": "601899 C1",
@@ -122,16 +122,16 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BR4XSQ5",
-      "Market Value": "$178879.75",
+      "Market Value": "$176645.66",
       "Name": "AbraSilver Resource Corp",
       "Shares Held": "25,827",
       "Ticker": "ABRA CN",
-      "Weight": "2.24%"
+      "Weight": "2.20%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "2833583",
-      "Market Value": "$336229.11",
+      "Market Value": "$337180.48",
       "Name": "First Majestic Silver Corp",
       "Shares Held": "29,561",
       "Ticker": "AG CN",
@@ -140,16 +140,16 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BSFS736",
-      "Market Value": "$30327.88",
+      "Market Value": "$30899.68",
       "Name": "Andean Silver Ltd",
       "Shares Held": "38,849",
       "Ticker": "ASL AU",
-      "Weight": "0.38%"
+      "Weight": "0.39%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "2474261",
-      "Market Value": "$10918.40",
+      "Market Value": "$10955.06",
       "Name": "Avino Silver & Gold Mines Ltd",
       "Shares Held": "2,747",
       "Ticker": "ASM CN",
@@ -158,7 +158,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "G0378L100",
-      "Market Value": "$72756.06",
+      "Market Value": "$73294.78",
       "Name": "Anglogold Ashanti Plc",
       "Shares Held": "962",
       "Ticker": "AU",
@@ -167,7 +167,7 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHAUD",
-      "Market Value": "$-29.35",
+      "Market Value": "$-29.41",
       "Name": "AUSTRALIAN DOLLAR",
       "Shares Held": "-45.11",
       "Ticker": "AUD",
@@ -176,16 +176,16 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BK94091",
-      "Market Value": "$458127.08",
+      "Market Value": "$458576.53",
       "Name": "Aya Gold & Silver Inc",
       "Shares Held": "20,452",
       "Ticker": "AYA CN",
-      "Weight": "5.74%"
+      "Weight": "5.72%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHCAD",
-      "Market Value": "$85.40",
+      "Market Value": "$85.53",
       "Name": "CANADIAN DOLLAR",
       "Shares Held": "122.68",
       "Ticker": "CAD",
@@ -198,12 +198,12 @@
       "Name": "COEUR MINING INC.",
       "Shares Held": "16,607",
       "Ticker": "CDE",
-      "Weight": "2.59%"
+      "Weight": "2.58%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHCNY",
-      "Market Value": "$1131.71",
+      "Market Value": "$1135.82",
       "Name": "CHINESE YUAN",
       "Shares Held": "7,588.53",
       "Ticker": "CNY",
@@ -212,7 +212,7 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHEUR",
-      "Market Value": "$392.29",
+      "Market Value": "$393.48",
       "Name": "EURO",
       "Shares Held": "367.45",
       "Ticker": "EUR",
@@ -221,38 +221,38 @@
     {
       "Asset Category": "Materials",
       "Identifier": "29258Y103",
-      "Market Value": "$423143.52",
+      "Market Value": "$424141.50",
       "Name": "Endeavour Silver Corp",
       "Shares Held": "49,899",
       "Ticker": "EXK",
-      "Weight": "5.30%"
+      "Weight": "5.29%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "35671D857",
-      "Market Value": "$170255.12",
+      "Market Value": "$169098.72",
       "Name": "Freeport-McMoRan Inc",
       "Shares Held": "3,304",
       "Ticker": "FCX",
-      "Weight": "2.13%"
+      "Weight": "2.11%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "B29NF31",
-      "Market Value": "$113533.48",
+      "Market Value": "$114200.63",
       "Name": "Franco-Nevada Corp",
       "Shares Held": "446",
       "Ticker": "FNV CN",
-      "Weight": "1.42%"
+      "Weight": "1.43%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "B2QPKJ1",
-      "Market Value": "$349227.36",
+      "Market Value": "$353848.40",
       "Name": "Fresnillo PLC",
       "Shares Held": "11,949",
       "Ticker": "FRES LN",
-      "Weight": "4.37%"
+      "Weight": "4.42%"
     },
     {
       "Asset Category": "Money Market",
@@ -266,7 +266,7 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHGBP",
-      "Market Value": "$513.19",
+      "Market Value": "$515.25",
       "Name": "BRITISH POUNDS",
       "Shares Held": "402.45",
       "Ticker": "GBP",
@@ -275,16 +275,16 @@
     {
       "Asset Category": "Materials",
       "Identifier": "B60BNP0",
-      "Market Value": "$145375.04",
+      "Market Value": "$146626.40",
       "Name": "GoGold Resources Inc",
       "Shares Held": "73,023",
       "Ticker": "GGD CN",
-      "Weight": "1.82%"
+      "Weight": "1.83%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHHKD",
-      "Market Value": "$-279.85",
+      "Market Value": "$-279.72",
       "Name": "HONG KONG DOLLAR",
       "Shares Held": "-2,192.65",
       "Ticker": "HKD",
@@ -293,34 +293,34 @@
     {
       "Asset Category": "Materials",
       "Identifier": "422704106",
-      "Market Value": "$127202.90",
+      "Market Value": "$126661.15",
       "Name": "Hecla Mining Co",
       "Shares Held": "10,835",
       "Ticker": "HL",
-      "Weight": "1.59%"
+      "Weight": "1.58%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "B1FW502",
-      "Market Value": "$27054.12",
+      "Market Value": "$27815.04",
       "Name": "Hochschild Mining PLC",
       "Shares Held": "5,195",
       "Ticker": "HOC LN",
-      "Weight": "0.34%"
+      "Weight": "0.35%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BRBR2F7",
-      "Market Value": "$96495.71",
+      "Market Value": "$95987.32",
       "Name": "Highlander Silver Corp",
       "Shares Held": "23,778",
       "Ticker": "HSLV CN",
-      "Weight": "1.21%"
+      "Weight": "1.20%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "5263251",
-      "Market Value": "$193872.88",
+      "Market Value": "$194748.13",
       "Name": "KGHM Polska Miedz SA",
       "Shares Held": "3,409",
       "Ticker": "KGH PW",
@@ -329,7 +329,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BRCDGF2",
-      "Market Value": "$104816.24",
+      "Market Value": "$105191.12",
       "Name": "LunR Royalties Corp",
       "Shares Held": "9,887",
       "Ticker": "LUNR CN",
@@ -338,7 +338,7 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHMXN",
-      "Market Value": "$44.99",
+      "Market Value": "$45.08",
       "Name": "MEXICAN PESO",
       "Shares Held": "894.76",
       "Ticker": "MXN",
@@ -347,25 +347,25 @@
     {
       "Asset Category": "Materials",
       "Identifier": "651639106",
-      "Market Value": "$796534.20",
+      "Market Value": "$803110.41",
       "Name": "Newmont Corp",
       "Shares Held": "7,389",
       "Ticker": "NEM",
-      "Weight": "9.98%"
+      "Weight": "10.02%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BMW5909",
-      "Market Value": "$73247.47",
+      "Market Value": "$72886.98",
       "Name": "New Pacific Metals Corp",
       "Shares Held": "17,138",
       "Ticker": "NUAG CN",
-      "Weight": "0.92%"
+      "Weight": "0.91%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BPJJWP1",
-      "Market Value": "$104446.88",
+      "Market Value": "$104952.04",
       "Name": "OR Royalties Inc",
       "Shares Held": "3,027",
       "Ticker": "OR CN",
@@ -374,25 +374,25 @@
     {
       "Asset Category": "Materials",
       "Identifier": "697900108",
-      "Market Value": "$777877.17",
+      "Market Value": "$778565.76",
       "Name": "Pan American Silver Corp",
       "Shares Held": "22,953",
       "Ticker": "PAAS",
-      "Weight": "9.74%"
+      "Weight": "9.72%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "2448200",
-      "Market Value": "$795888.47",
+      "Market Value": "$799196.05",
       "Name": "Industrias Penoles SAB de CV",
       "Shares Held": "22,494",
       "Ticker": "PE&OLES* MM",
-      "Weight": "9.97%"
+      "Weight": "9.98%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHPLN",
-      "Market Value": "$-39.54",
+      "Market Value": "$-39.72",
       "Name": "POLISH ZLOTY",
       "Shares Held": "-164.07",
       "Ticker": "PLN",
@@ -401,16 +401,16 @@
     {
       "Asset Category": "Materials",
       "Identifier": "84265V105",
-      "Market Value": "$317437.88",
+      "Market Value": "$315228.69",
       "Name": "Southern Copper Corp",
       "Shares Held": "2,209.1856",
       "Ticker": "SCCO",
-      "Weight": "3.98%"
+      "Weight": "3.93%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "B89P443",
-      "Market Value": "$14081.82",
+      "Market Value": "$14124.64",
       "Name": "Sotkamo Silver AB",
       "Shares Held": "56,248",
       "Ticker": "SOSI1 FH",
@@ -419,7 +419,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BNQQTG1",
-      "Market Value": "$11090.91",
+      "Market Value": "$11273.55",
       "Name": "Sun Silver Ltd",
       "Shares Held": "24,355",
       "Ticker": "SS1 AU",
@@ -428,16 +428,16 @@
     {
       "Asset Category": "Materials",
       "Identifier": "784730103",
-      "Market Value": "$81116.22",
+      "Market Value": "$80316.06",
       "Name": "SSR Mining Inc",
       "Shares Held": "3,334",
       "Ticker": "SSRM",
-      "Weight": "1.02%"
+      "Weight": "1.00%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "2784261",
-      "Market Value": "$260547.42",
+      "Market Value": "$261224.63",
       "Name": "Silvercorp Metals Inc",
       "Shares Held": "37,207",
       "Ticker": "SVM CN",
@@ -446,7 +446,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "2879327",
-      "Market Value": "$54310.49",
+      "Market Value": "$54288.55",
       "Name": "Teck Resources Ltd",
       "Shares Held": "1,117",
       "Ticker": "TECK/B CN",
@@ -455,7 +455,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BJ171P4",
-      "Market Value": "$265419.21",
+      "Market Value": "$266327.96",
       "Name": "Triple Flag Precious Metals Corp",
       "Shares Held": "8,662",
       "Ticker": "TFPM CN",
@@ -464,7 +464,7 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BVMJP62",
-      "Market Value": "$102324.10",
+      "Market Value": "$102159.69",
       "Name": "Americas Gold & Silver Corp",
       "Shares Held": "47,115",
       "Ticker": "USA CN",
@@ -473,25 +473,25 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BQXR4J6",
-      "Market Value": "$32725.46",
+      "Market Value": "$33926.76",
       "Name": "Unico Silver Ltd",
       "Shares Held": "115,642",
       "Ticker": "USL AU",
-      "Weight": "0.41%"
+      "Weight": "0.42%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BS84LB7",
-      "Market Value": "$198605.28",
+      "Market Value": "$197262.60",
       "Name": "Vizsla Silver Corp",
       "Shares Held": "59,565",
       "Ticker": "VZLA CN",
-      "Weight": "2.49%"
+      "Weight": "2.46%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "B0Y90N5",
-      "Market Value": "$36665.70",
+      "Market Value": "$36950.07",
       "Name": "Wesdome Gold Mines Ltd",
       "Shares Held": "2,157",
       "Ticker": "WDO CN",
@@ -500,18 +500,18 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BF13KN5",
-      "Market Value": "$537091.26",
+      "Market Value": "$544422.88",
       "Name": "Wheaton Precious Metals Corp",
       "Shares Held": "3,966",
       "Ticker": "WPM CN",
-      "Weight": "6.73%"
+      "Weight": "6.80%"
     },
     {
       "Asset Category": "Money Market",
       "Identifier": "Cash&Other",
-      "Market Value": "$-1811.94",
+      "Market Value": "$-1886.62",
       "Name": "Cash & Other",
-      "Shares Held": "-1,811.94",
+      "Shares Held": "-1,886.62",
       "Ticker": "Cash&Other",
       "Weight": "-0.02%"
     }
