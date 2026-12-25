@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 28, 2026",
     "display": "$16.63M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 16633024
   },
   "aumValue": 16633024,
   "category": "Thematic",
-  "closePrice": "$25.81",
-  "closePriceValue": 25.81,
+  "closePrice": "$25.93",
+  "closePriceValue": 25.93,
   "dataFile": "./funds/WISE/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -28,7 +28,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/wise",
-  "generatedAt": "2026-12-25T01:20:54Z",
+  "generatedAt": "2026-12-25T10:15:28Z",
   "history": {
     "asOf": "2026-12-24",
     "asOfDate": "Dec 24, 2026",
@@ -36,7 +36,7 @@
     "pages": [
       "./history/001.json"
     ],
-    "source": "TradingView",
+    "source": "https://query1.finance.yahoo.com/v8/finance/chart/WISE",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "totalRows": 764
   },
@@ -52,12 +52,12 @@
     "totalRows": 46
   },
   "metrics": {
-    "ytd": -33.49,
-    "tr1y": -34.71,
-    "tr3y": -0.5,
+    "ytd": -33.23,
+    "tr1y": -34.46,
+    "tr3y": -0.12,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": -0.17,
+    "cagr3y": -0.04,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -71,28 +71,28 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-23"
+    "performanceAsOf": "2026-12-24"
   },
   "name": "Generative Artificial Intelligence ETF",
   "nav": {
     "asOfDate": "Dec 28, 2026",
-    "display": "$25.81",
+    "display": "$25.89",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 25.81
+    "value": 25.89
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 25.81,
+  "navValue": 25.89,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 23, 2026",
+      "asOfDate": "Dec 24, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -34.71,
+      "yr1": -34.46,
       "yr10": null,
-      "yr3": -0.17,
+      "yr3": -0.04,
       "yr5": null,
-      "ytd": -33.49
+      "ytd": -33.23
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -117,11 +117,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/WISE",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-WISE.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Generative-Artificial-Intelligence-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",

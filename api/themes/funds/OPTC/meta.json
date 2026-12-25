@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 28, 2026",
     "display": "$728.73K",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 728730
   },
   "aumValue": 728730,
   "category": "Thematic",
-  "closePrice": "$24.30",
-  "closePriceValue": 24.3,
+  "closePrice": "$24.82",
+  "closePriceValue": 24.82,
   "dataFile": "./funds/OPTC/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -23,7 +23,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/optc",
-  "generatedAt": "2026-12-25T01:20:51Z",
+  "generatedAt": "2026-12-25T10:15:25Z",
   "history": {
     "asOf": "2026-12-24",
     "asOfDate": "Dec 24, 2026",
@@ -71,12 +71,12 @@
   "name": "Optical ETF",
   "nav": {
     "asOfDate": "Dec 28, 2026",
-    "display": "$24.29",
+    "display": "$24.67",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 24.29
+    "value": 24.67
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 24.29,
+  "navValue": 24.67,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
@@ -112,11 +112,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/OPTC",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-OPTC.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/e151122_Themes%20Optical%20ETF_497K_Web.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.55%",

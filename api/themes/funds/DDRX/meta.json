@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 28, 2026",
     "display": "$489.21K",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 489214
   },
   "aumValue": 489214,
   "category": "Thematic",
-  "closePrice": "$24.41",
-  "closePriceValue": 24.41,
+  "closePrice": "$24.83",
+  "closePriceValue": 24.83,
   "dataFile": "./funds/DDRX/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -23,7 +23,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/ddrx",
-  "generatedAt": "2026-12-25T01:20:47Z",
+  "generatedAt": "2026-12-25T10:15:24Z",
   "history": {
     "asOf": "2026-12-24",
     "asOfDate": "Dec 24, 2026",
@@ -71,12 +71,12 @@
   "name": "Memory ETF",
   "nav": {
     "asOfDate": "Dec 28, 2026",
-    "display": "$24.34",
+    "display": "$24.53",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 24.34
+    "value": 24.53
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 24.34,
+  "navValue": 24.53,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
@@ -112,11 +112,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/DDRX",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-DDRX.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/e151123_Themes%20Memory%20ETF_497K_Web.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.55%",

@@ -9,10 +9,10 @@
   "pageSize": 1000,
   "rows": [
     {
-      "Date": "2026-12-24",
-      "Close": "38.4877",
       "Adj Close": "38.49",
-      "Volume": ""
+      "Close": "38.49",
+      "Date": "2026-12-24",
+      "Volume": "10800"
     },
     {
       "Adj Close": "37.28",

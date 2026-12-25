@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 28, 2026",
     "display": "$27.60M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 27601800
   },
   "aumValue": 27601800,
   "category": "Thematic",
-  "closePrice": "$54.43",
-  "closePriceValue": 54.43,
+  "closePrice": "$54.75",
+  "closePriceValue": 54.75,
   "dataFile": "./funds/GSIB/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/gsib",
-  "generatedAt": "2026-12-25T01:20:49Z",
+  "generatedAt": "2026-12-25T10:15:29Z",
   "history": {
     "asOf": "2026-12-24",
     "asOfDate": "Dec 24, 2026",
@@ -44,7 +44,7 @@
     "pages": [
       "./history/001.json"
     ],
-    "source": "TradingView",
+    "source": "https://query1.finance.yahoo.com/v8/finance/chart/GSIB",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "totalRows": 759
   },
@@ -60,47 +60,47 @@
     "totalRows": 32
   },
   "metrics": {
-    "ytd": 8.93,
-    "tr1y": 7.5,
-    "tr3y": 136.09,
+    "ytd": 9.89,
+    "tr1y": 8.44,
+    "tr3y": 138.16,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 33.16,
+    "cagr3y": 33.54,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 4.49,
-    "dividendYieldText": "4.49%",
-    "distributionYield": 4.49,
-    "distributionYieldText": "4.49%",
-    "yield12M": 4.49,
-    "yield12MText": "4.49%",
+    "dividendYield": 4.45,
+    "dividendYieldText": "4.45%",
+    "distributionYield": 4.45,
+    "distributionYieldText": "4.45%",
+    "yield12M": 4.45,
+    "yield12MText": "4.45%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-23"
+    "performanceAsOf": "2026-12-24"
   },
   "name": "Global Systemically Important Banks ETF",
   "nav": {
     "asOfDate": "Dec 28, 2026",
-    "display": "$54.39",
+    "display": "$54.79",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 54.39
+    "value": 54.79
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 54.39,
+  "navValue": 54.79,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 23, 2026",
+      "asOfDate": "Dec 24, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 7.5,
+      "yr1": 8.44,
       "yr10": null,
-      "yr3": 33.16,
+      "yr3": 33.54,
       "yr5": null,
-      "ytd": 8.93
+      "ytd": 9.89
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -125,11 +125,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/GSIB",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-GSIB.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Global-Systemically-Important-Banks-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",

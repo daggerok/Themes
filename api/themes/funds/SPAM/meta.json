@@ -3,13 +3,13 @@
   "aum": {
     "asOfDate": "Dec 28, 2026",
     "display": "$9.97M",
-    "source": "official Themes ETFs daily holdings CSV",
+    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "value": 9965574
   },
   "aumValue": 9965574,
   "category": "Thematic",
-  "closePrice": "$54.72",
-  "closePriceValue": 54.72,
+  "closePrice": "$54.94",
+  "closePriceValue": 54.94,
   "dataFile": "./funds/SPAM/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-25T01:20:53Z",
+  "generatedAt": "2026-12-25T10:15:26Z",
   "history": {
     "asOf": "2026-12-24",
     "asOfDate": "Dec 24, 2026",
@@ -44,7 +44,7 @@
     "pages": [
       "./history/001.json"
     ],
-    "source": "TradingView",
+    "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPAM",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "totalRows": 764
   },
@@ -60,47 +60,47 @@
     "totalRows": 44
   },
   "metrics": {
-    "ytd": 81.8,
-    "tr1y": 77.45,
-    "tr3y": 110.18,
+    "ytd": 83.45,
+    "tr1y": 79.07,
+    "tr3y": 112.09,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 28.09,
+    "cagr3y": 28.48,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 1.43,
-    "dividendYieldText": "1.43%",
-    "distributionYield": 1.43,
-    "distributionYieldText": "1.43%",
-    "yield12M": 1.43,
-    "yield12MText": "1.43%",
+    "dividendYield": 1.42,
+    "dividendYieldText": "1.42%",
+    "distributionYield": 1.42,
+    "distributionYieldText": "1.42%",
+    "yield12M": 1.42,
+    "yield12MText": "1.42%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-23"
+    "performanceAsOf": "2026-12-24"
   },
   "name": "Cybersecurity ETF",
   "nav": {
     "asOfDate": "Dec 28, 2026",
-    "display": "$54.66",
+    "display": "$54.86",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 54.66
+    "value": 54.86
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 54.66,
+  "navValue": 54.86,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 23, 2026",
+      "asOfDate": "Dec 24, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 77.45,
+      "yr1": 79.07,
       "yr10": null,
-      "yr3": 28.09,
+      "yr3": 28.48,
       "yr5": null,
-      "ytd": 81.8
+      "ytd": 83.45
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -125,11 +125,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/SPAM",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-SPAM.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV",
+    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Cybersecurity-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
+    "retained": {
+      "holdings": true,
+      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
+    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
