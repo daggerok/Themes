@@ -1623,6 +1623,10 @@ async function prepareFund(fund: CatalogFund, config: UpdaterConfig, gate: () =>
   // the returns block travels as one unit: fresh from Yahoo, or entirely the previous publication (cagr included)
   const unruled: Record<string, number | null | undefined> = yahoo ? deriveReturns(yahoo.history) : {
     ...(prior?.returns?.monthEnd ?? {}),
+    // monthEnd holds annualized 3y, 5y and 10y figures, the cumulative ones are kept only in the metrics
+    yr3: asNumber(prior?.metrics?.tr3y),
+    yr5: asNumber(prior?.metrics?.tr5y),
+    yr10: asNumber(prior?.metrics?.tr10y),
     cagr3: asNumber(prior?.metrics?.cagr3y),
     cagr5: asNumber(prior?.metrics?.cagr5y),
     cagr10: asNumber(prior?.metrics?.cagr10y),
@@ -1663,9 +1667,9 @@ async function prepareFund(fund: CatalogFund, config: UpdaterConfig, gate: () =>
         asOfDate: historyManifest?.asOfDate ?? prior?.returns?.monthEnd?.asOfDate ?? null,
         ytd: returns.ytd ?? null,
         yr1: returns.yr1 ?? null,
-        yr3: returns.yr3 ?? null,
-        yr5: returns.yr5 ?? null,
-        yr10: returns.yr10 ?? null,
+        yr3: returns.cagr3 ?? null,
+        yr5: returns.cagr5 ?? null,
+        yr10: returns.cagr10 ?? null,
         sinceInception: null,
         sinceInceptionCumulative: null,
       },
