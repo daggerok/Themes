@@ -1824,14 +1824,15 @@ export async function main(env: Record<string, string | undefined> = process.env
   });
   await Promise.all(workers);
 
-  const allEntries = new Map<string, Record<string, unknown>>(withoutStalePlaceholders(Array.from(previousEntries.values()), live).map((entry) => [sanitizeTicker(entry.ticker), entry] as [string, Record<string, unknown>]));
+  const previousRows = withoutStalePlaceholders(Array.from(previousEntries.values()), live);
+  const allEntries = new Map<string, Record<string, unknown>>(previousRows.map((entry) => [sanitizeTicker(entry.ticker), entry] as [string, Record<string, unknown>]));
   const catalogTickers = new Set(catalog.map((fund) => fund.ticker));
   const officialCatalog = !config.skipThemes && catalogLabel.startsWith('official');
   // a closed fund keeps its row and files when the live catalog no longer lists it
-  const gone = Array.from(previousEntries.keys()).filter((ticker) => !catalogTickers.has(ticker) && !closedFund(CLOSED_FUNDS, ticker));
-  // a fresh official catalog is authoritative, unless it looks truncated (fewer than half of the published funds)
-  const dropped = officialCatalog && gone.length > 0 && catalog.length * 2 >= previousEntries.size ? gone : [];
-  if (officialCatalog && gone.length && !dropped.length) console.warn(`[ catalog   ] ${gone.length} published fund(s) missing from a much smaller official catalog; keeping them: ${gone.join(', ')}`);
+  const gone = previousRows.map((entry) => sanitizeTicker(entry.ticker)).filter((ticker) => !catalogTickers.has(ticker) && !closedFund(CLOSED_FUNDS, ticker));
+  // a fresh official catalog removes a fund only when a handful vanished (3 or 2%): a partly parsed page must never delete funds
+  const dropped = officialCatalog && gone.length <= Math.max(3, Math.floor(previousRows.length * 0.02)) ? gone : [];
+  if (officialCatalog && gone.length && !dropped.length) console.warn(`[ catalog   ] ${gone.length} published funds are missing from the official catalog, more than one run may remove; keeping them: ${gone.join(', ')}`);
   for (const ticker of dropped) {
     allEntries.delete(ticker);
     await rm(path.join(API_ROOT, 'funds', ticker), { recursive: true, force: true });

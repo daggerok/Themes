@@ -713,15 +713,18 @@ describe('pipeline 3', () => {
     expect(String(await noMeta.run(() => blocked(), { TICKERS: 'BOTT' }))).toContain('nothing could be refreshed');
   });
 
-  test('a fund dropped from the official catalog leaves the feed, a much smaller catalog is not trusted', async () => {
-    const rows = [{ t: 'AAA', days: 400 }, { t: 'BBB', days: 400 }, { t: 'CCC', days: 400 }];
+  test('a fund dropped from the official catalog leaves the feed, a catalog missing many funds removes none', async () => {
+    const names = ['AAA', 'BBB', 'CCC', 'DDD', 'EEE', 'FFF', 'GGG', 'HHH', 'III', 'JJJ', 'KKK', 'LLL', 'MMM'];
+    const rows = names.map((t) => ({ t, days: 400 }));
     const box = repo();
     await box.run(feed(rows), live);
-    await box.run(feed(rows.slice(0, 1)), live);
-    expect(box.tickers()).toEqual(['AAA', 'BBB', 'CCC']);
-    await box.run(feed(rows.slice(0, 2)), live);
-    expect(box.tickers()).toEqual(['AAA', 'BBB']);
-    expect(existsSync(path.join(box.api, 'funds/CCC'))).toBe(false);
+    // 7 of 13 is still half of the catalog: the other 6 keep their rows and files
+    await box.run(feed(rows.slice(0, 7)), live);
+    expect(box.tickers()).toEqual(names);
+    expect(existsSync(path.join(box.api, 'funds/MMM'))).toBe(true);
+    await box.run(feed(rows.slice(0, 12)), live);
+    expect(box.tickers()).toEqual(names.slice(0, 12));
+    expect(existsSync(path.join(box.api, 'funds/MMM'))).toBe(false);
   });
 
   test('N-PORT (shared reader): primary_doc.xml from the trust folder, own series only, an older filing never replaces published holdings, a newer one does', async () => {
@@ -909,7 +912,7 @@ describe('pipeline 5', () => {
 
   test('TICKERS outside the live catalog stops the run before any fund request; a stale catalog-only row is dropped (Q27)', async () => {
     const box = repo();
-    expect(await box.run(feed(['AAA', 'BBB', 'CCC'].map((t) => ({ t, days: 0 }))))).toBeNull();
+    expect(await box.run(feed(['AAA', 'BBB', 'CCC', 'DDD', 'EEE'].map((t) => ({ t, days: 0 }))))).toBeNull();
     const index = box.json('index.json');
     index.funds.push(skeletonEntry({ ticker: 'NOPE', name: 'NOPE', category: 'Thematic', navValue: null, closePriceValue: null, terValue: null, fundPage: 'https://themesetfs.com/etfs/nope' }));
     writeFileSync(path.join(box.api, 'index.json'), JSON.stringify(index));
@@ -922,7 +925,7 @@ describe('pipeline 5', () => {
     expect(box.calls.map((call) => call.url)).toEqual(['https://themesetfs.com/etfs']);
     expect(snapshot()).toEqual(before);
     expect(await box.run(truncated)).toBeNull();
-    expect(box.tickers()).toEqual(['AAA', 'BBB', 'CCC']);
+    expect(box.tickers()).toEqual(['AAA', 'BBB', 'CCC', 'DDD', 'EEE']);
   });
 
   test('NEW FUNDS announces a fund on its first successful publish, a failed new fund as not published yet (Q28)', async () => {
