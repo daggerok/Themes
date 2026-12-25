@@ -34,15 +34,15 @@
   "fundPage": "https://themesetfs.com/etfs/uran",
   "generatedAt": "2026-12-25T01:20:53Z",
   "history": {
-    "asOf": "2026-12-23",
-    "asOfDate": "Dec 23, 2026",
+    "asOf": "2026-12-24",
+    "asOfDate": "Dec 24, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
-    "source": "https://query1.finance.yahoo.com/v8/finance/chart/URAN",
+    "source": "TradingView",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 565
+    "totalRows": 566
   },
   "holdings": {
     "asOf": "2026-12-28",

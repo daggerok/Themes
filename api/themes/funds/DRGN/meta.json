@@ -30,15 +30,15 @@
   "fundPage": "https://themesetfs.com/etfs/drgn",
   "generatedAt": "2026-12-25T01:20:49Z",
   "history": {
-    "asOf": "2026-12-23",
-    "asOfDate": "Dec 23, 2026",
+    "asOf": "2026-12-24",
+    "asOfDate": "Dec 24, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
-    "source": "https://query1.finance.yahoo.com/v8/finance/chart/DRGN",
+    "source": "TradingView",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 365
+    "totalRows": 366
   },
   "holdings": {
     "asOf": "2026-12-28",
