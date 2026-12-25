@@ -556,6 +556,23 @@ describe('pipeline', () => {
     expect(box.logs.join('\n')).not.toContain('gmail.com');
   });
 
+  test('returns.monthEnd 3y, 5y and 10y are annualized (CAGR), the metrics keep the cumulative totals, also when retained', async () => {
+    const box = repo();
+    const rows = [{ t: 'BOTT', days: 4300 }];
+    expect(await box.run(feed(rows), { ...live, TICKERS: 'BOTT' })).toBeNull();
+    const check = () => {
+      const { returns, metrics } = box.json('funds/BOTT/meta.json');
+      expect([returns.monthEnd.yr3, returns.monthEnd.yr5, returns.monthEnd.yr10]).toEqual([metrics.cagr3y, metrics.cagr5y, metrics.cagr10y]);
+      expect(metrics.tr3y).toBeGreaterThan(metrics.cagr3y);
+      return metrics;
+    };
+    const fresh = check();
+    // Yahoo is gone: the retained block must not turn the annualized monthEnd figures into total returns
+    expect(await box.run(feed(rows, (url) => (/chart\//.test(url) ? new Response('gone', { status: 404 }) : null)), { ...live, TICKERS: 'BOTT' })).toBeNull();
+    const retained = check();
+    expect([retained.tr3y, retained.tr5y, retained.tr10y]).toEqual([fresh.tr3y, fresh.tr5y, fresh.tr10y]);
+  });
+
   test('a one-ticker run keeps every other row and file', async () => {
     const rows = ['AAA', 'BBB', 'CCC'].map((t) => ({ t, days: 400 }));
     const box = repo();
