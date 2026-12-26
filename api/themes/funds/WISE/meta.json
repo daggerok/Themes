@@ -8,8 +8,8 @@
   },
   "aumValue": 16633024,
   "category": "Thematic",
-  "closePrice": "$25.93",
-  "closePriceValue": 25.93,
+  "closePrice": "$26.02",
+  "closePriceValue": 26.02,
   "dataFile": "./funds/WISE/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -28,7 +28,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/wise",
-  "generatedAt": "2026-12-25T10:15:28Z",
+  "generatedAt": "2026-12-26T09:44:28Z",
   "history": {
     "asOf": "2026-12-24",
     "asOfDate": "Dec 24, 2026",
@@ -53,11 +53,11 @@
   },
   "metrics": {
     "ytd": -33.23,
-    "tr1y": -34.46,
-    "tr3y": -0.12,
+    "tr1y": -34.24,
+    "tr3y": -1.48,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": -0.04,
+    "cagr3y": -0.5,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -76,21 +76,21 @@
   "name": "Generative Artificial Intelligence ETF",
   "nav": {
     "asOfDate": "Dec 28, 2026",
-    "display": "$25.89",
+    "display": "$25.99",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 25.89
+    "value": 25.99
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 25.89,
+  "navValue": 25.99,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 24, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -34.46,
+      "yr1": -34.24,
       "yr10": null,
-      "yr3": -0.04,
+      "yr3": -0.5,
       "yr5": null,
       "ytd": -33.23
     },
