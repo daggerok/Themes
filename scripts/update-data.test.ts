@@ -1,8 +1,9 @@
 /// <reference types="bun" />
+import { pathToFileURL } from 'node:url';
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, utimesSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import path from 'node:path';
+import * as path from 'node:path';
 import {
   CLOSED_FUNDS, CONTROL_NAMES, HOLDINGS_GUARD_RELAX, HttpError, PROXY_PREFIX, PROXY_SLEEP_MS, RETURNS_BASIS,
   calculateReturn, closedFund, createProxyGate, createRequestGate, deriveReturns, dividendYieldBasisFor, emptyMetrics, fetchOfficialText, fetchWithRetry,
@@ -18,7 +19,7 @@ import {
 // ---------------------------------------------------------------------------
 // Shared setup: clean environment, pinned TZ, restored fetch / cwd / exit code / console / clock
 // ---------------------------------------------------------------------------
-const scriptsDir = new URL('.', import.meta.url).pathname;
+const scriptsDir = new URL('.', pathToFileURL(__filename).href).pathname;
 const file = JSON.parse(readFileSync(path.join(scriptsDir, 'update-data.config.json'), 'utf8')) as Record<string, string>;
 const realFetch = globalThis.fetch;
 const realCwd = process.cwd();
@@ -158,7 +159,7 @@ describe('controls 2', () => {
     expect([parseAumRange('micro'), parseAumRange('10M:2B')]).toEqual([{ min: 10e6, max: 300e6 }, { min: 10e6, max: 2e9 }]);
     expect([parseRange('0:0.35', 'TER'), parseRange(':', 'TER')]).toEqual([{ min: 0, max: 0.35 }, undefined]);
     const config = readConfig({ TICKERS: 'bott, clod AUMI', MAX_FETCHES: '3', REQUEST_SLEEP: '1', CONCURRENCY: '2', DIVIDEND_YIELD: '0:5', TOTAL_RETURN_1Y: '-100:100' });
-    expect([...config.tickers]).toEqual(['BOTT', 'CLOD', 'AUMI']);
+    expect(Array.from(config.tickers)).toEqual(['BOTT', 'CLOD', 'AUMI']);
     expect([config.maxFetches, config.dividendYieldRange, config.totalReturnRanges['1Y']]).toEqual([3, { min: 0, max: 5 }, { min: -100, max: 100 }]);
     expect(readConfig(resolveControls({ HISTORY_RANGE: '5Y' })).historyRange).toBe('5y');
   });
