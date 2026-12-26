@@ -12,11 +12,11 @@
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { appendFile, mkdir, readFile, readdir, rename, rm, writeFile } from 'node:fs/promises';
-import path from 'node:path';
+import * as path from 'node:path';
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // --- TLS trust store (identical in every ETF repo) ---
 const SYSTEM_CA_MARKER = 'ETF_UPDATER_SYSTEM_CA';
@@ -275,11 +275,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -462,7 +462,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -606,7 +606,7 @@ export function parseThemesCatalog(html: string): CatalogFund[] {
       prospectus: readField(piece, 'product_prospectus') || undefined,
     });
   }
-  return [...new Map(results.map((fund) => [fund.ticker, fund])).values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(new Map(results.map((fund) => [fund.ticker, fund])).values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 
 /** Strips the r.jina.ai preamble ("Title:", "URL Source:", "Markdown Content:"). */
@@ -644,7 +644,7 @@ export function parseThemesCatalogMarkdown(markdown: string): CatalogFund[] {
       prospectus: (cells[7] && link(cells[7])?.url) || undefined,
     });
   }
-  return [...new Map(results.map((fund) => [fund.ticker, fund])).values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(new Map(results.map((fund) => [fund.ticker, fund])).values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 
 export function parseThemesHoldingsCsv(text: string): ParsedHoldings {
@@ -961,7 +961,7 @@ export type ControlName = (typeof CONTROL_NAMES)[number];
 // environment layer; the plain name wins when both are set, and an explicitly empty alias counts as set.
 export const ENV_ALIASES: Record<string, string[]> = { HISTORY_PAGE_SIZE: ['HISTORICAL_PAGE_SIZE'] };
 export const envNames = (key: string): string[] => [key, `THEMES_${key}`, ...(ENV_ALIASES[key] ?? [])];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 
 export function resolveControls(
   file: unknown = {},
@@ -1839,7 +1839,7 @@ export async function main(env: Record<string, string | undefined> = process.env
   }
   if (dropped.length) console.log(`[ catalog   ] DROPPED FUNDS (no longer in the official catalog): ${dropped.join(', ')}`);
   for (const fund of catalog) if (!allEntries.has(fund.ticker)) allEntries.set(fund.ticker, skeletonEntry(fund));
-  for (const [ticker, entry] of allEntries) {
+  for (const [ticker, entry] of Array.from(allEntries)) {
     if (updates.has(ticker)) continue;
     const stored = await readJson<Record<string, any>>(path.join(API_ROOT, 'funds', ticker, 'meta.json'));
     // a catalog-only row (dataFile null) is never published state: while the fund has no meta.json it is rebuilt from the live catalog
@@ -1851,7 +1851,7 @@ export async function main(env: Record<string, string | undefined> = process.env
     // a row without a published meta.json has no data file (the hub tolerates null) and no returns to show
     allEntries.set(ticker, stored ? { ...entry, metrics } : { ...entry, dataFile: null, metrics: emptyMetrics() });
   }
-  for (const [ticker, entry] of updates) allEntries.set(ticker, entry);
+  for (const [ticker, entry] of Array.from(updates)) allEntries.set(ticker, entry);
   // the 52-week range and the swing metrics of every row from its published history pages (shared range-52w and swing blocks),
   // the dividend and the benchmark metrics, the price ranges of ranges.json and the candles of candles.json from one Yahoo daily chart per fund this run
   // updated (shared dividends, benchmark, price-ranges and candles blocks); the SPY and QQQ charts are read once per run before any fund chart
@@ -1920,7 +1920,7 @@ export async function main(env: Record<string, string | undefined> = process.env
   }
 }
 
-if (import.meta.main) {
+if (require.main === module) {
   main().catch((error) => {
     console.error(`[ fatal     ] ${error instanceof Error ? error.message : String(error)}`);
     process.exit(1);
