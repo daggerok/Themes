@@ -11,6 +11,12 @@
     {
       "Adj Close": "28.30",
       "Close": "28.30",
+      "Date": "2026-12-31",
+      "Volume": "5268"
+    },
+    {
+      "Adj Close": "28.30",
+      "Close": "28.30",
       "Date": "2026-12-30",
       "Volume": "7900"
     },
@@ -3424,5 +3430,5 @@
     }
   ],
   "ticker": "URAN",
-  "totalRows": 569
+  "totalRows": 570
 }

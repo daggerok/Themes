@@ -8,8 +8,8 @@
   },
   "aumValue": 16397184,
   "category": "Thematic",
-  "closePrice": "$25.61",
-  "closePriceValue": 25.61,
+  "closePrice": "$25.32",
+  "closePriceValue": 25.32,
   "dataFile": "./funds/WISE/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -28,17 +28,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/wise",
-  "generatedAt": "2026-12-31T10:35:10Z",
+  "generatedAt": "2026-12-31T20:30:31Z",
   "history": {
-    "asOf": "2026-12-30",
-    "asOfDate": "Dec 30, 2026",
+    "asOf": "2026-12-31",
+    "asOfDate": "Dec 31, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/WISE",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 767
+    "totalRows": 768
   },
   "holdings": {
     "asOf": "2026-12-30",
@@ -52,12 +52,12 @@
     "totalRows": 46
   },
   "metrics": {
-    "ytd": -35.03,
-    "tr1y": -35.03,
-    "tr3y": -3.36,
+    "ytd": -36.28,
+    "tr1y": -36.28,
+    "tr3y": -5.23,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": -1.13,
+    "cagr3y": -1.77,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -71,28 +71,28 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-30"
+    "performanceAsOf": "2026-12-31"
   },
   "name": "Generative Artificial Intelligence ETF",
   "nav": {
     "asOfDate": "Dec 30, 2026",
-    "display": "$25.62",
+    "display": "$25.35",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 25.62
+    "value": 25.35
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 25.62,
+  "navValue": 25.35,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 30, 2026",
+      "asOfDate": "Dec 31, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -35.03,
+      "yr1": -36.28,
       "yr10": null,
-      "yr3": -1.13,
+      "yr3": -1.77,
       "yr5": null,
-      "ytd": -35.03
+      "ytd": -36.28
     },
     "quarterEnd": {
       "asOfDate": null,

@@ -8,8 +8,8 @@
   },
   "aumValue": 10238310,
   "category": "Thematic",
-  "closePrice": "$57.02",
-  "closePriceValue": 57.02,
+  "closePrice": "$59.38",
+  "closePriceValue": 59.38,
   "dataFile": "./funds/SPAM/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -36,17 +36,17 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-31T10:35:07Z",
+  "generatedAt": "2026-12-31T20:30:35Z",
   "history": {
-    "asOf": "2026-12-30",
-    "asOfDate": "Dec 30, 2026",
+    "asOf": "2026-12-31",
+    "asOfDate": "Dec 31, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPAM",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 767
+    "totalRows": 768
   },
   "holdings": {
     "asOf": "2026-12-30",
@@ -60,47 +60,47 @@
     "totalRows": 44
   },
   "metrics": {
-    "ytd": 96.49,
-    "tr1y": 96.49,
-    "tr3y": 127.86,
+    "ytd": 94.08,
+    "tr1y": 94.08,
+    "tr3y": 125.06,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 31.59,
+    "cagr3y": 31.05,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 1.37,
-    "dividendYieldText": "1.37%",
-    "distributionYield": 1.37,
-    "distributionYieldText": "1.37%",
-    "yield12M": 1.37,
-    "yield12MText": "1.37%",
+    "dividendYield": 1.32,
+    "dividendYieldText": "1.32%",
+    "distributionYield": 1.32,
+    "distributionYieldText": "1.32%",
+    "yield12M": 1.32,
+    "yield12MText": "1.32%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-30"
+    "performanceAsOf": "2026-12-31"
   },
   "name": "Cybersecurity ETF",
   "nav": {
     "asOfDate": "Dec 30, 2026",
-    "display": "$56.88",
+    "display": "$59.30",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 56.88
+    "value": 59.3
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 56.88,
+  "navValue": 59.3,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 30, 2026",
+      "asOfDate": "Dec 31, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 96.49,
+      "yr1": 94.08,
       "yr10": null,
-      "yr3": 31.59,
+      "yr3": 31.05,
       "yr5": null,
-      "ytd": 96.49
+      "ytd": 94.08
     },
     "quarterEnd": {
       "asOfDate": null,
