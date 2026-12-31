@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/clod",
-  "generatedAt": "2026-12-31T20:30:11Z",
+  "generatedAt": "2026-12-31T22:38:56Z",
   "history": {
     "asOf": "2026-12-31",
     "asOfDate": "Dec 31, 2026",
@@ -56,12 +56,12 @@
     "totalRows": 57
   },
   "metrics": {
-    "ytd": 2.94,
-    "tr1y": 2.94,
-    "tr3y": 33.97,
+    "ytd": 3.22,
+    "tr1y": 3.22,
+    "tr3y": 34.34,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 10.24,
+    "cagr3y": 10.34,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -92,11 +92,11 @@
       "asOfDate": "Dec 31, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 2.94,
+      "yr1": 3.22,
       "yr10": null,
-      "yr3": 10.24,
+      "yr3": 10.34,
       "yr5": null,
-      "ytd": 2.94
+      "ytd": 3.22
     },
     "quarterEnd": {
       "asOfDate": null,

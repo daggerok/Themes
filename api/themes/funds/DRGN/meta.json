@@ -28,7 +28,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/drgn",
-  "generatedAt": "2026-12-31T20:30:19Z",
+  "generatedAt": "2026-12-31T22:39:07Z",
   "history": {
     "asOf": "2026-12-31",
     "asOfDate": "Dec 31, 2026",
@@ -52,8 +52,8 @@
     "totalRows": 24
   },
   "metrics": {
-    "ytd": -22.12,
-    "tr1y": -22.12,
+    "ytd": -21.84,
+    "tr1y": -21.84,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -88,11 +88,11 @@
       "asOfDate": "Dec 31, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -22.12,
+      "yr1": -21.84,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -22.12
+      "ytd": -21.84
     },
     "quarterEnd": {
       "asOfDate": null,

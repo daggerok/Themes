@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/gsib",
-  "generatedAt": "2026-12-31T20:30:20Z",
+  "generatedAt": "2026-12-31T22:39:08Z",
   "history": {
     "asOf": "2026-12-31",
     "asOfDate": "Dec 31, 2026",
@@ -60,12 +60,12 @@
     "totalRows": 32
   },
   "metrics": {
-    "ytd": 8.06,
-    "tr1y": 8.06,
-    "tr3y": 132.09,
+    "ytd": 8.38,
+    "tr1y": 8.38,
+    "tr3y": 132.78,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 32.4,
+    "cagr3y": 32.53,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
@@ -96,11 +96,11 @@
       "asOfDate": "Dec 31, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 8.06,
+      "yr1": 8.38,
       "yr10": null,
-      "yr3": 32.4,
+      "yr3": 32.53,
       "yr5": null,
-      "ytd": 8.06
+      "ytd": 8.38
     },
     "quarterEnd": {
       "asOfDate": null,
