@@ -14,106 +14,106 @@
     {
       "Asset Category": "Financials",
       "Identifier": "B60LZR6",
-      "Market Value": "$998731.65",
+      "Market Value": "$998980.16",
       "Name": "Agricultural Bank of China Ltd",
       "Shares Held": "1,115,229",
       "Ticker": "1288 HK",
-      "Weight": "3.62%"
+      "Weight": "3.63%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "B0B8Z29",
-      "Market Value": "$1003424.47",
+      "Market Value": "$1004244.74",
       "Name": "Bank of Communications Co Ltd",
       "Shares Held": "894,337",
       "Ticker": "3328 HK",
-      "Weight": "3.64%"
+      "Weight": "3.65%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "B154564",
-      "Market Value": "$994582.66",
+      "Market Value": "$994017.36",
       "Name": "Bank of China Ltd",
       "Shares Held": "1,273,919",
       "Ticker": "3988 HK",
-      "Weight": "3.60%"
+      "Weight": "3.61%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "B0LMTQ3",
-      "Market Value": "$983633.24",
+      "Market Value": "$989527.05",
       "Name": "China Construction Bank Corp",
       "Shares Held": "737,852",
       "Ticker": "939 HK",
-      "Weight": "3.56%"
+      "Weight": "3.60%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "7262610",
-      "Market Value": "$983577.36",
+      "Market Value": "$987001.53",
       "Name": "Credit Agricole SA",
       "Shares Held": "58,429",
       "Ticker": "ACA FP",
-      "Weight": "3.56%"
+      "Weight": "3.59%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "060505104",
-      "Market Value": "$974812.80",
+      "Market Value": "$969471.36",
       "Name": "Bank of America Corp",
       "Shares Held": "20,544",
       "Ticker": "BAC",
-      "Weight": "3.53%"
+      "Weight": "3.52%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "06738E204",
-      "Market Value": "$977934.48",
+      "Market Value": "$971886.36",
       "Name": "Barclays PLC",
       "Shares Held": "46,524",
       "Ticker": "BCS",
-      "Weight": "3.54%"
+      "Weight": "3.53%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "05565A202",
-      "Market Value": "$998200.00",
+      "Market Value": "$997735.00",
       "Name": "BNP Paribas SA",
       "Shares Held": "19,375",
       "Ticker": "BNPQY",
-      "Weight": "3.62%"
+      "Weight": "3.63%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "064058100",
-      "Market Value": "$964309.56",
+      "Market Value": "$962951.76",
       "Name": "Bank of New York Mellon Corp/The",
       "Shares Held": "6,789",
       "Ticker": "BNY",
-      "Weight": "3.49%"
+      "Weight": "3.50%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "172967424",
-      "Market Value": "$979568.38",
+      "Market Value": "$974854.72",
       "Name": "Citigroup Inc",
       "Shares Held": "8,729",
       "Ticker": "C",
-      "Weight": "3.55%"
+      "Weight": "3.54%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "D18190898",
-      "Market Value": "$1000423.20",
+      "Market Value": "$1003464.00",
       "Name": "Deutsche Bank AG",
       "Shares Held": "30,408",
       "Ticker": "DB",
-      "Weight": "3.62%"
+      "Weight": "3.65%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHEUR",
-      "Market Value": "$919.63",
+      "Market Value": "$912.67",
       "Name": "EURO",
       "Shares Held": "858.79",
       "Ticker": "EUR",
@@ -131,25 +131,25 @@
     {
       "Asset Category": "Financials",
       "Identifier": "5966516",
-      "Market Value": "$996673.95",
+      "Market Value": "$1002842.84",
       "Name": "Societe Generale SA",
       "Shares Held": "13,300",
       "Ticker": "GLE FP",
-      "Weight": "3.61%"
+      "Weight": "3.64%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "38141G104",
-      "Market Value": "$946164.45",
+      "Market Value": "$939731.10",
       "Name": "Goldman Sachs Group Inc/The",
       "Shares Held": "1,155",
       "Ticker": "GS",
-      "Weight": "3.43%"
+      "Weight": "3.41%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHHKD",
-      "Market Value": "$-1419.65",
+      "Market Value": "$-1420.00",
       "Name": "HONG KONG DOLLAR",
       "Shares Held": "-11,128.43",
       "Ticker": "HKD",
@@ -158,16 +158,16 @@
     {
       "Asset Category": "Financials",
       "Identifier": "404280406",
-      "Market Value": "$979968.18",
+      "Market Value": "$971844.48",
       "Name": "HSBC Holdings PLC",
       "Shares Held": "12,498",
       "Ticker": "HSBC",
-      "Weight": "3.55%"
+      "Weight": "3.53%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "455807107",
-      "Market Value": "$993406.66",
+      "Market Value": "$991219.07",
       "Name": "Industrial & Commercial Bank of China Ltd",
       "Shares Held": "48,613",
       "Ticker": "IDCBY",
@@ -180,16 +180,16 @@
       "Name": "ING Groep NV",
       "Shares Held": "33,699",
       "Ticker": "ING",
-      "Weight": "3.59%"
+      "Weight": "3.60%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "46625H100",
-      "Market Value": "$982782.50",
+      "Market Value": "$981804.45",
       "Name": "JPMORGAN CHASE & CO.",
       "Shares Held": "3,155",
       "Ticker": "JPM",
-      "Weight": "3.56%"
+      "Weight": "3.57%"
     },
     {
       "Asset Category": "Financials",
@@ -198,21 +198,21 @@
       "Name": "Mizuho Financial Group Inc",
       "Shares Held": "104,542",
       "Ticker": "MFG",
-      "Weight": "3.55%"
+      "Weight": "3.56%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "617446448",
-      "Market Value": "$957145.50",
+      "Market Value": "$946533.25",
       "Name": "Morgan Stanley",
       "Shares Held": "5,675",
       "Ticker": "MS",
-      "Weight": "3.47%"
+      "Weight": "3.44%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "606822104",
-      "Market Value": "$954760.80",
+      "Market Value": "$952755.00",
       "Name": "Mitsubishi UFJ Financial Group Inc",
       "Shares Held": "50,145",
       "Ticker": "MUFG",
@@ -221,34 +221,34 @@
     {
       "Asset Category": "Financials",
       "Identifier": "780087102",
-      "Market Value": "$955099.00",
+      "Market Value": "$955463.84",
       "Name": "Royal Bank of Canada",
       "Shares Held": "5,212",
       "Ticker": "RY",
-      "Weight": "3.46%"
+      "Weight": "3.47%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "05964H105",
-      "Market Value": "$993413.45",
+      "Market Value": "$987340.18",
       "Name": "Banco Santander SA",
       "Shares Held": "86,761",
       "Ticker": "SAN",
-      "Weight": "3.60%"
+      "Weight": "3.59%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "853254100",
-      "Market Value": "$993011.04",
+      "Market Value": "$971462.88",
       "Name": "Standard Chartered PLC",
       "Shares Held": "19,952",
       "Ticker": "SCBFY",
-      "Weight": "3.60%"
+      "Weight": "3.53%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "86562M209",
-      "Market Value": "$963599.22",
+      "Market Value": "$960117.38",
       "Name": "Sumitomo Mitsui Financial Group Inc",
       "Shares Held": "43,523",
       "Ticker": "SMFG",
@@ -257,16 +257,16 @@
     {
       "Asset Category": "Financials",
       "Identifier": "857477103",
-      "Market Value": "$970231.38",
+      "Market Value": "$960395.89",
       "Name": "State Street Corp",
       "Shares Held": "6,109",
       "Ticker": "STT",
-      "Weight": "3.52%"
+      "Weight": "3.49%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "891160509",
-      "Market Value": "$954376.80",
+      "Market Value": "$953508.00",
       "Name": "Toronto-Dominion Bank/The",
       "Shares Held": "8,688",
       "Ticker": "TD",
@@ -275,27 +275,27 @@
     {
       "Asset Category": "Financials",
       "Identifier": "H42097107",
-      "Market Value": "$974655.36",
+      "Market Value": "$973993.23",
       "Name": "UBS Group AG",
       "Shares Held": "22,071",
       "Ticker": "UBS",
-      "Weight": "3.53%"
+      "Weight": "3.54%"
     },
     {
       "Asset Category": "Financials",
       "Identifier": "949746101",
-      "Market Value": "$987700.64",
+      "Market Value": "$981391.43",
       "Name": "Wells Fargo & Co",
       "Shares Held": "12,371",
       "Ticker": "WFC",
-      "Weight": "3.58%"
+      "Weight": "3.57%"
     },
     {
       "Asset Category": "Money Market",
       "Identifier": "Cash&Other",
-      "Market Value": "$88666.98",
+      "Market Value": "$88174.50",
       "Name": "Cash & Other",
-      "Shares Held": "88,666.98",
+      "Shares Held": "88,174.5",
       "Ticker": "Cash&Other",
       "Weight": "0.32%"
     }

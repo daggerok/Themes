@@ -1,15 +1,15 @@
 {
-  "asOfDate": "Dec 28, 2026",
+  "asOfDate": "Dec 30, 2026",
   "aum": {
-    "asOfDate": "Dec 28, 2026",
-    "display": "$8.07M",
-    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
-    "value": 8067288
+    "asOfDate": "Dec 30, 2026",
+    "display": "$7.94M",
+    "source": "official Themes ETFs daily holdings CSV",
+    "value": 7944360
   },
-  "aumValue": 8067288,
+  "aumValue": 7944360,
   "category": "Commodities",
-  "closePrice": "$33.70",
-  "closePriceValue": 33.7,
+  "closePrice": "$32.89",
+  "closePriceValue": 32.89,
   "dataFile": "./funds/COPA/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,21 +32,21 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/copa",
-  "generatedAt": "2026-12-25T10:15:19Z",
+  "generatedAt": "2026-12-30T23:36:59Z",
   "history": {
-    "asOf": "2026-12-24",
-    "asOfDate": "Dec 24, 2026",
+    "asOf": "2026-12-30",
+    "asOfDate": "Dec 30, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/COPA",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 566
+    "totalRows": 569
   },
   "holdings": {
-    "asOf": "2026-12-28",
-    "asOfDate": "Dec 28, 2026",
+    "asOf": "2026-12-30",
+    "asOfDate": "Dec 30, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -56,8 +56,8 @@
     "totalRows": 57
   },
   "metrics": {
-    "ytd": -22.03,
-    "tr1y": -21.23,
+    "ytd": -24.83,
+    "tr1y": -25.35,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -75,28 +75,28 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-24"
+    "performanceAsOf": "2026-12-30"
   },
   "name": "Copper Miners ETF",
   "nav": {
-    "asOfDate": "Dec 28, 2026",
-    "display": "$33.50",
+    "asOfDate": "Dec 30, 2026",
+    "display": "$33.10",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 33.5
+    "value": 33.1
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 33.5,
+  "navValue": 33.1,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 24, 2026",
+      "asOfDate": "Dec 30, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -21.23,
+      "yr1": -25.35,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -22.03
+      "ytd": -24.83
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -110,7 +110,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 28, 2026",
+    "asOfDate": "Dec 30, 2026",
     "display": "240,000",
     "value": 240000
   },
@@ -121,19 +121,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/COPA",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-COPA.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
+    "holdingsSource": "official Themes ETFs daily holdings CSV",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Copper-Miners-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
-    "retained": {
-      "holdings": true,
-      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
-    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "COPA",
-  "totalNetAssets": 8067288
+  "totalNetAssets": 7944360
 }

@@ -1,15 +1,15 @@
 {
-  "asOfDate": "Dec 28, 2026",
+  "asOfDate": "Dec 30, 2026",
   "aum": {
-    "asOfDate": "Dec 28, 2026",
-    "display": "$19.70M",
-    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
-    "value": 19703592
+    "asOfDate": "Dec 30, 2026",
+    "display": "$19.18M",
+    "source": "official Themes ETFs daily holdings CSV",
+    "value": 19177152
   },
-  "aumValue": 19703592,
+  "aumValue": 19177152,
   "category": "Commodities",
-  "closePrice": "$81.29",
-  "closePriceValue": 81.29,
+  "closePrice": "$79.25",
+  "closePriceValue": 79.25,
   "dataFile": "./funds/AUMI/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -36,21 +36,21 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/aumi",
-  "generatedAt": "2026-12-25T10:15:12Z",
+  "generatedAt": "2026-12-30T23:36:55Z",
   "history": {
-    "asOf": "2026-12-24",
-    "asOfDate": "Dec 24, 2026",
+    "asOf": "2026-12-30",
+    "asOfDate": "Dec 30, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/AUMI",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 761
+    "totalRows": 764
   },
   "holdings": {
-    "asOf": "2026-12-28",
-    "asOfDate": "Dec 28, 2026",
+    "asOf": "2026-12-30",
+    "asOfDate": "Dec 30, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -60,47 +60,47 @@
     "totalRows": 34
   },
   "metrics": {
-    "ytd": -8.93,
-    "tr1y": -12.49,
-    "tr3y": 203.85,
+    "ytd": -13.19,
+    "tr1y": -13.93,
+    "tr3y": 199.5,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 44.84,
+    "cagr3y": 44.14,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 2.09,
-    "dividendYieldText": "2.09%",
-    "distributionYield": 2.09,
-    "distributionYieldText": "2.09%",
-    "yield12M": 2.09,
-    "yield12MText": "2.09%",
+    "dividendYield": 2.12,
+    "dividendYieldText": "2.12%",
+    "distributionYield": 2.12,
+    "distributionYieldText": "2.12%",
+    "yield12M": 2.12,
+    "yield12MText": "2.12%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-24"
+    "performanceAsOf": "2026-12-30"
   },
   "name": "Gold Miners ETF",
   "nav": {
-    "asOfDate": "Dec 28, 2026",
-    "display": "$80.98",
+    "asOfDate": "Dec 30, 2026",
+    "display": "$79.90",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 80.98
+    "value": 79.9
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 80.98,
+  "navValue": 79.9,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 24, 2026",
+      "asOfDate": "Dec 30, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -12.49,
+      "yr1": -13.93,
       "yr10": null,
-      "yr3": 44.84,
+      "yr3": 44.14,
       "yr5": null,
-      "ytd": -8.93
+      "ytd": -13.19
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -114,7 +114,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 28, 2026",
+    "asOfDate": "Dec 30, 2026",
     "display": "240,000",
     "value": 240000
   },
@@ -125,19 +125,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/AUMI",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-AUMI.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
+    "holdingsSource": "official Themes ETFs daily holdings CSV",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Gold-Miners-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
-    "retained": {
-      "holdings": true,
-      "reason": "official holdings unavailable: HTTP 403; proxy: HTTP 422"
-    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "AUMI",
-  "totalNetAssets": 19703592
+  "totalNetAssets": 19177152
 }

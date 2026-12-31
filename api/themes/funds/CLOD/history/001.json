@@ -9,6 +9,24 @@
   "pageSize": 1000,
   "rows": [
     {
+      "Adj Close": "33.24",
+      "Close": "33.24",
+      "Date": "2026-12-30",
+      "Volume": "26"
+    },
+    {
+      "Adj Close": "33.02",
+      "Close": "33.02",
+      "Date": "2026-12-29",
+      "Volume": "31400"
+    },
+    {
+      "Adj Close": "32.92",
+      "Close": "32.92",
+      "Date": "2026-12-28",
+      "Volume": "100"
+    },
+    {
       "Adj Close": "33.06",
       "Close": "33.06",
       "Date": "2026-12-24",
@@ -4564,5 +4582,5 @@
     }
   ],
   "ticker": "CLOD",
-  "totalRows": 759
+  "totalRows": 762
 }

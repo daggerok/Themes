@@ -1,15 +1,15 @@
 {
-  "asOfDate": "Dec 28, 2026",
+  "asOfDate": "Dec 30, 2026",
   "aum": {
-    "asOfDate": "Dec 28, 2026",
-    "display": "$18.72M",
-    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
-    "value": 18723968
+    "asOfDate": "Dec 30, 2026",
+    "display": "$18.53M",
+    "source": "official Themes ETFs daily holdings CSV",
+    "value": 18527296
   },
-  "aumValue": 18723968,
+  "aumValue": 18527296,
   "category": "Commodities",
-  "closePrice": "$28.91",
-  "closePriceValue": 28.91,
+  "closePrice": "$28.77",
+  "closePriceValue": 28.77,
   "dataFile": "./funds/URAN/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,32 +32,32 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/uran",
-  "generatedAt": "2026-12-25T10:15:27Z",
+  "generatedAt": "2026-12-30T23:37:06Z",
   "history": {
-    "asOf": "2026-12-24",
-    "asOfDate": "Dec 24, 2026",
+    "asOf": "2026-12-30",
+    "asOfDate": "Dec 30, 2026",
     "pageSize": 1000,
     "pages": [
       "./history/001.json"
     ],
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/URAN",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
-    "totalRows": 566
+    "totalRows": 569
   },
   "holdings": {
-    "asOf": "2026-12-28",
-    "asOfDate": "Dec 28, 2026",
+    "asOf": "2026-12-30",
+    "asOfDate": "Dec 30, 2026",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
     ],
     "source": "https://themesetfs.com/storage/holdings/Holdings-URAN.csv",
     "sourceKind": "official Themes ETFs daily holdings CSV",
-    "totalRows": 56
+    "totalRows": 57
   },
   "metrics": {
-    "ytd": -29.74,
-    "tr1y": -31.76,
+    "ytd": -31.86,
+    "tr1y": -31.92,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -75,28 +75,28 @@
     "secYield": null,
     "secYieldText": "—",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official Themes ETFs NAV total returns)",
-    "performanceAsOf": "2026-12-24"
+    "performanceAsOf": "2026-12-30"
   },
   "name": "Uranium & Nuclear ETF",
   "nav": {
-    "asOfDate": "Dec 28, 2026",
-    "display": "$28.96",
+    "asOfDate": "Dec 30, 2026",
+    "display": "$28.95",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 28.96
+    "value": 28.95
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 28.96,
+  "navValue": 28.95,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
-      "asOfDate": "Dec 24, 2026",
+      "asOfDate": "Dec 30, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -31.76,
+      "yr1": -31.92,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -29.74
+      "ytd": -31.86
     },
     "quarterEnd": {
       "asOfDate": null,
@@ -110,7 +110,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 28, 2026",
+    "asOfDate": "Dec 30, 2026",
     "display": "640,000",
     "value": 640000
   },
@@ -121,19 +121,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/URAN",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-URAN.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
+    "holdingsSource": "official Themes ETFs daily holdings CSV",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Uranium-Nuclear-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
-    "retained": {
-      "holdings": true,
-      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
-    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "URAN",
-  "totalNetAssets": 18723968
+  "totalNetAssets": 18527296
 }
