@@ -14,151 +14,151 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BD5CLW0",
-      "Market Value": "$73822.23",
+      "Market Value": "$70904.56",
       "Name": "Shenzhen Zhongjin Lingnan Nonfemet Co Ltd",
-      "Shares Held": "109,700",
+      "Shares Held": "100,600",
       "Ticker": "000060 C2",
-      "Weight": "0.93%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "6728793",
-      "Market Value": "$188584.15",
-      "Name": "MMG Ltd",
-      "Shares Held": "259,511",
-      "Ticker": "1208 HK",
-      "Weight": "2.37%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "B890GY2",
-      "Market Value": "$230117.16",
-      "Name": "China Nonferrous Mining Corp Ltd",
-      "Shares Held": "185,631",
-      "Ticker": "1258 HK",
-      "Weight": "2.90%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "6641027",
-      "Market Value": "$143548.93",
-      "Name": "Nittetsu Mining Co Ltd",
-      "Shares Held": "9,400",
-      "Ticker": "1515 JP",
-      "Weight": "1.81%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "BNNVRL0",
-      "Market Value": "$73720.95",
-      "Name": "29Metals Ltd",
-      "Shares Held": "412,647",
-      "Ticker": "29M AU",
-      "Weight": "0.93%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "BLC7SM3",
-      "Market Value": "$119905.28",
-      "Name": "Ganzhou Teng Yuan Cobalt New Material Co Ltd",
-      "Shares Held": "26,360",
-      "Ticker": "301219 C2",
-      "Weight": "1.51%"
-    },
-    {
-      "Asset Category": "Industrials",
-      "Identifier": "BS28YD8",
-      "Market Value": "$164218.61",
-      "Name": "Guangdong Feinan Resources Recycling Co Ltd",
-      "Shares Held": "68,140",
-      "Ticker": "301500 C2",
-      "Weight": "2.07%"
-    },
-    {
-      "Asset Category": "Industrials",
-      "Identifier": "BN4P5J5",
-      "Market Value": "$214176.84",
-      "Name": "Jiujiang Defu Technology Co Ltd",
-      "Shares Held": "30,600",
-      "Ticker": "301511 C2",
-      "Weight": "2.70%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "6597089",
-      "Market Value": "$85367.95",
-      "Name": "Mitsubishi Materials Corp",
-      "Shares Held": "3,500",
-      "Ticker": "5711 JP",
-      "Weight": "1.07%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "BP3R4R7",
-      "Market Value": "$205495.23",
-      "Name": "Jiangxi Copper Co Ltd",
-      "Shares Held": "48,500",
-      "Ticker": "600362 C1",
-      "Weight": "2.59%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "BTK05J6",
-      "Market Value": "$277592.97",
-      "Name": "Anglo American PLC",
-      "Shares Held": "6,820",
-      "Ticker": "AAL LN",
-      "Weight": "3.49%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "BZ8W0K2",
-      "Market Value": "$144492.18",
-      "Name": "Aeris Resources Ltd",
-      "Shares Held": "684,355",
-      "Ticker": "AIS AU",
-      "Weight": "1.82%"
-    },
-    {
-      "Asset Category": "Materials",
-      "Identifier": "2122355",
-      "Market Value": "$73071.16",
-      "Name": "Altius Minerals Corp",
-      "Shares Held": "2,210",
-      "Ticker": "ALS CN",
       "Weight": "0.92%"
     },
     {
       "Asset Category": "Materials",
+      "Identifier": "6728793",
+      "Market Value": "$199888.47",
+      "Name": "MMG Ltd",
+      "Shares Held": "237,887",
+      "Ticker": "1208 HK",
+      "Weight": "2.60%"
+    },
+    {
+      "Asset Category": "Materials",
+      "Identifier": "B890GY2",
+      "Market Value": "$228467.87",
+      "Name": "China Nonferrous Mining Corp Ltd",
+      "Shares Held": "170,163",
+      "Ticker": "1258 HK",
+      "Weight": "2.97%"
+    },
+    {
+      "Asset Category": "Materials",
+      "Identifier": "6641027",
+      "Market Value": "$128902.39",
+      "Name": "Nittetsu Mining Co Ltd",
+      "Shares Held": "8,600",
+      "Ticker": "1515 JP",
+      "Weight": "1.68%"
+    },
+    {
+      "Asset Category": "Materials",
+      "Identifier": "BNNVRL0",
+      "Market Value": "$68573.46",
+      "Name": "29Metals Ltd",
+      "Shares Held": "378,261",
+      "Ticker": "29M AU",
+      "Weight": "0.89%"
+    },
+    {
+      "Asset Category": "Materials",
+      "Identifier": "BLC7SM3",
+      "Market Value": "$113546.64",
+      "Name": "Ganzhou Teng Yuan Cobalt New Material Co Ltd",
+      "Shares Held": "24,160",
+      "Ticker": "301219 C2",
+      "Weight": "1.48%"
+    },
+    {
+      "Asset Category": "Industrials",
+      "Identifier": "BS28YD8",
+      "Market Value": "$156371.54",
+      "Name": "Guangdong Feinan Resources Recycling Co Ltd",
+      "Shares Held": "62,440",
+      "Ticker": "301500 C2",
+      "Weight": "2.03%"
+    },
+    {
+      "Asset Category": "Industrials",
+      "Identifier": "BN4P5J5",
+      "Market Value": "$191184.84",
+      "Name": "Jiujiang Defu Technology Co Ltd",
+      "Shares Held": "28,100",
+      "Ticker": "301511 C2",
+      "Weight": "2.49%"
+    },
+    {
+      "Asset Category": "Materials",
+      "Identifier": "6597089",
+      "Market Value": "$80257.68",
+      "Name": "Mitsubishi Materials Corp",
+      "Shares Held": "3,300",
+      "Ticker": "5711 JP",
+      "Weight": "1.04%"
+    },
+    {
+      "Asset Category": "Materials",
+      "Identifier": "BP3R4R7",
+      "Market Value": "$208270.65",
+      "Name": "Jiangxi Copper Co Ltd",
+      "Shares Held": "44,400",
+      "Ticker": "600362 C1",
+      "Weight": "2.71%"
+    },
+    {
+      "Asset Category": "Materials",
+      "Identifier": "BTK05J6",
+      "Market Value": "$265707.23",
+      "Name": "Anglo American PLC",
+      "Shares Held": "6,252",
+      "Ticker": "AAL LN",
+      "Weight": "3.46%"
+    },
+    {
+      "Asset Category": "Materials",
+      "Identifier": "BZ8W0K2",
+      "Market Value": "$134033.82",
+      "Name": "Aeris Resources Ltd",
+      "Shares Held": "627,327",
+      "Ticker": "AIS AU",
+      "Weight": "1.74%"
+    },
+    {
+      "Asset Category": "Materials",
+      "Identifier": "2122355",
+      "Market Value": "$69342.41",
+      "Name": "Altius Minerals Corp",
+      "Shares Held": "2,026",
+      "Ticker": "ALS CN",
+      "Weight": "0.90%"
+    },
+    {
+      "Asset Category": "Materials",
       "Identifier": "0045614",
-      "Market Value": "$253775.17",
+      "Market Value": "$246001.08",
       "Name": "Antofagasta PLC",
-      "Shares Held": "6,871",
+      "Shares Held": "6,299",
       "Ticker": "ANTO LN",
-      "Weight": "3.19%"
+      "Weight": "3.20%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "2474261",
-      "Market Value": "$83968.09",
+      "Market Value": "$78214.95",
       "Name": "Avino Silver & Gold Mines Ltd",
-      "Shares Held": "21,962",
+      "Shares Held": "20,132",
       "Ticker": "ASM CN",
-      "Weight": "1.06%"
+      "Weight": "1.02%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BYZTVM8",
-      "Market Value": "$245346.95",
+      "Market Value": "$237744.17",
       "Name": "ATALAYA MINING COPPER SA",
-      "Shares Held": "25,592",
+      "Shares Held": "23,460",
       "Ticker": "ATYM LN",
       "Weight": "3.09%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHAUD",
-      "Market Value": "$-101.56",
+      "Market Value": "$-101.22",
       "Name": "AUSTRALIAN DOLLAR",
       "Shares Held": "-156.33",
       "Ticker": "AUD",
@@ -167,79 +167,79 @@
     {
       "Asset Category": "Materials",
       "Identifier": "6144690",
-      "Market Value": "$374174.31",
+      "Market Value": "$344876.25",
       "Name": "BHP Group Ltd",
-      "Shares Held": "9,859",
+      "Shares Held": "9,039",
       "Ticker": "BHP AU",
-      "Weight": "4.71%"
+      "Weight": "4.49%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BPYTZ57",
-      "Market Value": "$122503.79",
+      "Market Value": "$111814.93",
       "Name": "Boliden AB",
-      "Shares Held": "2,861",
+      "Shares Held": "2,623",
       "Ticker": "BOL SS",
-      "Weight": "1.54%"
+      "Weight": "1.45%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "204448104",
-      "Market Value": "$90474.00",
+      "Market Value": "$83658.19",
       "Name": "Cia de Minas Buenaventura SAA",
-      "Shares Held": "4,435",
+      "Shares Held": "4,067",
       "Ticker": "BVN",
-      "Weight": "1.14%"
+      "Weight": "1.09%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHCAD",
-      "Market Value": "$241.61",
+      "Market Value": "$679.27",
       "Name": "CANADIAN DOLLAR",
-      "Shares Held": "348.19",
+      "Shares Held": "982.6",
       "Ticker": "CAD",
-      "Weight": "0.00%"
+      "Weight": "0.01%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "B67KBV2",
-      "Market Value": "$140735.92",
+      "Market Value": "$131731.60",
       "Name": "Central Asia Metals PLC",
-      "Shares Held": "96,796",
+      "Shares Held": "88,730",
       "Ticker": "CAML LN",
-      "Weight": "1.77%"
+      "Weight": "1.71%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "2750488",
-      "Market Value": "$91595.79",
+      "Market Value": "$93878.14",
       "Name": "China Gold International Resources Corp Ltd",
-      "Shares Held": "5,257",
+      "Shares Held": "4,819",
       "Ticker": "CGG CN",
-      "Weight": "1.15%"
+      "Weight": "1.22%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "B0ZGW28",
-      "Market Value": "$80333.40",
+      "Market Value": "$74088.55",
       "Name": "Chalice Mining Ltd",
-      "Shares Held": "117,768",
+      "Shares Held": "107,954",
       "Ticker": "CHN AU",
-      "Weight": "1.01%"
+      "Weight": "0.96%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BN79Z49",
-      "Market Value": "$68485.93",
+      "Market Value": "$61212.28",
       "Name": "Collective Mining Ltd",
-      "Shares Held": "7,311",
+      "Shares Held": "6,703",
       "Ticker": "CNL CN",
-      "Weight": "0.86%"
+      "Weight": "0.80%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHCNY",
-      "Market Value": "$1215.90",
+      "Market Value": "$1216.58",
       "Name": "CHINESE YUAN",
       "Shares Held": "8,112.65",
       "Ticker": "CNY",
@@ -248,25 +248,25 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BMY5XY9",
-      "Market Value": "$238352.77",
+      "Market Value": "$245198.16",
       "Name": "Capstone Copper Corp",
-      "Shares Held": "39,483",
+      "Shares Held": "36,193",
       "Ticker": "CS CN",
-      "Weight": "3.00%"
+      "Weight": "3.19%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BF02Z72",
-      "Market Value": "$175342.65",
+      "Market Value": "$165258.47",
       "Name": "ERO Copper Corp",
-      "Shares Held": "8,926",
+      "Shares Held": "8,184",
       "Ticker": "ERO CN",
-      "Weight": "2.21%"
+      "Weight": "2.15%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHEUR",
-      "Market Value": "$185.73",
+      "Market Value": "$184.17",
       "Name": "EURO",
       "Shares Held": "174.76",
       "Ticker": "EUR",
@@ -275,20 +275,20 @@
     {
       "Asset Category": "Materials",
       "Identifier": "35671D857",
-      "Market Value": "$703621.43",
+      "Market Value": "$715291.50",
       "Name": "Freeport-McMoRan Inc",
-      "Shares Held": "13,859",
+      "Shares Held": "12,705",
       "Ticker": "FCX",
-      "Weight": "8.86%"
+      "Weight": "9.31%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "2347608",
-      "Market Value": "$282690.37",
+      "Market Value": "$274960.51",
       "Name": "First Quantum Minerals Ltd",
-      "Shares Held": "14,793",
+      "Shares Held": "13,561",
       "Ticker": "FM CN",
-      "Weight": "3.56%"
+      "Weight": "3.58%"
     },
     {
       "Asset Category": "Money Market",
@@ -297,12 +297,12 @@
       "Name": "First American Treasury Obligations Fund 01/01/2040",
       "Shares Held": "41,528",
       "Ticker": "FXFXX",
-      "Weight": "0.52%"
+      "Weight": "0.54%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHGBP",
-      "Market Value": "$-8012.31",
+      "Market Value": "$-7972.02",
       "Name": "BRITISH POUNDS",
       "Shares Held": "-6,293.27",
       "Ticker": "GBP",
@@ -311,43 +311,43 @@
     {
       "Asset Category": "Materials",
       "Identifier": "B4T3BW6",
-      "Market Value": "$403109.93",
+      "Market Value": "$391754.46",
       "Name": "Glencore PLC",
-      "Shares Held": "65,142",
+      "Shares Held": "59,714",
       "Ticker": "GLEN LN",
-      "Weight": "5.07%"
+      "Weight": "5.10%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BYZGY64",
-      "Market Value": "$15639.51",
+      "Market Value": "$13784.47",
       "Name": "GoldMining Inc",
-      "Shares Held": "26,208",
+      "Shares Held": "24,024",
       "Ticker": "GOLD CN",
-      "Weight": "0.20%"
+      "Weight": "0.18%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "B05BDX1",
-      "Market Value": "$153204.98",
+      "Market Value": "$157110.92",
       "Name": "Hudbay Minerals Inc",
-      "Shares Held": "8,376",
+      "Shares Held": "7,678",
       "Ticker": "HBM CN",
-      "Weight": "1.93%"
+      "Weight": "2.04%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BNRNW06",
-      "Market Value": "$19208.86",
+      "Market Value": "$17705.18",
       "Name": "Hot Chili Ltd",
-      "Shares Held": "26,400",
+      "Shares Held": "24,200",
       "Ticker": "HCH AU",
-      "Weight": "0.24%"
+      "Weight": "0.23%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHHKD",
-      "Market Value": "$-287.94",
+      "Market Value": "$-287.72",
       "Name": "HONG KONG DOLLAR",
       "Shares Held": "-2,256.55",
       "Ticker": "HKD",
@@ -356,34 +356,34 @@
     {
       "Asset Category": "Materials",
       "Identifier": "46578C108",
-      "Market Value": "$114620.80",
+      "Market Value": "$115586.24",
       "Name": "Ivanhoe Electric Inc / US",
-      "Shares Held": "20,468",
+      "Shares Held": "18,764",
       "Ticker": "IE",
-      "Weight": "1.44%"
+      "Weight": "1.50%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "2878937",
-      "Market Value": "$50350.59",
+      "Market Value": "$49974.62",
       "Name": "Imperial Metals Corp",
-      "Shares Held": "17,485",
+      "Shares Held": "16,029",
       "Ticker": "III CN",
-      "Weight": "0.63%"
+      "Weight": "0.65%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BD73C40",
-      "Market Value": "$218857.58",
+      "Market Value": "$206427.29",
       "Name": "Ivanhoe Mines Ltd",
-      "Shares Held": "51,706",
+      "Shares Held": "47,398",
       "Ticker": "IVN CN",
-      "Weight": "2.75%"
+      "Weight": "2.69%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHJPY",
-      "Market Value": "$3303.23",
+      "Market Value": "$3297.86",
       "Name": "JAPANESE YEN",
       "Shares Held": "537,518",
       "Ticker": "JPY",
@@ -392,70 +392,70 @@
     {
       "Asset Category": "Materials",
       "Identifier": "BQZCG48",
-      "Market Value": "$36606.47",
+      "Market Value": "$35223.84",
       "Name": "Kantra Copper Ltd",
-      "Shares Held": "66,684",
+      "Shares Held": "61,128",
       "Ticker": "KAN AU",
       "Weight": "0.46%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "2866857",
-      "Market Value": "$280445.48",
+      "Market Value": "$271546.84",
       "Name": "Lundin Mining Corp",
-      "Shares Held": "15,800",
+      "Shares Held": "14,484",
       "Ticker": "LUN CN",
       "Weight": "3.53%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BRCDGF2",
-      "Market Value": "$120777.64",
+      "Market Value": "$114308.06",
       "Name": "LunR Royalties Corp",
-      "Shares Held": "11,930",
+      "Shares Held": "10,936",
       "Ticker": "LUNR CN",
-      "Weight": "1.52%"
+      "Weight": "1.49%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "5485527",
-      "Market Value": "$171258.29",
+      "Market Value": "$155047.74",
       "Name": "Aurubis AG",
-      "Shares Held": "1,334",
+      "Shares Held": "1,224",
       "Ticker": "NDA GR",
-      "Weight": "2.16%"
+      "Weight": "2.02%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BXQ75J9",
-      "Market Value": "$151417.89",
+      "Market Value": "$145566.96",
       "Name": "NGEx Minerals Ltd",
-      "Shares Held": "13,059",
+      "Shares Held": "11,971",
       "Ticker": "NGEX CN",
-      "Weight": "1.91%"
+      "Weight": "1.89%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BTJWZX7",
-      "Market Value": "$25260.72",
+      "Market Value": "$23481.69",
       "Name": "Power Metallic Mines Inc",
-      "Shares Held": "65,008",
+      "Shares Held": "59,592",
       "Ticker": "PNPN CN",
-      "Weight": "0.32%"
+      "Weight": "0.31%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "84265V105",
-      "Market Value": "$239588.12",
+      "Market Value": "$227677.78",
       "Name": "Southern Copper Corp",
-      "Shares Held": "1,700.2918",
+      "Shares Held": "1,560.2918",
       "Ticker": "SCCO",
-      "Weight": "3.02%"
+      "Weight": "2.96%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHSEK",
-      "Market Value": "$17.03",
+      "Market Value": "$16.87",
       "Name": "SWEDISH KRONA",
       "Shares Held": "179.85",
       "Ticker": "SEK",
@@ -464,65 +464,65 @@
     {
       "Asset Category": "Materials",
       "Identifier": "6739739",
-      "Market Value": "$205435.27",
+      "Market Value": "$193593.44",
       "Name": "Sandfire Resources Ltd",
-      "Shares Held": "16,591",
+      "Shares Held": "15,209",
       "Ticker": "SFR AU",
-      "Weight": "2.59%"
+      "Weight": "2.52%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BMQ5701",
-      "Market Value": "$138146.54",
+      "Market Value": "$133785.46",
       "Name": "Solaris Resources Inc",
-      "Shares Held": "30,074",
+      "Shares Held": "27,568",
       "Ticker": "SLS CN",
       "Weight": "1.74%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "2879327",
-      "Market Value": "$260759.50",
+      "Market Value": "$247731.27",
       "Name": "Teck Resources Ltd",
-      "Shares Held": "5,357",
+      "Shares Held": "4,911",
       "Ticker": "TECK/B CN",
-      "Weight": "3.28%"
+      "Weight": "3.22%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BRSCTT8",
-      "Market Value": "$217104.38",
+      "Market Value": "$241460.03",
       "Name": "Trekor Metals Ltd",
-      "Shares Held": "36,637",
+      "Shares Held": "33,585",
       "Ticker": "TKO CN",
-      "Weight": "2.73%"
+      "Weight": "3.14%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BTZRRJ6",
-      "Market Value": "$67684.79",
+      "Market Value": "$66582.66",
       "Name": "Talon Metals Corp",
-      "Shares Held": "17,083",
+      "Shares Held": "15,661",
       "Ticker": "TLO CN",
-      "Weight": "0.85%"
+      "Weight": "0.87%"
     },
     {
       "Asset Category": "Materials",
       "Identifier": "BN10LP1",
-      "Market Value": "$72679.64",
+      "Market Value": "$67730.51",
       "Name": "WA1 Resources Ltd",
-      "Shares Held": "14,877",
+      "Shares Held": "13,639",
       "Ticker": "WA1 AU",
-      "Weight": "0.91%"
+      "Weight": "0.88%"
     },
     {
       "Asset Category": "Money Market",
       "Identifier": "Cash&Other",
-      "Market Value": "$-1472.29",
+      "Market Value": "$-8189.66",
       "Name": "Cash & Other",
-      "Shares Held": "-1,472.29",
+      "Shares Held": "-8,189.66",
       "Ticker": "Cash&Other",
-      "Weight": "-0.02%"
+      "Weight": "-0.11%"
     }
   ],
   "ticker": "COPA",

@@ -12,7 +12,7 @@
   "pageSize": 250,
   "rows": [
     {
-      "Asset Category": "#N/A N/A",
+      "Asset Category": "—",
       "Identifier": "BBG020V3HK67",
       "Market Value": "$0.00",
       "Name": "Josh Gibson Stablecoin Tokens",
@@ -21,135 +21,135 @@
       "Weight": "0.00%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "BMD4D03",
-      "Market Value": "$636743.99",
+      "Market Value": "$675510.30",
       "Name": "Kingsoft Cloud Holdings Ltd",
       "Shares Held": "1,465,521",
       "Ticker": "3896 HK",
-      "Weight": "3.88%"
+      "Weight": "4.21%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "BSZM2Q6",
-      "Market Value": "$125825.78",
+      "Market Value": "$115715.07",
       "Name": "Datasection Inc",
       "Shares Held": "23,400",
       "Ticker": "3905 JP",
-      "Weight": "0.77%"
+      "Weight": "0.72%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "BF1CV17",
-      "Market Value": "$640417.27",
+      "Market Value": "$639160.68",
       "Name": "PKSHA Technology Inc",
       "Shares Held": "35,100",
       "Ticker": "3993 JP",
-      "Weight": "3.91%"
+      "Weight": "3.98%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "BMH40Q4",
-      "Market Value": "$255738.21",
+      "Market Value": "$256378.92",
       "Name": "Appier Group Inc",
       "Shares Held": "28,700",
       "Ticker": "4180 JP",
-      "Weight": "1.56%"
+      "Weight": "1.60%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "BTG0Q42",
-      "Market Value": "$309114.57",
+      "Market Value": "$307369.86",
       "Name": "Shandong Extreme Vision Technology Co Ltd",
       "Shares Held": "47,500",
       "Ticker": "6636 HK",
-      "Weight": "1.89%"
+      "Weight": "1.91%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "BR0ZLQ6",
-      "Market Value": "$293209.82",
+      "Market Value": "$279526.44",
       "Name": "Unisound AI Technology Co Ltd",
       "Shares Held": "52,800",
       "Ticker": "9678 HK",
-      "Weight": "1.79%"
+      "Weight": "1.74%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "12468P104",
-      "Market Value": "$397325.28",
+      "Market Value": "$381727.80",
       "Name": "C3.ai Inc",
       "Shares Held": "82,092",
       "Ticker": "AI",
-      "Weight": "2.42%"
+      "Weight": "2.38%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "G037AX101",
-      "Market Value": "$365530.90",
+      "Market Value": "$362390.80",
       "Name": "Ambarella Inc",
       "Shares Held": "11,630",
       "Ticker": "AMBA",
-      "Weight": "2.23%"
+      "Weight": "2.26%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "007903107",
-      "Market Value": "$980132.25",
+      "Market Value": "$958390.35",
       "Name": "Advanced Micro Devices Inc",
       "Shares Held": "2,055",
       "Ticker": "AMD",
-      "Weight": "5.98%"
+      "Weight": "5.97%"
     },
     {
-      "Asset Category": "Consumer Cyclicals",
+      "Asset Category": "—",
       "Identifier": "023135106",
-      "Market Value": "$561679.50",
+      "Market Value": "$553541.00",
       "Name": "Amazon.com Inc",
       "Shares Held": "2,050",
       "Ticker": "AMZN",
-      "Weight": "3.43%"
+      "Weight": "3.45%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "038169207",
-      "Market Value": "$167424.18",
+      "Market Value": "$153388.62",
       "Name": "Applied Digital Corp",
       "Shares Held": "14,322",
       "Ticker": "APLD",
-      "Weight": "1.02%"
+      "Weight": "0.96%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHAUD",
-      "Market Value": "$63.32",
+      "Market Value": "$63.11",
       "Name": "AUSTRALIAN DOLLAR",
       "Shares Held": "97.47",
       "Ticker": "AUD",
       "Weight": "0.00%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "11135F101",
-      "Market Value": "$867198.42",
+      "Market Value": "$842946.15",
       "Name": "Broadcom Inc",
       "Shares Held": "2,179",
       "Ticker": "AVGO",
-      "Weight": "5.29%"
+      "Weight": "5.25%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "08975B109",
-      "Market Value": "$531595.10",
+      "Market Value": "$494070.74",
       "Name": "BIGBEAR.AI HOLDINGS INC",
       "Shares Held": "312,703",
       "Ticker": "BBAI",
-      "Weight": "3.24%"
+      "Weight": "3.08%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "104932207",
-      "Market Value": "$44592.00",
+      "Market Value": "$43923.12",
       "Name": "Brand Engagement Network Inc",
       "Shares Held": "5,574",
       "Ticker": "BNAI",
@@ -158,52 +158,52 @@
     {
       "Asset Category": "—",
       "Identifier": "CASHCAD",
-      "Market Value": "$1.70",
+      "Market Value": "$1.69",
       "Name": "CANADIAN DOLLAR",
       "Shares Held": "2.45",
       "Ticker": "CAD",
       "Weight": "0.00%"
     },
     {
-      "Asset Category": "Health Care",
+      "Asset Category": "—",
       "Identifier": "142152107",
-      "Market Value": "$503423.36",
+      "Market Value": "$498882.56",
       "Name": "Caris Life Sciences Inc",
       "Shares Held": "30,272",
       "Ticker": "CAI",
-      "Weight": "3.07%"
+      "Weight": "3.11%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "G25457105",
-      "Market Value": "$94722.74",
+      "Market Value": "$92765.44",
       "Name": "Credo Technology Group Holding Ltd",
       "Shares Held": "1,058",
       "Ticker": "CRDO",
       "Weight": "0.58%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "156727109",
-      "Market Value": "$159901.91",
+      "Market Value": "$154557.88",
       "Name": "Cerence Inc",
       "Shares Held": "20,957",
       "Ticker": "CRNC",
-      "Weight": "0.98%"
+      "Weight": "0.96%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "21873S108",
-      "Market Value": "$380540.40",
+      "Market Value": "$347581.80",
       "Name": "CoreWeave Inc",
       "Shares Held": "6,740",
       "Ticker": "CRWV",
-      "Weight": "2.32%"
+      "Weight": "2.16%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHEUR",
-      "Market Value": "$10.13",
+      "Market Value": "$10.04",
       "Name": "EURO",
       "Shares Held": "9.53",
       "Ticker": "EUR",
@@ -212,220 +212,229 @@
     {
       "Asset Category": "Money Market",
       "Identifier": "31846V328",
-      "Market Value": "$46053.33",
+      "Market Value": "$48039.25",
       "Name": "First American Treasury Obligations Fund 01/01/2040",
-      "Shares Held": "46,053.33",
+      "Shares Held": "48,039.25",
       "Ticker": "FXFXX",
-      "Weight": "0.28%"
+      "Weight": "0.30%"
     },
     {
-      "Asset Category": "Communication Services",
+      "Asset Category": "—",
       "Identifier": "02079K305",
-      "Market Value": "$816101.90",
+      "Market Value": "$803812.50",
       "Name": "Alphabet Inc",
       "Shares Held": "2,858",
       "Ticker": "GOOGL",
-      "Weight": "4.98%"
+      "Weight": "5.00%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "G4000K175",
-      "Market Value": "$220019.74",
+      "Market Value": "$196631.00",
       "Name": "Gorilla Technology Group Inc",
       "Shares Held": "41,396",
       "Ticker": "GRRR",
-      "Weight": "1.34%"
+      "Weight": "1.22%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "36241U106",
-      "Market Value": "$52316.88",
+      "Market Value": "$48454.56",
       "Name": "GSI Technology Inc",
       "Shares Held": "17,556",
       "Ticker": "GSIT",
-      "Weight": "0.32%"
+      "Weight": "0.30%"
     },
     {
       "Asset Category": "—",
       "Identifier": "CASHHKD",
-      "Market Value": "$380.11",
+      "Market Value": "$379.82",
       "Name": "HONG KONG DOLLAR",
       "Shares Held": "2,978.86",
       "Ticker": "HKD",
       "Weight": "0.00%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "42824C109",
-      "Market Value": "$127021.70",
+      "Market Value": "$125961.03",
       "Name": "Hewlett Packard Enterprise Co",
       "Shares Held": "2,587",
       "Ticker": "HPE",
-      "Weight": "0.77%"
+      "Weight": "0.78%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "45675Y104",
-      "Market Value": "$1207679.27",
+      "Market Value": "$1174724.94",
       "Name": "Information Services Group Inc",
       "Shares Held": "193,849",
       "Ticker": "III",
-      "Weight": "7.37%"
+      "Weight": "7.31%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
+      "Identifier": "CASHJPY",
+      "Market Value": "$2435.12",
+      "Name": "JAPANESE YEN",
+      "Shares Held": "396,900",
+      "Ticker": "JPY",
+      "Weight": "0.02%"
+    },
+    {
+      "Asset Category": "—",
       "Identifier": "60937P106",
-      "Market Value": "$19296.54",
+      "Market Value": "$19438.68",
       "Name": "MongoDB Inc",
       "Shares Held": "69",
       "Ticker": "MDB",
       "Weight": "0.12%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "63947X101",
-      "Market Value": "$177898.82",
+      "Market Value": "$181093.99",
       "Name": "nCino Inc",
       "Shares Held": "10,307",
       "Ticker": "NCNO",
-      "Weight": "1.08%"
+      "Weight": "1.13%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "67066G104",
-      "Market Value": "$740901.68",
+      "Market Value": "$713086.80",
       "Name": "NVIDIA Corp",
       "Shares Held": "5,288",
       "Ticker": "NVDA",
-      "Weight": "4.52%"
+      "Weight": "4.44%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "68389X105",
-      "Market Value": "$608688.06",
+      "Market Value": "$586402.24",
       "Name": "Oracle Corp",
       "Shares Held": "5,281",
       "Ticker": "ORCL",
-      "Weight": "3.71%"
+      "Weight": "3.65%"
     },
     {
-      "Asset Category": "Industrials",
+      "Asset Category": "—",
       "Identifier": "80359A205",
-      "Market Value": "$190695.01",
+      "Market Value": "$171565.73",
       "Name": "Palladyne AI Corp",
       "Shares Held": "59,779",
       "Ticker": "PDYN",
-      "Weight": "1.16%"
+      "Weight": "1.07%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "706915105",
-      "Market Value": "$506906.07",
+      "Market Value": "$476917.10",
       "Name": "Penguin Solutions Inc",
       "Shares Held": "13,211",
       "Ticker": "PENG",
-      "Weight": "3.09%"
+      "Weight": "2.97%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "M7S64L123",
-      "Market Value": "$40256.37",
+      "Market Value": "$39344.69",
       "Name": "Pagaya Technologies Ltd",
       "Shares Held": "2,849",
       "Ticker": "PGY",
-      "Weight": "0.25%"
+      "Weight": "0.24%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "69608A108",
-      "Market Value": "$1069758.90",
+      "Market Value": "$1080070.20",
       "Name": "Palantir Technologies Inc",
       "Shares Held": "5,130",
       "Ticker": "PLTR",
-      "Weight": "6.52%"
+      "Weight": "6.72%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "74837P405",
-      "Market Value": "$756173.28",
+      "Market Value": "$703759.40",
       "Name": "QuickLogic Corp",
       "Shares Held": "58,892",
       "Ticker": "QUIK",
-      "Weight": "4.61%"
+      "Weight": "4.38%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "781154109",
-      "Market Value": "$485465.58",
+      "Market Value": "$545734.53",
       "Name": "Rubrik Inc",
       "Shares Held": "3,249",
       "Ticker": "RBRK",
-      "Weight": "2.96%"
+      "Weight": "3.40%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "G75398100",
-      "Market Value": "$204280.16",
+      "Market Value": "$187864.79",
       "Name": "Rezolve AI PLC",
       "Shares Held": "182,393",
       "Ticker": "RZLV",
-      "Weight": "1.25%"
+      "Weight": "1.17%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "833445109",
-      "Market Value": "$1011661.84",
+      "Market Value": "$1042249.60",
       "Name": "Snowflake Inc",
       "Shares Held": "3,332",
       "Ticker": "SNOW",
-      "Weight": "6.17%"
+      "Weight": "6.49%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "836100107",
-      "Market Value": "$135924.24",
+      "Market Value": "$127809.36",
       "Name": "SoundHound AI Inc",
       "Shares Held": "50,718",
       "Ticker": "SOUN",
-      "Weight": "0.83%"
+      "Weight": "0.80%"
     },
     {
-      "Asset Category": "Industrials",
+      "Asset Category": "—",
       "Identifier": "78642D101",
-      "Market Value": "$443006.64",
+      "Market Value": "$430400.76",
       "Name": "Safe Pro Group Inc",
       "Shares Held": "180,084",
       "Ticker": "SPAI",
-      "Weight": "2.70%"
+      "Weight": "2.68%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "92347M100",
-      "Market Value": "$125862.62",
+      "Market Value": "$114949.04",
       "Name": "Veritone Inc",
       "Shares Held": "548,421",
       "Ticker": "VERI",
-      "Weight": "0.77%"
+      "Weight": "0.72%"
     },
     {
-      "Asset Category": "Information Technology",
+      "Asset Category": "—",
       "Identifier": "G96115103",
-      "Market Value": "$94599.70",
+      "Market Value": "$86224.40",
       "Name": "Whitefiber Inc",
       "Shares Held": "13,730",
       "Ticker": "WYFI",
-      "Weight": "0.58%"
+      "Weight": "0.54%"
     },
     {
       "Asset Category": "Money Market",
       "Identifier": "Cash&Other",
-      "Market Value": "$892.49",
+      "Market Value": "$-4278.60",
       "Name": "Cash & Other",
-      "Shares Held": "892.49",
+      "Shares Held": "-4,278.6",
       "Ticker": "Cash&Other",
-      "Weight": "0.01%"
+      "Weight": "-0.03%"
     }
   ],
   "ticker": "WISE",
-  "totalRows": 46
+  "totalRows": 47
 }

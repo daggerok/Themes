@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 30, 2026",
+  "asOfDate": "Jan 4, 2027",
   "aum": {
-    "asOfDate": "Dec 30, 2026",
-    "display": "$7.94M",
-    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
-    "value": 7944360
+    "asOfDate": "Jan 4, 2027",
+    "display": "$7.69M",
+    "source": "official Themes ETFs daily holdings CSV",
+    "value": 7686228
   },
-  "aumValue": 7944360,
+  "aumValue": 7686228,
   "category": "Commodities",
   "closePrice": "$34.99",
   "closePriceValue": 34.99,
@@ -32,7 +32,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/copa",
-  "generatedAt": "2027-01-02T02:00:01Z",
+  "generatedAt": "2027-01-02T10:10:33Z",
   "history": {
     "asOf": "2026-12-31",
     "asOfDate": "Dec 31, 2026",
@@ -45,8 +45,8 @@
     "totalRows": 570
   },
   "holdings": {
-    "asOf": "2026-12-30",
-    "asOfDate": "Dec 30, 2026",
+    "asOf": "2027-01-04",
+    "asOfDate": "Jan 4, 2027",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -79,7 +79,7 @@
   },
   "name": "Copper Miners ETF",
   "nav": {
-    "asOfDate": "Dec 30, 2026",
+    "asOfDate": "Jan 4, 2027",
     "display": "$34.94",
     "kind": "official Themes ETFs catalog NAV",
     "value": 34.94
@@ -110,9 +110,9 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 30, 2026",
-    "display": "240,000",
-    "value": 240000
+    "asOfDate": "Jan 4, 2027",
+    "display": "220,000",
+    "value": 220000
   },
   "source": {
     "catalog": "https://themesetfs.com/etfs",
@@ -121,19 +121,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/COPA",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-COPA.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
+    "holdingsSource": "official Themes ETFs daily holdings CSV",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Copper-Miners-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
-    "retained": {
-      "holdings": true,
-      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
-    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "COPA",
-  "totalNetAssets": 7944360
+  "totalNetAssets": 7686228
 }

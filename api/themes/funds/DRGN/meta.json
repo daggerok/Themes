@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 30, 2026",
+  "asOfDate": "Jan 4, 2027",
   "aum": {
-    "asOfDate": "Dec 30, 2026",
-    "display": "$14.64M",
-    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
-    "value": 14637692
+    "asOfDate": "Jan 4, 2027",
+    "display": "$14.24M",
+    "source": "official Themes ETFs daily holdings CSV",
+    "value": 14244560
   },
-  "aumValue": 14637692,
+  "aumValue": 14244560,
   "category": "Thematic",
   "closePrice": "$25.48",
   "closePriceValue": 25.48,
@@ -28,7 +28,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/drgn",
-  "generatedAt": "2027-01-02T02:00:08Z",
+  "generatedAt": "2027-01-02T10:10:35Z",
   "history": {
     "asOf": "2026-12-31",
     "asOfDate": "Dec 31, 2026",
@@ -41,8 +41,8 @@
     "totalRows": 370
   },
   "holdings": {
-    "asOf": "2026-12-30",
-    "asOfDate": "Dec 30, 2026",
+    "asOf": "2027-01-04",
+    "asOfDate": "Jan 4, 2027",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -75,7 +75,7 @@
   },
   "name": "China Generative Artificial Intelligence ETF",
   "nav": {
-    "asOfDate": "Dec 30, 2026",
+    "asOfDate": "Jan 4, 2027",
     "display": "$25.90",
     "kind": "official Themes ETFs catalog NAV",
     "value": 25.9
@@ -106,9 +106,9 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 30, 2026",
-    "display": "580,000",
-    "value": 580000
+    "asOfDate": "Jan 4, 2027",
+    "display": "550,000",
+    "value": 550000
   },
   "source": {
     "catalog": "https://themesetfs.com/etfs",
@@ -117,19 +117,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/DRGN",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-DRGN.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
+    "holdingsSource": "official Themes ETFs daily holdings CSV",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-China-Generative-Artificial-Intelligence-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
-    "retained": {
-      "holdings": true,
-      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
-    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.39%",
   "terValue": 0.39,
   "ticker": "DRGN",
-  "totalNetAssets": 14637692
+  "totalNetAssets": 14244560
 }

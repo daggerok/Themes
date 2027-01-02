@@ -1,12 +1,12 @@
 {
-  "asOfDate": "Dec 30, 2026",
+  "asOfDate": "Jan 4, 2027",
   "aum": {
-    "asOfDate": "Dec 30, 2026",
-    "display": "$18.53M",
-    "source": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
-    "value": 18527296
+    "asOfDate": "Jan 4, 2027",
+    "display": "$18.18M",
+    "source": "official Themes ETFs daily holdings CSV",
+    "value": 18176128
   },
-  "aumValue": 18527296,
+  "aumValue": 18176128,
   "category": "Commodities",
   "closePrice": "$28.32",
   "closePriceValue": 28.32,
@@ -32,7 +32,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/uran",
-  "generatedAt": "2027-01-02T02:00:25Z",
+  "generatedAt": "2027-01-02T10:10:39Z",
   "history": {
     "asOf": "2026-12-31",
     "asOfDate": "Dec 31, 2026",
@@ -45,8 +45,8 @@
     "totalRows": 570
   },
   "holdings": {
-    "asOf": "2026-12-30",
-    "asOfDate": "Dec 30, 2026",
+    "asOf": "2027-01-04",
+    "asOfDate": "Jan 4, 2027",
     "pageSize": 250,
     "pages": [
       "./holdings/001.json"
@@ -79,7 +79,7 @@
   },
   "name": "Uranium & Nuclear ETF",
   "nav": {
-    "asOfDate": "Dec 30, 2026",
+    "asOfDate": "Jan 4, 2027",
     "display": "$28.40",
     "kind": "official Themes ETFs catalog NAV",
     "value": 28.4
@@ -110,7 +110,7 @@
     }
   },
   "sharesOutstanding": {
-    "asOfDate": "Dec 30, 2026",
+    "asOfDate": "Jan 4, 2027",
     "display": "640,000",
     "value": 640000
   },
@@ -121,19 +121,15 @@
     "historySource": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)",
     "historyUrl": "https://query1.finance.yahoo.com/v8/finance/chart/URAN",
     "holdingsDownload": "https://themesetfs.com/storage/holdings/Holdings-URAN.csv",
-    "holdingsSource": "official Themes ETFs daily holdings CSV (retained: official source unavailable in the latest run)",
+    "holdingsSource": "official Themes ETFs daily holdings CSV",
     "nportDoc": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001976322&type=NPORT-P&dateb=&owner=include&count=40",
     "prospectus": "https://themesetfs.com/documents/SummaryProspectus/Summary-Prospectus-Themes-Uranium-Nuclear-ETF.pdf",
     "provider": "Themes Management Company LLC (Themes ETFs)",
     "registrant": "Themes ETF Trust, CIK 0001976322",
-    "retained": {
-      "holdings": true,
-      "reason": "official holdings unavailable: direct request skipped (official site denies this network); proxy skipped (it cannot render CSV downloads)"
-    },
     "site": "https://themesetfs.com"
   },
   "ter": "0.35%",
   "terValue": 0.35,
   "ticker": "URAN",
-  "totalNetAssets": 18527296
+  "totalNetAssets": 18176128
 }
