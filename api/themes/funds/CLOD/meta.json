@@ -8,8 +8,8 @@
   },
   "aumValue": 1980156,
   "category": "Thematic",
-  "closePrice": "$33.24",
-  "closePriceValue": 33.24,
+  "closePrice": "$33.02",
+  "closePriceValue": 33.02,
   "dataFile": "./funds/CLOD/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,7 +32,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/clod",
-  "generatedAt": "2026-12-31T22:38:56Z",
+  "generatedAt": "2027-01-02T02:00:00Z",
   "history": {
     "asOf": "2026-12-31",
     "asOfDate": "Dec 31, 2026",
@@ -56,21 +56,21 @@
     "totalRows": 57
   },
   "metrics": {
-    "ytd": 3.22,
-    "tr1y": 3.22,
-    "tr3y": 34.34,
+    "ytd": null,
+    "tr1y": 5.56,
+    "tr3y": 38.04,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 10.34,
+    "cagr3y": 11.34,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 1.71,
-    "dividendYieldText": "1.71%",
-    "distributionYield": 1.71,
-    "distributionYieldText": "1.71%",
-    "yield12M": 1.71,
-    "yield12MText": "1.71%",
+    "dividendYield": 1.72,
+    "dividendYieldText": "1.72%",
+    "distributionYield": 1.72,
+    "distributionYieldText": "1.72%",
+    "yield12M": 1.72,
+    "yield12MText": "1.72%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
@@ -80,23 +80,23 @@
   "name": "Cloud Computing ETF",
   "nav": {
     "asOfDate": "Dec 30, 2026",
-    "display": "$33.25",
+    "display": "$33.05",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 33.25
+    "value": 33.05
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 33.25,
+  "navValue": 33.05,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 31, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 3.22,
+      "yr1": 5.56,
       "yr10": null,
-      "yr3": 10.34,
+      "yr3": 11.34,
       "yr5": null,
-      "ytd": 3.22
+      "ytd": null
     },
     "quarterEnd": {
       "asOfDate": null,

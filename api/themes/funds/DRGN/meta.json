@@ -8,8 +8,8 @@
   },
   "aumValue": 14637692,
   "category": "Thematic",
-  "closePrice": "$24.72",
-  "closePriceValue": 24.72,
+  "closePrice": "$25.48",
+  "closePriceValue": 25.48,
   "dataFile": "./funds/DRGN/meta.json",
   "distributionFrequency": "00 - None",
   "distributions": {
@@ -28,7 +28,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/drgn",
-  "generatedAt": "2026-12-31T22:39:07Z",
+  "generatedAt": "2027-01-02T02:00:08Z",
   "history": {
     "asOf": "2026-12-31",
     "asOfDate": "Dec 31, 2026",
@@ -52,8 +52,8 @@
     "totalRows": 24
   },
   "metrics": {
-    "ytd": -21.84,
-    "tr1y": -21.84,
+    "ytd": null,
+    "tr1y": -24.32,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -76,23 +76,23 @@
   "name": "China Generative Artificial Intelligence ETF",
   "nav": {
     "asOfDate": "Dec 30, 2026",
-    "display": "$25.04",
+    "display": "$25.90",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 25.04
+    "value": 25.9
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 25.04,
+  "navValue": 25.9,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 31, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -21.84,
+      "yr1": -24.32,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -21.84
+      "ytd": null
     },
     "quarterEnd": {
       "asOfDate": null,

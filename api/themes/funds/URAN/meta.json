@@ -8,8 +8,8 @@
   },
   "aumValue": 18527296,
   "category": "Commodities",
-  "closePrice": "$28.30",
-  "closePriceValue": 28.3,
+  "closePrice": "$28.32",
+  "closePriceValue": 28.32,
   "dataFile": "./funds/URAN/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -32,7 +32,7 @@
   },
   "exchange": "Cboe US",
   "fundPage": "https://themesetfs.com/etfs/uran",
-  "generatedAt": "2026-12-31T22:39:13Z",
+  "generatedAt": "2027-01-02T02:00:25Z",
   "history": {
     "asOf": "2026-12-31",
     "asOfDate": "Dec 31, 2026",
@@ -56,8 +56,8 @@
     "totalRows": 57
   },
   "metrics": {
-    "ytd": -31.81,
-    "tr1y": -31.81,
+    "ytd": null,
+    "tr1y": -36.13,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -80,23 +80,23 @@
   "name": "Uranium & Nuclear ETF",
   "nav": {
     "asOfDate": "Dec 30, 2026",
-    "display": "$28.26",
+    "display": "$28.40",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 28.26
+    "value": 28.4
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 28.26,
+  "navValue": 28.4,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 31, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -31.81,
+      "yr1": -36.13,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -31.81
+      "ytd": null
     },
     "quarterEnd": {
       "asOfDate": null,

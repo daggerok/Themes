@@ -8,8 +8,8 @@
   },
   "aumValue": 7769175,
   "category": "Commodities",
-  "closePrice": "$51.01",
-  "closePriceValue": 51.01,
+  "closePrice": "$52.39",
+  "closePriceValue": 52.39,
   "dataFile": "./funds/AGMI/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/agmi",
-  "generatedAt": "2026-12-31T22:39:04Z",
+  "generatedAt": "2027-01-02T01:59:56Z",
   "history": {
     "asOf": "2026-12-31",
     "asOfDate": "Dec 31, 2026",
@@ -60,8 +60,8 @@
     "totalRows": 56
   },
   "metrics": {
-    "ytd": -16.78,
-    "tr1y": -16.78,
+    "ytd": null,
+    "tr1y": -16.06,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -69,12 +69,12 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 2.87,
-    "dividendYieldText": "2.87%",
-    "distributionYield": 2.87,
-    "distributionYieldText": "2.87%",
-    "yield12M": 2.87,
-    "yield12MText": "2.87%",
+    "dividendYield": 2.8,
+    "dividendYieldText": "2.80%",
+    "distributionYield": 2.8,
+    "distributionYieldText": "2.80%",
+    "yield12M": 2.8,
+    "yield12MText": "2.80%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
@@ -84,23 +84,23 @@
   "name": "Silver Miners ETF",
   "nav": {
     "asOfDate": "Dec 30, 2026",
-    "display": "$50.94",
+    "display": "$52.20",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 50.94
+    "value": 52.2
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 50.94,
+  "navValue": 52.2,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 31, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -16.78,
+      "yr1": -16.06,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -16.78
+      "ytd": null
     },
     "quarterEnd": {
       "asOfDate": null,

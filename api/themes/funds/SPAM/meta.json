@@ -8,8 +8,8 @@
   },
   "aumValue": 10238310,
   "category": "Thematic",
-  "closePrice": "$59.38",
-  "closePriceValue": 59.38,
+  "closePrice": "$58.62",
+  "closePriceValue": 58.62,
   "dataFile": "./funds/SPAM/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/spam",
-  "generatedAt": "2026-12-31T22:39:12Z",
+  "generatedAt": "2027-01-02T02:00:24Z",
   "history": {
     "asOf": "2026-12-31",
     "asOfDate": "Dec 31, 2026",
@@ -60,21 +60,21 @@
     "totalRows": 44
   },
   "metrics": {
-    "ytd": 93.98,
-    "tr1y": 93.98,
-    "tr3y": 124.94,
+    "ytd": null,
+    "tr1y": 95.99,
+    "tr3y": 131.15,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 31.03,
+    "cagr3y": 32.22,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 1.32,
-    "dividendYieldText": "1.32%",
-    "distributionYield": 1.32,
-    "distributionYieldText": "1.32%",
-    "yield12M": 1.32,
-    "yield12MText": "1.32%",
+    "dividendYield": 1.33,
+    "dividendYieldText": "1.33%",
+    "distributionYield": 1.33,
+    "distributionYieldText": "1.33%",
+    "yield12M": 1.33,
+    "yield12MText": "1.33%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
@@ -84,23 +84,23 @@
   "name": "Cybersecurity ETF",
   "nav": {
     "asOfDate": "Dec 30, 2026",
-    "display": "$59.30",
+    "display": "$58.51",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 59.3
+    "value": 58.51
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 59.3,
+  "navValue": 58.51,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 31, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 93.98,
+      "yr1": 95.99,
       "yr10": null,
-      "yr3": 31.03,
+      "yr3": 32.22,
       "yr5": null,
-      "ytd": 93.98
+      "ytd": null
     },
     "quarterEnd": {
       "asOfDate": null,

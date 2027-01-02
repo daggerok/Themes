@@ -8,8 +8,8 @@
   },
   "aumValue": 80776410,
   "category": "Thematic",
-  "closePrice": "$38.29",
-  "closePriceValue": 38.29,
+  "closePrice": "$37.79",
+  "closePriceValue": 37.79,
   "dataFile": "./funds/NATO/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/nato",
-  "generatedAt": "2026-12-31T22:39:10Z",
+  "generatedAt": "2027-01-02T02:00:12Z",
   "history": {
     "asOf": "2026-12-31",
     "asOfDate": "Dec 31, 2026",
@@ -60,8 +60,8 @@
     "totalRows": 92
   },
   "metrics": {
-    "ytd": -0.45,
-    "tr1y": -0.45,
+    "ytd": null,
+    "tr1y": -2.45,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
@@ -69,12 +69,12 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 0.73,
-    "dividendYieldText": "0.73%",
-    "distributionYield": 0.73,
-    "distributionYieldText": "0.73%",
-    "yield12M": 0.73,
-    "yield12MText": "0.73%",
+    "dividendYield": 0.74,
+    "dividendYieldText": "0.74%",
+    "distributionYield": 0.74,
+    "distributionYieldText": "0.74%",
+    "yield12M": 0.74,
+    "yield12MText": "0.74%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
@@ -84,23 +84,23 @@
   "name": "Transatlantic Defense ETF",
   "nav": {
     "asOfDate": "Dec 30, 2026",
-    "display": "$38.57",
+    "display": "$38.07",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 38.57
+    "value": 38.07
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 38.57,
+  "navValue": 38.07,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 31, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -0.45,
+      "yr1": -2.45,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -0.45
+      "ytd": null
     },
     "quarterEnd": {
       "asOfDate": null,

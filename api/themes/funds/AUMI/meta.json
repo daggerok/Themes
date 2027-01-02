@@ -8,8 +8,8 @@
   },
   "aumValue": 19177152,
   "category": "Commodities",
-  "closePrice": "$78.17",
-  "closePriceValue": 78.17,
+  "closePrice": "$78.86",
+  "closePriceValue": 78.86,
   "dataFile": "./funds/AUMI/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/aumi",
-  "generatedAt": "2026-12-31T22:38:53Z",
+  "generatedAt": "2027-01-02T01:59:58Z",
   "history": {
     "asOf": "2026-12-31",
     "asOfDate": "Dec 31, 2026",
@@ -60,21 +60,21 @@
     "totalRows": 34
   },
   "metrics": {
-    "ytd": -12.43,
-    "tr1y": -12.43,
-    "tr3y": 202.15,
+    "ytd": null,
+    "tr1y": -11.24,
+    "tr3y": 206.85,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 44.57,
+    "cagr3y": 45.31,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 2.15,
-    "dividendYieldText": "2.15%",
-    "distributionYield": 2.15,
-    "distributionYieldText": "2.15%",
-    "yield12M": 2.15,
-    "yield12MText": "2.15%",
+    "dividendYield": 2.14,
+    "dividendYieldText": "2.14%",
+    "distributionYield": 2.14,
+    "distributionYieldText": "2.14%",
+    "yield12M": 2.14,
+    "yield12MText": "2.14%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
@@ -84,23 +84,23 @@
   "name": "Gold Miners ETF",
   "nav": {
     "asOfDate": "Dec 30, 2026",
-    "display": "$78.58",
+    "display": "$79.11",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 78.58
+    "value": 79.11
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 78.58,
+  "navValue": 79.11,
   "providerCategory": "Commodities",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 31, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": -12.43,
+      "yr1": -11.24,
       "yr10": null,
-      "yr3": 44.57,
+      "yr3": 45.31,
       "yr5": null,
-      "ytd": -12.43
+      "ytd": null
     },
     "quarterEnd": {
       "asOfDate": null,

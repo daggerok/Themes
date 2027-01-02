@@ -8,8 +8,8 @@
   },
   "aumValue": 27523650,
   "category": "Thematic",
-  "closePrice": "$54.64",
-  "closePriceValue": 54.64,
+  "closePrice": "$54.47",
+  "closePriceValue": 54.47,
   "dataFile": "./funds/GSIB/meta.json",
   "distributionFrequency": "12 - Annually",
   "distributions": {
@@ -36,7 +36,7 @@
   },
   "exchange": "NasdaqGM",
   "fundPage": "https://themesetfs.com/etfs/gsib",
-  "generatedAt": "2026-12-31T22:39:08Z",
+  "generatedAt": "2027-01-02T02:00:22Z",
   "history": {
     "asOf": "2026-12-31",
     "asOfDate": "Dec 31, 2026",
@@ -60,21 +60,21 @@
     "totalRows": 32
   },
   "metrics": {
-    "ytd": 8.38,
-    "tr1y": 8.38,
-    "tr3y": 132.78,
+    "ytd": null,
+    "tr1y": 6.57,
+    "tr3y": 133.68,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 32.53,
+    "cagr3y": 32.7,
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 4.45,
-    "dividendYieldText": "4.45%",
-    "distributionYield": 4.45,
-    "distributionYieldText": "4.45%",
-    "yield12M": 4.45,
-    "yield12MText": "4.45%",
+    "dividendYield": 4.48,
+    "dividendYieldText": "4.48%",
+    "distributionYield": 4.48,
+    "distributionYieldText": "4.48%",
+    "yield12M": 4.48,
+    "yield12MText": "4.48%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": "—",
@@ -84,23 +84,23 @@
   "name": "Global Systemically Important Banks ETF",
   "nav": {
     "asOfDate": "Dec 30, 2026",
-    "display": "$54.84",
+    "display": "$54.52",
     "kind": "official Themes ETFs catalog NAV",
-    "value": 54.84
+    "value": 54.52
   },
   "navKind": "official Themes ETFs catalog NAV",
-  "navValue": 54.84,
+  "navValue": 54.52,
   "providerCategory": "Thematic",
   "returns": {
     "monthEnd": {
       "asOfDate": "Dec 31, 2026",
       "sinceInception": null,
       "sinceInceptionCumulative": null,
-      "yr1": 8.38,
+      "yr1": 6.57,
       "yr10": null,
-      "yr3": 32.53,
+      "yr3": 32.7,
       "yr5": null,
-      "ytd": 8.38
+      "ytd": null
     },
     "quarterEnd": {
       "asOfDate": null,
